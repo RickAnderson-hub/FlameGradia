@@ -90,28 +90,33 @@ public class Gd.App : Adw.Application {
         add_action (new_window_action);
 
         var screenshot_action = new SimpleAction ("take-screenshot", null);
-        screenshot_action.activate.connect (() => take_screenshot (Xdp.ScreenshotFlags.INTERACTIVE));
+        screenshot_action.activate.connect (() => take_screenshot (true));
         add_action (screenshot_action);
 
         var full_screenshot_action = new SimpleAction ("take-fullscreen-screenshot", null);
-        full_screenshot_action.activate.connect (() => take_screenshot (Xdp.ScreenshotFlags.NONE));
+        full_screenshot_action.activate.connect (() => take_screenshot (false));
         add_action (full_screenshot_action);
 
         if (Settings.get_default ().gsettings.get_boolean ("run-in-background"))
             call_daemon ("Ping");
     }
 
-    private void take_screenshot (Xdp.ScreenshotFlags flags) {
+    public void take_screenshot (bool capture, MainWindow? origin = null) {
         hold ();
         var portal = new Xdp.Portal ();
-        portal.take_screenshot.begin (null, flags, null, (obj, res) => {
+        portal.take_screenshot.begin (null, Xdp.ScreenshotFlags.NONE, null, (obj, res) => {
             try {
                 var uri = portal.take_screenshot.end (res);
                 var path = uri != null ? File.new_for_uri (uri).get_path () : null;
-                if (path != null)
+                if (path != null && capture)
+                    open_capture.begin (path, origin);
+                else if (path != null)
                     open_window (null, path);
+            } catch (IOError.FAILED e) {
+                new CapturePermission (this, capture, origin).present ();
             } catch (Error e) {
                 warning ("Screenshot failed: %s", e.message);
+                origin?.reveal ();
             }
             release ();
         });
@@ -143,6 +148,7 @@ public class Gd.App : Adw.Application {
         var args = command_line.get_arguments ();
         string[] files_to_open = {};
         string? screenshot_file = null;
+        string? capture_file = null;
         string? ocr_file = null;
         var pin = false;
 
@@ -154,6 +160,11 @@ public class Gd.App : Adw.Application {
             }
             if (arg.has_prefix ("--screenshot-file=")) {
                 screenshot_file = arg.substring ("--screenshot-file=".length);
+            } else if (arg.has_prefix ("--ask-permission=")) {
+                new CapturePermission (this, arg.has_suffix ("INTERACTIVE")).present ();
+                return 0;
+            } else if (arg.has_prefix ("--capture-file=")) {
+                capture_file = arg.substring ("--capture-file=".length);
             } else if (arg.has_prefix ("--ocr-file=")) {
                 ocr_file = arg.substring ("--ocr-file=".length);
             } else if (arg == "--pin") {
@@ -177,6 +188,8 @@ public class Gd.App : Adw.Application {
         } else if (files_to_open.length > 0) {
             foreach (var path in files_to_open)
                 open_window (path);
+        } else if (capture_file != null) {
+            open_capture.begin (capture_file);
         } else if (screenshot_file != null) {
             open_window (null, screenshot_file);
         } else {
@@ -208,6 +221,20 @@ public class Gd.App : Adw.Application {
 
     public void open_window (string? file_path = null, string? start_screenshot = null) {
         new MainWindow (this, file_path, start_screenshot).present ();
+    }
+
+    // Loads the image first, so that the frozen desktop appears at once
+    public async void open_capture (string path, MainWindow? origin = null) {
+        hold ();
+        try {
+            var file = File.new_for_path (path);
+            var image = yield LoadedImage.load_capture (file);
+            new MainWindow.for_capture (this, image, origin).present ();
+        } catch (Error e) {
+            warning ("Failed to open the captured screen: %s", e.message);
+            origin?.reveal ();
+        }
+        release ();
     }
 
     public void open_pin_window (string? file_path) {

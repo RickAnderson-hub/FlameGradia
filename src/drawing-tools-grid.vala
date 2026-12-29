@@ -26,15 +26,14 @@ public class Gd.DrawingToolsGrid : Gtk.Grid {
             buttons[mode] = button;
             attach (button, layout.column, layout.row, 1, 1);
         }
+    }
 
-        ulong handler = 0;
-        handler = realize.connect (() => {
-            disconnect (handler);
-            var initial = DrawingMode.from_name (Settings.get_default ().draw_mode, DrawingMode.SELECT);
-            select_tool (initial);
-            current_tool = initial;
-            tool_changed (ToolLayout.for_mode (initial));
-        });
+    public void select_initial (DrawingMode initial) {
+        updating = true;
+        select_tool (initial);
+        updating = false;
+        current_tool = initial;
+        tool_changed (ToolLayout.for_mode (initial));
     }
 
     private void on_button_toggled (Gtk.ToggleButton button, DrawingMode mode) {

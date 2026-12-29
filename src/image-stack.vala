@@ -19,6 +19,9 @@ public class Gd.ImageStack : Adw.Bin {
     [GtkChild] private unowned Gtk.Revealer zoom_info_revealer;
     [GtkChild] private unowned Gtk.Revealer sidebar_revealer;
     [GtkChild] private unowned Gtk.Button sidebar_button;
+    [GtkChild] private unowned Adw.ToolbarView toolbar_view;
+    [GtkChild] private unowned Gtk.Overlay main_overlay;
+    [GtkChild] private unowned Gtk.Box left_controls_container;
 
     public bool crop_enabled { get; private set; default = false; }
     private bool crop_has_been_enabled = false;
@@ -55,6 +58,22 @@ public class Gd.ImageStack : Adw.Bin {
         add_controller (ImportManager.create_drop_target (this));
         add_css_class ("drop-area");
         ocr_revealer.reveal_child = OCR.is_available ();
+    }
+
+    public void set_capturing (bool capturing) {
+        toolbar_view.reveal_top_bars = !capturing;
+        left_controls_container.visible = !capturing;
+        right_controls_revealer.visible = !capturing;
+        crop_overlay.visible = !capturing;
+        zoomable_widget.locked = capturing;
+    }
+
+    public void remove_capture_layer (Gtk.Widget layer) {
+        main_overlay.remove_overlay (layer);
+    }
+
+    public void add_capture_layer (Gtk.Widget layer) {
+        main_overlay.add_overlay (layer);
     }
 
     private void on_zoom_level_changed () {

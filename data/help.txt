@@ -6,8 +6,8 @@ Options:
   -h, --help                    Show this help message and exit
   --screenshot[=MODE]           Take a screenshot on startup
                                 MODE can be:
-                                  INTERACTIVE (default) - Interactive screenshot
-                                  FULL - Full screen screenshot
+                                  INTERACTIVE (default) - Select an area on the frozen screen
+                                  FULL - Open the full screen in the editor
   --delay=MILLISECONDS          Delay before taking screenshot (in milliseconds)
 
 Arguments:
@@ -16,10 +16,10 @@ Arguments:
 Examples:
   gradia                       Start Gradia normally
   gradia image.png             Open image.png in Gradia
-  gradia --screenshot          Take an interactive screenshot
+  gradia --screenshot          Select an area of the screen
   gradia --screenshot=FULL     Take a full screen screenshot
   gradia --screenshot --delay=3000   Take screenshot after 3 second delay
   gradia --screenshot=FULL --delay=1500   Take full screenshot after 1.5 second delay
   cat image.png | gradia       Open image from standard input (stdin)
 
-Report bugs to: https://github.com/alexandervanhee/gradia
+Report bugs to: https://github.com/RickAnderson-hub/FlameGradia/issues

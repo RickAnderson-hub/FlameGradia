@@ -75,23 +75,28 @@ Adw.ShortcutsDialog shortcuts_dialog {
     }
 
     Adw.ShortcutsItem {
+      title: _("Line");
+      accelerator: "D";
+    }
+
+    Adw.ShortcutsItem {
       title: _("Rectangle");
       accelerator: "5 R";
     }
 
     Adw.ShortcutsItem {
       title: _("Oval");
-      accelerator: "6 O";
+      accelerator: "6 C";
     }
 
     Adw.ShortcutsItem {
       title: _("Smart Highlighter");
-      accelerator: "7 H";
+      accelerator: "7 M";
     }
 
     Adw.ShortcutsItem {
       title: _("Censor");
-      accelerator: "8 C";
+      accelerator: "8 B";
     }
 
     Adw.ShortcutsItem {
@@ -102,6 +107,55 @@ Adw.ShortcutsDialog shortcuts_dialog {
     Adw.ShortcutsItem {
       title: _("Spotlight");
       accelerator: "F";
+    }
+  }
+
+  Adw.ShortcutsSection {
+    title: _("Screen Capture");
+
+    Adw.ShortcutsItem {
+      title: _("Copy and Close");
+      accelerator: "Return";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Cancel");
+      accelerator: "Escape";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Toggle Tool Settings");
+      accelerator: "space";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Continue in the Editor");
+      accelerator: "<Ctrl>O";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Select Whole Screen");
+      accelerator: "<Ctrl>A";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Clear Selection");
+      accelerator: "<Ctrl>BackSpace";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Move Selection");
+      accelerator: "Left Right Up Down";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Resize Selection");
+      accelerator: "<Shift>Left <Shift>Right <Shift>Up <Shift>Down";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Resize Selection Symmetrically");
+      accelerator: "<Ctrl><Shift>Left <Ctrl><Shift>Right <Ctrl><Shift>Up <Ctrl><Shift>Down";
     }
   }
 

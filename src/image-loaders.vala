@@ -1,6 +1,5 @@
 public class Gd.ImportManager : Object {
     private weak MainWindow window;
-    private Xdp.Portal? portal = null;
     private Gee.ArrayList<string> screenshot_uris = new Gee.ArrayList<string> ();
 
     public ImportManager (MainWindow window) {
@@ -132,26 +131,19 @@ public class Gd.ImportManager : Object {
         window.opacity = 0.01;
         Timeout.add (50, () => {
             window.hide ();
-            do_take_screenshot.begin ();
+            ((App) window.application).take_screenshot (true, window);
             return Source.REMOVE;
         });
     }
 
-    private async void do_take_screenshot () {
-        try {
-            portal = portal ?? new Xdp.Portal.initable_new ();
-            open_screenshot (File.new_for_uri (yield portal.take_screenshot (null, Xdp.ScreenshotFlags.INTERACTIVE, null)));
-        } catch (Error e) {
-            warning ("Screenshot error: %s", e.message);
-            window.show_notification (_("Screenshot cancelled"));
-        }
-        window.opacity = 1;
-        window.present ();
+    // Lets the user delete the file later, like any other screenshot taken from here
+    public void track_screenshot (File file) {
+        screenshot_uris.add (file.get_uri ());
+        update_delete_action_state ();
     }
 
     public void open_screenshot (File file) {
-        screenshot_uris.add (file.get_uri ());
-        update_delete_action_state ();
+        track_screenshot (file);
         open (file, ImageOrigin.SCREENSHOT);
     }
 

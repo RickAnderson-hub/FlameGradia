@@ -15,7 +15,7 @@
 
   <homepage rdf:resource="https://github.com/AlexanderVanhee/Gradia" />
   <download-page rdf:resource="https://github.com/AlexanderVanhee/Gradia/releases" />
-  <bug-database rdf:resource="https://github.com/AlexanderVanhee/Gradia/issues" />
+  <bug-database rdf:resource="https://github.com/RickAnderson-hub/FlameGradia/issues" />
 
   <programming-language>Vala</programming-language>
 

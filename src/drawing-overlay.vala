@@ -223,6 +223,24 @@ public class Gd.DrawingOverlay : Gtk.Widget {
         return type == first || type == second;
     }
 
+    // Control also constrains new shapes, but keeps its own meaning while selecting
+    private bool wants_constrain (Gtk.EventController controller) {
+        var mask = Gdk.ModifierType.SHIFT_MASK;
+        if (options.mode != DrawingMode.SELECT)
+            mask |= Gdk.ModifierType.CONTROL_MASK;
+        return has_modifier (controller, mask);
+    }
+
+    public bool has_selection {
+        get { return !selection.is_empty; }
+    }
+
+    public bool hits_annotation (double x, double y) {
+        var p = widget_to_units (x, y);
+        var hit = action_at (p);
+        return hit != null && hit != screenshot || handle_at (x, y) != Handle.NONE || selection_hit (p);
+    }
+
     public void set_drawing_mode (DrawingMode mode) {
         var option = options.copy ();
         option.mode = mode;
@@ -427,6 +445,22 @@ public class Gd.DrawingOverlay : Gtk.Widget {
         actions.clear ();
         selection.clear ();
         history.clear ();
+    }
+
+    public DrawingAction[] take_actions () {
+        editor.finish ();
+        deselect ();
+        return actions.to_array ();
+    }
+
+    // Shows annotations from another view of the same image, moved by the given number of units
+    public void adopt_actions (DrawingAction[] adopted, double dx, double dy) {
+        foreach (var action in adopted) {
+            action.translate (dx, dy);
+            actions.add (action);
+        }
+        history.clear ();
+        queue_draw ();
     }
 
     public bool can_clear {
@@ -732,7 +766,7 @@ public class Gd.DrawingOverlay : Gtk.Widget {
 
         grab_focus ();
         var p = widget_to_units (x, y);
-        constrain = has_modifier (gesture, Gdk.ModifierType.SHIFT_MASK);
+        constrain = wants_constrain (gesture);
 
         if (mode == DrawingMode.SELECT) {
             begin_select_drag (x, y, p, has_modifier (gesture, Gdk.ModifierType.SHIFT_MASK | Gdk.ModifierType.CONTROL_MASK));
@@ -777,7 +811,7 @@ public class Gd.DrawingOverlay : Gtk.Widget {
 
     private void on_drag_update (Gtk.GestureDrag gesture, double dx, double dy) {
         var p = drag_point (gesture, dx, dy);
-        constrain = has_modifier (gesture, Gdk.ModifierType.SHIFT_MASK);
+        constrain = wants_constrain (gesture);
 
         if (marquee_active) {
             marquee_end = p;
@@ -802,7 +836,7 @@ public class Gd.DrawingOverlay : Gtk.Widget {
                 history.rebase ();
             transform = null;
         } else if (is_drawing) {
-            constrain = has_modifier (gesture, Gdk.ModifierType.SHIFT_MASK);
+            constrain = wants_constrain (gesture);
             is_drawing = false;
             var interrupted = is_current_event (gesture, Gdk.EventType.TOUCH_BEGIN, Gdk.EventType.TOUCH_CANCEL);
             var action = interrupted ? null : pending_action ();
@@ -1091,7 +1125,7 @@ public class Gd.DrawingOverlay : Gtk.Widget {
 
         var size = 14 * u;
         var icon = Gtk.IconTheme.get_for_display (get_display ())
-            .lookup_icon ("object-rotate-right-symbolic", null, 14, (int) Math.ceil (u * scale_factor), get_direction (), 0);
+            .lookup_icon ("gradia-rotate-right-symbolic", null, 14, (int) Math.ceil (u * scale_factor), get_direction (), 0);
         snapshot.save ();
         snapshot.translate ({ center.x - size / 2, center.y - size / 2 });
         icon.snapshot_symbolic (snapshot, size, size, { { 1, 1, 1, 1 } });

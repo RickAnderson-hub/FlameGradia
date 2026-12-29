@@ -21,19 +21,16 @@ public class Gd.DrawingToolsGroup : Gtk.Box {
     private ToolOption? temp_editing_tool_option = null;
     private ToolLayout? temp_editing_tool_layout = null;
 
-    construct {
-        ulong handler = 0;
-        handler = realize.connect (() => {
-            disconnect (handler);
-            var scroll = new Gtk.EventControllerScroll (Gtk.EventControllerScrollFlags.BOTH_AXES);
-            scroll.scroll.connect (on_scroll);
-            window.image_bin.add_controller (scroll);
-            overlay.selection_changed.connect (on_overlay_selected_changed);
-        });
-    }
+    private weak MainWindow window;
 
-    private MainWindow window {
-        get { return (MainWindow) get_root (); }
+    // Must not wait for the widget to be shown, the sidebar can stay hidden during a capture
+    public void connect_to (MainWindow window, DrawingMode initial) {
+        this.window = window;
+        var scroll = new Gtk.EventControllerScroll (Gtk.EventControllerScrollFlags.BOTH_AXES);
+        scroll.scroll.connect (on_scroll);
+        window.image_bin.add_controller (scroll);
+        overlay.selection_changed.connect (on_overlay_selected_changed);
+        drawing_tools_grid.select_initial (initial);
     }
 
     private DrawingOverlay overlay {
@@ -233,6 +230,35 @@ public class Gd.DrawingToolsGroup : Gtk.Box {
             update_ui_for_tool (current_tool_layout, current_tool_option);
             apply_changes ();
         }
+    }
+
+    public void set_line_tool (LineStyle style) {
+        tool_manager.get_tool (DrawingMode.ARROW).line_style = style;
+        set_current_tool (DrawingMode.ARROW);
+    }
+
+    // Recolors the selected annotation, or else every tool, like the single color in Flameshot
+    public void pick_color (Gdk.RGBA color) {
+        if (is_temp_editing) {
+            if (temp_editing_tool_layout != null && temp_editing_tool_layout.has_primary_color)
+                color_picker.pick_color (tinted (temp_editing_tool_option.mode, color));
+            return;
+        }
+        foreach (var layout in ToolLayout.get_all ())
+            if (layout.has_primary_color)
+                tool_manager.get_tool (layout.mode).primary_color = tinted (layout.mode, color);
+        if (current_tool_layout != null && current_tool_option != null) {
+            update_ui_for_tool (current_tool_layout, current_tool_option);
+            apply_changes ();
+        }
+    }
+
+    // The highlighter has to stay see-through
+    private static Gdk.RGBA tinted (DrawingMode mode, Gdk.RGBA color) {
+        var result = color;
+        if (mode == DrawingMode.HIGHLIGHTER)
+            result.alpha = float.min (color.alpha, 0.4f);
+        return result;
     }
 
     private void on_overlay_selected_changed (ToolOption? option) {

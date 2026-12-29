@@ -19,10 +19,30 @@ public class Gd.ExportManager : Object {
     }
 
     public async Gdk.Texture render (bool include_annotations = true) throws Error {
+        var texture = yield render_selection (include_annotations);
+        if (window.capture != null && window.capture.frame.needed && include_annotations)
+            texture = yield window.capture.frame.render (texture);
+        return texture;
+    }
+
+    // Without the frame in capture mode
+    public async Gdk.Texture render_selection (bool include_annotations = true) throws Error {
         double scale;
         Graphene.Rect region;
         var scene = prepare_export (include_annotations, out scale, out region);
         return yield Renderer.get_default ().render_pixels (scene.document, scale, region);
+    }
+
+    // Exports at the exact size when the aspect ratio is given as a resolution
+    public static void fit_resolution (Composition composition, Scene scene, out double scale, out Graphene.Rect region) {
+        region = Graphene.Rect ().init (0, 0, scene.document.width, scene.document.height);
+        scale = 1.0;
+        int rw = 0, rh = 0;
+        if (composition.frame_enabled && AspectRatio.parse_resolution (composition.aspect_ratio, out rw, out rh)
+            && AspectRatio.check_bounds ((double) rw / rh)) {
+            scale = (double) rw / (int) scene.document.width;
+            region = Graphene.Rect ().init (0, 0, (float) (rw / scale), (float) (rh / scale));
+        }
     }
 
     private Gdk.Texture render_on_gpu () throws Error {
@@ -41,6 +61,12 @@ public class Gd.ExportManager : Object {
         if (scene == null)
             throw new IOError.FAILED ("Nothing to export");
 
+        if (window.capture != null) {
+            region = window.capture.region ();
+            scale = 1.0;
+            return scene;
+        }
+
         double cx, cy, cw, ch;
         window.image_bin.crop_overlay.get_crop_rectangle (out cx, out cy, out cw, out ch);
         var width = (int) scene.document.width;
@@ -50,15 +76,9 @@ public class Gd.ExportManager : Object {
         var pw = ((int) (cw * width)).clamp (1, width - px);
         var ph = ((int) (ch * height)).clamp (1, height - py);
 
-        region = Graphene.Rect ().init (px, py, pw, ph);
-        scale = 1.0;
-        int rw = 0, rh = 0;
-        if (composition.frame_enabled && AspectRatio.parse_resolution (composition.aspect_ratio, out rw, out rh)
-            && AspectRatio.check_bounds ((double) rw / rh)) {
-            scale = (double) rw / width;
-            if (cw >= 1 && ch >= 1)
-                region = Graphene.Rect ().init (0, 0, (float) (rw / scale), (float) (rh / scale));
-        }
+        fit_resolution (composition, scene, out scale, out region);
+        if (cw < 1 || ch < 1)
+            region = Graphene.Rect ().init (px, py, pw, ph);
         return scene;
     }
 
@@ -81,7 +101,7 @@ public class Gd.ExportManager : Object {
         yield file.replace_contents_bytes_async (bytes, null, false, FileCreateFlags.REPLACE_DESTINATION, null, null);
     }
 
-    public async void save_to_file () {
+    public async bool save_to_file () {
         var format = AppConstants.find_export_format (Settings.get_default ().export_format)
                      ?? AppConstants.find_export_format (AppConstants.DEFAULT_EXPORT_FORMAT);
         var dialog = new Gtk.FileDialog () { title = _("Save Image As"), modal = true, initial_name = suggested_name () + format.extensions[0] };
@@ -95,7 +115,7 @@ public class Gd.ExportManager : Object {
         try {
             file = yield dialog.save (window, null);
         } catch (Error e) {
-            return;
+            return false;
         }
         var path = file.get_path ();
         if (path != null) {
@@ -109,12 +129,14 @@ public class Gd.ExportManager : Object {
             window.show_notification (_("Image Saved"), _("Show in Files"), () => {
                 new Gtk.FileLauncher (file).open_containing_folder.begin (window, null);
             });
+            return true;
         } catch (IOError.NOT_SUPPORTED e) {
             window.show_notification (_("Unsupported image file extension"));
         } catch (Error e) {
             window.show_notification (_("Export Failed"));
             warning ("Failed to save image: %s", e.message);
         }
+        return false;
     }
 
     public void copy_to_clipboard (bool silent = false) {

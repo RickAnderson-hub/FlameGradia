@@ -13,8 +13,8 @@ gnome = import('gnome')
 # Project information
 PROJECT_URL = 'https://gradia.alexandervanhee.be/'
 VCS_URL = 'https://github.com/AlexanderVanhee/Gradia'
-BUGTRACKER_URL = 'https://github.com/AlexanderVanhee/Gradia/issues'
-HELP_URL = 'https://github.com/AlexanderVanhee/Gradia/discussions'
+BUGTRACKER_URL = 'https://github.com/RickAnderson-hub/FlameGradia/issues'
+HELP_URL = 'https://github.com/RickAnderson-hub/FlameGradia#readme'
 
 # Constants
 PROJECT_RDNN_NAME = 'be.alexandervanhee.gradia'
@@ -47,6 +47,7 @@ enable_ocr = get_option('enable-ocr')
 conf = configuration_data()
 conf.set('APP_ID', APPLICATION_ID)
 conf.set('ROOT_PATH', ROOT_PATH)
+conf.set('PATH_SUFFIX', APPLICATION_ID.endswith('.Devel') ? '-devel' : '')
 conf.set('PKGDATA_DIR', PKGDATA_DIR)
 conf.set('DATA_DIR', join_paths(get_option('prefix'), get_option('datadir')))
 conf.set('LOCALE_DIR', join_paths(get_option('prefix'), get_option('localedir')))

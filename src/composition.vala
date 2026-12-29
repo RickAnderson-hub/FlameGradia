@@ -12,7 +12,8 @@ public class Gd.Composition : Object, Gdk.Paintable {
     public string aspect_ratio { get; set; default = ""; }
     public int shadow_strength { get; set; }
     public bool auto_balance { get; set; }
-
+    // Shows the bare desktop, whatever frame settings are saved
+    public bool capturing { get; set; }
 
     private Layout layout;
 
@@ -66,7 +67,7 @@ public class Gd.Composition : Object, Gdk.Paintable {
     }
 
     private double shadow_factor {
-        get { return shadow_strength.clamp (0, 10) / 5.0 * frame_progress.clamp (0, 1); }
+        get { return capturing ? 0 : shadow_strength.clamp (0, 10) / 5.0 * frame_progress.clamp (0, 1); }
     }
 
     public double shadow_size {
@@ -85,14 +86,14 @@ public class Gd.Composition : Object, Gdk.Paintable {
         if (image == null)
             return;
 
-        var t = frame_progress.clamp (0, 1);
+        var t = capturing ? 0 : frame_progress.clamp (0, 1);
         if (t >= 1)
             layout = compute_layout (true);
         else if (t <= 0)
             layout = compute_layout (false);
         else
             layout = blend (compute_layout (false), compute_layout (true), t);
-        if (ratio_progress < 1 && ratio_from.width > 0)
+        if (!capturing && ratio_progress < 1 && ratio_from.width > 0)
             layout = blend (ratio_from, layout, ratio_progress.clamp (0, 1));
 
         invalidate_size ();
@@ -133,7 +134,7 @@ public class Gd.Composition : Object, Gdk.Paintable {
         double h = pixel_height;
         double balance_left = 0, balance_top = 0;
 
-        if (auto_balance) {
+        if (auto_balance && !capturing) {
             balance_left = image.analysis.balance.left;
             balance_top = image.analysis.balance.top;
             w += image.analysis.balance.left + image.analysis.balance.right;

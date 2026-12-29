@@ -2,7 +2,7 @@ using Gtk 4.0;
 using Adw 1;
 
 template $GdImageSidebar: Adw.Bin {
-  child: Adw.ToolbarView {
+  child: Adw.ToolbarView toolbar_view {
     top-bar-style: flat;
 
     [top]
@@ -45,6 +45,18 @@ template $GdImageSidebar: Adw.Bin {
         margin-bottom: 12;
         valign: start;
         spacing: 12;
+
+        Picture capture_preview {
+          visible: false;
+          height-request: 160;
+          content-fit: contain;
+          can-shrink: true;
+          alternative-text: _("Preview of the finished image");
+
+          styles [
+            "capture-preview",
+          ]
+        }
 
         $GdDrawingToolsGroup drawing_tools_group {}
 
