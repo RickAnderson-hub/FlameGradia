@@ -1,4 +1,5 @@
-string? take_startup_screenshot (Xdp.ScreenshotFlags flags, int delay_ms) {
+string? take_startup_screenshot (Xdp.ScreenshotFlags flags, int delay_ms, out bool refused) {
+    var failed = false;
     var loop = new MainLoop ();
     string? result = null;
 
@@ -12,6 +13,8 @@ string? take_startup_screenshot (Xdp.ScreenshotFlags flags, int delay_ms) {
                     if (result == null)
                         printerr ("Screenshot failed: Failed to get local file path from URI\n");
                 } catch (Error e) {
+                    // The user cancelling is reported separately, so this is a missing permission
+                    failed = e is IOError.FAILED;
                     printerr ("Screenshot failed: %s\n", e.message);
                 }
                 loop.quit ();
@@ -28,6 +31,7 @@ string? take_startup_screenshot (Xdp.ScreenshotFlags flags, int delay_ms) {
     else
         start ();
     loop.run ();
+    refused = failed;
     return result;
 }
 
@@ -76,13 +80,17 @@ int main (string[] args) {
 
     if (mode == "INTERACTIVE" || mode == "FULL") {
         var bus = register_with_portal ();
-        var path = take_startup_screenshot (Xdp.ScreenshotFlags.NONE, delay);
+        bool refused;
+        var path = take_startup_screenshot (Xdp.ScreenshotFlags.NONE, delay, out refused);
         bus = null;
-        if (path == null) {
+        if (refused) {
+            argv += "--ask-permission=" + mode;
+        } else if (path == null) {
             printerr ("Screenshot was cancelled or failed. Exiting.\n");
             return 1;
         }
-        argv += (mode == "INTERACTIVE" ? "--capture-file=" : "--screenshot-file=") + path;
+        if (path != null)
+            argv += (mode == "INTERACTIVE" ? "--capture-file=" : "--screenshot-file=") + path;
     }
 
     var stdin_image = Gd.App.read_image_from_stdin ();

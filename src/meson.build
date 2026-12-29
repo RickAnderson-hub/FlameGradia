@@ -11,6 +11,7 @@ gradia_sources = files(
   'capture-frame.vala',
   'capture-layout.vala',
   'capture-mode.vala',
+  'capture-permission.vala',
   'capture-selection.vala',
   'color-wheel.vala',
   'colors.vala',

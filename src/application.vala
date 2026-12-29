@@ -101,7 +101,7 @@ public class Gd.App : Adw.Application {
             call_daemon ("Ping");
     }
 
-    private void take_screenshot (bool capture) {
+    public void take_screenshot (bool capture, MainWindow? origin = null) {
         hold ();
         var portal = new Xdp.Portal ();
         portal.take_screenshot.begin (null, Xdp.ScreenshotFlags.NONE, null, (obj, res) => {
@@ -109,11 +109,14 @@ public class Gd.App : Adw.Application {
                 var uri = portal.take_screenshot.end (res);
                 var path = uri != null ? File.new_for_uri (uri).get_path () : null;
                 if (path != null && capture)
-                    open_capture.begin (path);
+                    open_capture.begin (path, origin);
                 else if (path != null)
                     open_window (null, path);
+            } catch (IOError.FAILED e) {
+                new CapturePermission (this, capture, origin).present ();
             } catch (Error e) {
                 warning ("Screenshot failed: %s", e.message);
+                origin?.reveal ();
             }
             release ();
         });
@@ -157,6 +160,9 @@ public class Gd.App : Adw.Application {
             }
             if (arg.has_prefix ("--screenshot-file=")) {
                 screenshot_file = arg.substring ("--screenshot-file=".length);
+            } else if (arg.has_prefix ("--ask-permission=")) {
+                new CapturePermission (this, arg.has_suffix ("INTERACTIVE")).present ();
+                return 0;
             } else if (arg.has_prefix ("--capture-file=")) {
                 capture_file = arg.substring ("--capture-file=".length);
             } else if (arg.has_prefix ("--ocr-file=")) {

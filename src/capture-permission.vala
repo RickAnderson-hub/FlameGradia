@@ -1,0 +1,66 @@
+// GNOME only shows its permission prompt for the focused app, and a keyboard shortcut has no window.
+// This window asks once, and then takes the screenshot that was requested.
+public class Gd.CapturePermission : Adw.ApplicationWindow {
+    private const uint HIDE_DELAY = 300;
+
+    private bool capture;
+    private MainWindow? origin;
+    private Gtk.Button button;
+    private Adw.StatusPage page;
+    private bool done;
+
+    public CapturePermission (App app, bool capture, MainWindow? origin = null) {
+        Object (application: app, title: _("Allow Screenshots"), default_width: 440, default_height: 460, resizable: false);
+        this.capture = capture;
+        this.origin = origin;
+    }
+
+    construct {
+        button = new Gtk.Button.with_label (_("Continue")) {
+            halign = Gtk.Align.CENTER, css_classes = { "suggested-action", "pill" }
+        };
+        button.clicked.connect (() => ask.begin ());
+        page = new Adw.StatusPage () {
+            icon_name = "screenshooter-symbolic",
+            title = _("Allow Screenshots"),
+            description = _("Gradia needs your permission to capture the screen. You only have to allow this once."),
+            child = button
+        };
+        var view = new Adw.ToolbarView () { content = page };
+        view.add_top_bar (new Adw.HeaderBar () { show_title = false });
+        content = view;
+        default_widget = button;
+        focus_widget = button;
+        close_request.connect (() => {
+            if (!done)
+                origin?.reveal ();
+            return false;
+        });
+    }
+
+    private async void ask () {
+        button.sensitive = false;
+        application.hold ();
+        try {
+            // This image still shows this window, so it is only good for getting the permission
+            var trial = yield new Xdp.Portal ().take_screenshot (null, Xdp.ScreenshotFlags.NONE, null);
+            File.new_for_uri (trial).trash ();
+        } catch (Error e) {
+            info ("No permission to take screenshots: %s", e.message);
+            page.description = _("The screenshot was not allowed. You can try again, or allow it for Gradia in the system settings.");
+            button.sensitive = true;
+            application.release ();
+            return;
+        }
+
+        done = true;
+        var app = (App) application;
+        hide ();
+        Timeout.add (HIDE_DELAY, () => {
+            app.take_screenshot (capture, origin);
+            app.release ();
+            destroy ();
+            return Source.REMOVE;
+        });
+    }
+}
