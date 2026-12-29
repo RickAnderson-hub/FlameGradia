@@ -22,4 +22,4 @@ Examples:
   gradia --screenshot=FULL --delay=1500   Take full screenshot after 1.5 second delay
   cat image.png | gradia       Open image from standard input (stdin)
 
-Report bugs to: https://github.com/alexandervanhee/gradia
+Report bugs to: https://github.com/RickAnderson-hub/FlameGradia/issues

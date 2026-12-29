@@ -2,71 +2,53 @@
   <img src="data/icons/hicolor/scalable/apps/be.alexandervanhee.gradia.svg" alt="Gradia Logo" height="128">
 </p>
 
-<h1 align="center">Gradia</h1>
-<p align="center"><em>Make your screenshots ready for the world.</em></p>
+<h1 align="center">FlameGradia</h1>
+<p align="center"><em>Flameshot's capture overlay, built on Gradia, for GNOME.</em></p>
 
-<p align="center">
-  On social media, it's often hard to control how your images appear to others.
-  Transparent or oddly sized images—like screenshots—often don't display well.
-  Fixing these issues can feel like more trouble than it's worth.
-</p>
+FlameGradia is a fork of [Gradia](https://github.com/AlexanderVanhee/Gradia) with a capture overlay modelled on [Flameshot](https://flameshot.org/).
 
-<p align="center">
-  Gradia aims to alleviate that problem by allowing you to quickly edit images to address these issues,
-  while also offering options to enhance their overall appearance.
-</p>
+## Why this exists
 
-<div align="center">
-  <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 1em;">
-    <a href="https://flathub.org/apps/be.alexandervanhee.gradia">
-      <img width="190" alt="Download on Flathub" src="https://flathub.org/api/badge?locale=en" />
-    </a>
-    <a href="https://snapcraft.io/gradia">
-      <img alt="Get it from the Snap Store" src="https://snapcraft.io/en/dark/install.svg" />
-    </a>
-  </div>
-</div>
+I love Flameshot, but it doesn't work well for me on pure GNOME. Gradia is great and fits GNOME well, but I like Flameshot's UI. So this project puts the two together: the way Flameshot looks and works, on top of the app Gradia already is.
 
-<div align="center" style="display:flex; justify-content:center; align-items:center; gap:12px;">
-    <a href="https://apps.gnome.org/Gradia/" style="display:flex; align-items:center;">
-        <img src="https://circle.gnome.org/assets/button/badge.svg"
-             alt="GNOME Circle"
-             style="height:30px; width:auto; display:block;">
-    </a>
-    <a href="https://ko-fi.com/alexandervanhee" style="display:flex; align-items:center;">
-        <img src="https://ko-fi.com/img/githubbutton_sm.svg"
-             alt="ko-fi"
-             style="height:30px; width:auto; display:block;">
-    </a>
-</div>
+## What it adds to Gradia
 
----
-<p align="center" style="display: flex; justify-content: center; gap: 1em; flex-wrap: wrap;">
-  <img alt="Flathub Downloads" src="https://img.shields.io/flathub/downloads/be.alexandervanhee.gradia?logoColor=%234ec9a2&label=Flathub%20installs" />
-  <img alt="Flathub Version" src="https://img.shields.io/flathub/v/be.alexandervanhee.gradia?label=Flathub%20version" />
-  <img alt="gradia" src="https://snapcraft.io/gradia/badge.svg" />
-  <img alt="GitHub License" src="https://img.shields.io/github/license/AlexanderVanhee/Gradia" />
-</p>
+- **Capture overlay:** taking a screenshot freezes and dims the desktop. Drag to select an area and annotate it in place.
+- **Buttons around the selection:** the tools sit in round buttons next to the area you selected.
+- **Flameshot's controls:** the mouse wheel changes thickness, right-click opens a color wheel, and the tool shortcuts follow Flameshot's.
+- **Gradia's extras in a side panel:** press <kbd>Space</kbd> for backgrounds, padding, rounded corners and shadows.
+- **Continue in the editor:** press <kbd>Ctrl</kbd>+<kbd>O</kbd> to open the selection in Gradia's normal editor, with your annotations still editable.
 
+| Key | In the overlay |
+|---|---|
+| <kbd>Enter</kbd> or <kbd>Ctrl</kbd>+<kbd>C</kbd> | Copy and close |
+| <kbd>Ctrl</kbd>+<kbd>S</kbd> | Save |
+| <kbd>Space</kbd> | Open or close the side panel |
+| <kbd>Ctrl</kbd>+<kbd>O</kbd> | Continue in the editor |
+| <kbd>Esc</kbd> | Close the panel, then cancel |
 
-Gradia allows you to quickly modify screenshots of application windows to put them better in context.
+To open the overlay with a key, add a custom shortcut in GNOME's keyboard settings that runs `gradia --screenshot`, using the full path to your FlameGradia build if Gradia is installed too.
 
-> [!IMPORTANT]
-> The [GNOME Code of Conduct](https://conduct.gnome.org) applies to this project, including this repository.
+## Credits
+
+This project stands on the work of two others:
+
+- **[Gradia](https://github.com/AlexanderVanhee/Gradia)** by Alexander Vanhee and its contributors and translators. FlameGradia is their app with changes on top: the editor, annotation tools, backgrounds, rendering and export all come from Gradia. If you find it useful, please [support Gradia's author](https://ko-fi.com/alexandervanhee).
+- **[Flameshot](https://github.com/flameshot-org/flameshot)** by its contributors. The overlay's design comes from Flameshot: the selection, the button layout, the colors and the controls. It is reimplemented here in Vala, following the values and button placement rules in Flameshot's source.
+
+FlameGradia is not affiliated with or endorsed by either project. Please report problems with this fork here, not to them.
+
+If you don't need the overlay, get the original Gradia from [Flathub](https://flathub.org/apps/be.alexandervanhee.gradia) or the [Snap Store](https://snapcraft.io/gradia). Those packages do not include the changes in this fork.
 
 ## Screenshots
+
+These show the editor, from the original Gradia.
 
 <div align="center" style="display: flex; justify-content: center; align-items: center; gap: 5%;">
   <img src="screenshots/showcase.png" alt="Showcase screenshot" style="height:300px; object-fit: contain;">
   <img src="screenshots/home.png" alt="Home screenshot" style="height:300px; object-fit: contain;">
 </div>
 
-
-## Unofficial packages
-> [!WARNING]
-> These methods are not officially supported. Issues related to packaging in these methods should be reported outside this project's bug tracker.
-
-[![Packaging status](https://repology.org/badge/vertical-allrepos/gradia.svg?columns=3)](https://repology.org/project/gradia/versions)
 
 ## How to build
 
@@ -77,3 +59,8 @@ Gradia allows you to quickly modify screenshots of application windows to put th
 3. Once cloned, locate the dropdown menu next to the `be.alexandervanhee.gradia.json` text at the top of the screen.
 4. In the dropdown, use the **Active Configuration** option to select either the *Devel* Flatpak build file or the regular one, then press the **Run** button.
 
+## License
+
+FlameGradia is licensed under the [GNU General Public License v3](COPYING), like Gradia.
+
+This project follows the [GNOME Code of Conduct](CODE_OF_CONDUCT.md).

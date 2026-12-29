@@ -19,7 +19,7 @@ public class Gd.Dialogs {
             version = Config.VERSION,
             comments = _("Make your images ready for all"),
             website = "https://github.com/AlexanderVanhee/Gradia",
-            issue_url = "https://github.com/AlexanderVanhee/Gradia/issues",
+            issue_url = Config.BUGTRACKER_URL,
             developer_name = "Alexander Vanhee",
             developers = {
                 "Alexander Vanhee https://github.com/AlexanderVanhee",

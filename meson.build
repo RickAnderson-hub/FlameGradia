@@ -13,8 +13,8 @@ gnome = import('gnome')
 # Project information
 PROJECT_URL = 'https://gradia.alexandervanhee.be/'
 VCS_URL = 'https://github.com/AlexanderVanhee/Gradia'
-BUGTRACKER_URL = 'https://github.com/AlexanderVanhee/Gradia/issues'
-HELP_URL = 'https://github.com/AlexanderVanhee/Gradia/discussions'
+BUGTRACKER_URL = 'https://github.com/RickAnderson-hub/FlameGradia/issues'
+HELP_URL = 'https://github.com/RickAnderson-hub/FlameGradia#readme'
 
 # Constants
 PROJECT_RDNN_NAME = 'be.alexandervanhee.gradia'
