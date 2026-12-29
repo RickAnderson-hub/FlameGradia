@@ -18,6 +18,7 @@ public class Gd.MainWindow : Adw.ApplicationWindow {
         get { return _image; }
     }
     public bool show_close_confirmation { get; set; default = false; }
+    public CaptureMode? capture { get; private set; }
     public bool image_ready { get; private set; default = false; }
     private bool uploading = false;
 
@@ -62,6 +63,49 @@ public class Gd.MainWindow : Adw.ApplicationWindow {
         }
     }
 
+    public MainWindow.for_capture (App app, LoadedImage image, MainWindow? origin) {
+        Object (application: app);
+
+        composition.capturing = true;
+        setup_actions ();
+        setup_accelerator_handling ();
+        split_view.collapsed = true;
+        split_view.show_sidebar = false;
+        split_view.enable_show_gesture = split_view.enable_hide_gesture = false;
+        main_stack.transition_type = Gtk.StackTransitionType.NONE;
+        main_stack.visible_child_name = "main";
+        image_bin.stack.transition_type = Gtk.StackTransitionType.NONE;
+        set_image (image);
+        sidebar.set_capturing (true);
+        sidebar.visible = true;
+        capture = new CaptureMode (this, image.file, origin);
+        fullscreen ();
+    }
+
+    public bool panel_open {
+        get { return split_view.show_sidebar; }
+        set { split_view.show_sidebar = value; }
+    }
+
+    // Turns a finished capture into a normal editor window
+    public void leave_capture (LoadedImage image, DrawingAction[] annotations, double dx, double dy) {
+        capture = null;
+        composition.capturing = false;
+        sidebar.set_capturing (false);
+        image_bin.set_capturing (false);
+        split_view.collapsed = false;
+        split_view.show_sidebar = true;
+        split_view.enable_show_gesture = split_view.enable_hide_gesture = true;
+        image_bin.stack.add_css_class ("view");
+        toolbar_view.top_bar_style = Adw.ToolbarStyle.RAISED;
+        show_close_confirmation = true;
+        set_image (image);
+        drawing_overlay.adopt_actions (annotations, dx, dy);
+        import_manager.track_screenshot (image.file);
+        unfullscreen ();
+        present ();
+    }
+
     construct {
         if (Config.BUILD_TYPE == "debug")
             add_css_class ("devel");
@@ -88,6 +132,9 @@ public class Gd.MainWindow : Adw.ApplicationWindow {
         _sidebar.set_size_request (SIDEBAR_WIDTH, -1);
         bind_composition ();
         split_view.sidebar = _sidebar;
+        var initial = composition.capturing ? DrawingMode.SELECT
+                                            : DrawingMode.from_name (Settings.get_default ().draw_mode, DrawingMode.SELECT);
+        _sidebar.drawing_tools_group.connect_to (this, initial);
     }
 
     private void bind_composition () {
@@ -182,20 +229,34 @@ public class Gd.MainWindow : Adw.ApplicationWindow {
         create_action ("del-selected", () => drawing_overlay.remove_selected_action (), { "Delete" }, true, null, true);
         create_action ("cut-selection", () => drawing_overlay.cut_selection (), { "<Primary>x" }, true, null, true);
         create_action ("copy-selection", () => {
-            if (!drawing_overlay.copy_selection () && ((SimpleAction) lookup_action ("copy")).get_enabled ())
+            if (capture != null)
+                capture.copy.begin ();
+            else if (!drawing_overlay.copy_selection () && ((SimpleAction) lookup_action ("copy")).get_enabled ())
                 copy_image.begin ();
         }, { "<Primary>c" }, true, null, true);
 
         create_action ("open-folder", () => open_loaded_image_folder (), null, false);
-        create_action ("save", () => export_manager.save_to_file.begin (), { "<Primary>s" }, false);
-        create_action ("copy", () => copy_image.begin (), null, false);
+        create_action ("save", () => {
+            if (capture != null)
+                capture.save.begin ();
+            else
+                export_manager.save_to_file.begin ();
+        }, { "<Primary>s" }, false);
+        create_action ("copy", () => {
+            if (capture != null)
+                capture.copy.begin ();
+            else
+                copy_image.begin ();
+        }, null, false);
         create_action ("command", () => request_upload (), { "<Primary>m" });
 
         create_action ("aspect-ratio-crop", (p) => image_bin.set_aspect_ratio (p.get_double ()), null, true, "d");
         create_action ("crop", () => image_bin.on_toggle_crop (), { "<Primary>r" });
         create_action ("crop-back", () => image_bin.crop_back ());
         create_action ("escape", () => {
-            if (image_bin.crop_enabled)
+            if (capture != null)
+                capture.escape ();
+            else if (image_bin.crop_enabled)
                 image_bin.crop_back ();
             else
                 drawing_overlay.deselect ();
@@ -220,9 +281,14 @@ public class Gd.MainWindow : Adw.ApplicationWindow {
 
         foreach (var mode in DrawingMode.ALL) {
             var m = mode;
-            create_action ("set-drawing-mode-" + mode.to_name ().down (), () => sidebar.set_drawing_mode (m),
+            create_action ("set-drawing-mode-" + mode.to_name ().down (), () => switch_tool (() => sidebar.set_drawing_mode (m)),
                            mode.shortcuts (), true, null, true);
         }
+
+        create_action ("draw-line", () => switch_tool (() => sidebar.drawing_tools_group.set_line_tool (LineStyle.LINE)),
+                       { "d", "l" }, true, null, true);
+        create_action ("draw-arrow", () => switch_tool (() => sidebar.drawing_tools_group.set_line_tool (LineStyle.ARROW)),
+                       { "a" }, true, null, true);
 
         var undo = create_action ("undo", () => drawing_overlay.undo (), { "<Primary>z" }, true, null, true);
         var redo = create_action ("redo", () => drawing_overlay.redo (), { "<Primary><Shift>z" }, true, null, true);
@@ -235,6 +301,13 @@ public class Gd.MainWindow : Adw.ApplicationWindow {
         create_action ("delete-screenshots", () => Dialogs.present_delete_screenshots_dialog.begin (this, import_manager.get_screenshot_uris ()),
                        { "<Primary><Shift>d" }, false);
         create_action ("preferences", () => new PreferencesWindow ().present (this), { "<primary>comma" });
+    }
+
+    // A selected annotation would otherwise keep the tools busy with its own options
+    private void switch_tool (ToastCallback change) {
+        if (capture != null)
+            drawing_overlay.deselect ();
+        change ();
     }
 
     private void setup_accelerator_handling () {
@@ -271,7 +344,7 @@ public class Gd.MainWindow : Adw.ApplicationWindow {
         if (image == null)
             return;
         Gdk.Texture texture;
-        if (image_bin.crop_overlay.has_crop ()) {
+        if (capture != null || image_bin.crop_overlay.has_crop ()) {
             try {
                 texture = yield export_manager.render (false);
             } catch (Error e) {
@@ -285,6 +358,10 @@ public class Gd.MainWindow : Adw.ApplicationWindow {
     }
 
     private bool on_close_request () {
+        if (capture != null) {
+            capture.cancel ();
+            return true;
+        }
         var settings = Settings.get_default ();
         switch (settings.exit_method) {
         case "confirm":
@@ -339,6 +416,16 @@ public class Gd.MainWindow : Adw.ApplicationWindow {
         } else {
             on_close_finished ();
         }
+    }
+
+    public void close_now () {
+        on_close_finished ();
+    }
+
+    // Brings the window back after it was hidden for a screenshot
+    public void reveal () {
+        opacity = 1;
+        present ();
     }
 
     private void on_close_finished () {

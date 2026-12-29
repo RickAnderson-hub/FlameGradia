@@ -348,3 +348,63 @@ angle-selector:focus-visible {
   padding-right: 4px;
   min-width: 0;
 }
+
+/* Flameshot-like colors */
+:root {
+  --accent-bg-color: #740096;
+  --accent-fg-color: #ffffff;
+}
+
+.capture-button {
+  background: #740096;
+  color: white;
+  border-radius: 9999px;
+  min-width: 40px;
+  min-height: 40px;
+  padding: 0;
+  box-shadow: 0 1px 4px alpha(black, 0.5);
+  animation: capture-button-in 80ms ease-in-out;
+}
+
+.capture-button:hover {
+  background: #8f1fb0;
+}
+
+.capture-button.active,
+.capture-button:active {
+  background: #270032;
+}
+
+.capture-button:disabled {
+  color: alpha(white, 0.4);
+  filter: none;
+  opacity: 1;
+}
+
+@keyframes capture-button-in {
+  from { transform: scale(0); }
+  to { transform: scale(1); }
+}
+
+.capture-hint {
+  color: white;
+}
+
+.color-wheel > contents {
+  background: none;
+  border: none;
+  box-shadow: none;
+  padding: 0;
+}
+
+.capture-panel-button {
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
+  min-width: 28px;
+  min-height: 64px;
+}
+
+.capture-preview {
+  background-color: alpha(currentColor, 0.08);
+  border-radius: 9px;
+}

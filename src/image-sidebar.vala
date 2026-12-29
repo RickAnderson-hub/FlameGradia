@@ -18,6 +18,9 @@ public class Gd.ImageSidebar : Adw.Bin {
     [GtkChild] public unowned Adw.ActionRow processed_size_row;
     [GtkChild] private unowned AspectRatioSelector aspect_ratio_selector;
     [GtkChild] private unowned Adw.PreferencesGroup image_options_group;
+    [GtkChild] private unowned Adw.PreferencesGroup file_info_group;
+    [GtkChild] private unowned Adw.ToolbarView toolbar_view;
+    [GtkChild] public unowned Gtk.Picture capture_preview;
 
     public BackgroundSelector background_selector { get; private set; }
 
@@ -100,6 +103,12 @@ public class Gd.ImageSidebar : Adw.Bin {
         aspect_ratio_selector.visible = !disabled;
         corner_radius_row.visible = editing || !disabled;
         shadow_strength_row.visible = editing || !disabled;
+    }
+
+    public void set_capturing (bool capturing) {
+        toolbar_view.reveal_top_bars = !capturing;
+        capture_preview.visible = capturing;
+        file_info_group.visible = !capturing;
     }
 
     public void set_drawing_mode (DrawingMode mode) {

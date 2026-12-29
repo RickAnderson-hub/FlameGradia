@@ -140,18 +140,23 @@ public class Gd.ImportManager : Object {
     private async void do_take_screenshot () {
         try {
             portal = portal ?? new Xdp.Portal.initable_new ();
-            open_screenshot (File.new_for_uri (yield portal.take_screenshot (null, Xdp.ScreenshotFlags.INTERACTIVE, null)));
+            var file = File.new_for_uri (yield portal.take_screenshot (null, Xdp.ScreenshotFlags.NONE, null));
+            ((App) window.application).open_capture.begin (file.get_path (), window);
         } catch (Error e) {
             warning ("Screenshot error: %s", e.message);
+            window.reveal ();
             window.show_notification (_("Screenshot cancelled"));
         }
-        window.opacity = 1;
-        window.present ();
+    }
+
+    // Lets the user delete the file later, like any other screenshot taken from here
+    public void track_screenshot (File file) {
+        screenshot_uris.add (file.get_uri ());
+        update_delete_action_state ();
     }
 
     public void open_screenshot (File file) {
-        screenshot_uris.add (file.get_uri ());
-        update_delete_action_state ();
+        track_screenshot (file);
         open (file, ImageOrigin.SCREENSHOT);
     }
 

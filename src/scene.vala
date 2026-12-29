@@ -122,7 +122,7 @@ public class Gd.Scene : Object {
     }
 
     private bool update_background (Composition composition) {
-        var progress = composition.frame_progress.clamp (0, 1);
+        var progress = composition.capturing ? 0 : composition.frame_progress.clamp (0, 1);
         var source = progress > 0 ? composition.background : null;
         var key = source != null ? source.get_name () + source.to_json () : "";
         var closing = !composition.frame_enabled && progress > 0;

@@ -52,13 +52,13 @@ public enum Gd.DrawingMode {
     public string[] shortcuts () {
         switch (this) {
         case SELECT: return { "0", "KP_0", "grave", "s" };
-        case PEN: return { "1", "KP_1", "d", "p" };
+        case PEN: return { "1", "KP_1", "p" };
         case TEXT: return { "2", "KP_2", "t" };
-        case ARROW: return { "3", "KP_3", "4", "KP_4", "a", "l" };
+        case ARROW: return { "3", "KP_3", "4", "KP_4" };
         case SQUARE: return { "5", "KP_5", "r" };
-        case CIRCLE: return { "6", "KP_6", "o" };
-        case HIGHLIGHTER: return { "7", "KP_7", "h" };
-        case CENSOR: return { "8", "KP_8", "c" };
+        case CIRCLE: return { "6", "KP_6", "o", "c" };
+        case HIGHLIGHTER: return { "7", "KP_7", "h", "m" };
+        case CENSOR: return { "8", "KP_8", "b" };
         case SPOTLIGHT: return { "f" };
         default: return { "9", "KP_9", "n" };
         }

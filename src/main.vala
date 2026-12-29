@@ -31,6 +31,23 @@ string? take_startup_screenshot (Xdp.ScreenshotFlags flags, int delay_ms) {
     return result;
 }
 
+// Tells the portal who is asking, so that GNOME stores the screenshot permission for Gradia only.
+// The registration belongs to the returned connection, which has to stay open during the capture.
+DBusConnection? register_with_portal () {
+    if (FileUtils.test ("/.flatpak-info", FileTest.EXISTS) || Environment.get_variable ("SNAP") != null)
+        return null;
+    DBusConnection? bus = null;
+    try {
+        bus = Bus.get_sync (BusType.SESSION);
+        bus.call_sync ("org.freedesktop.portal.Desktop", "/org/freedesktop/portal/desktop",
+                       "org.freedesktop.host.portal.Registry", "Register",
+                       new Variant ("(sa{sv})", Config.APP_ID, null), null, DBusCallFlags.NONE, 1000);
+    } catch (Error e) {
+        info ("Could not register with the portal: %s", e.message);
+    }
+    return bus;
+}
+
 int main (string[] args) {
     // Keeps glibc from raising the threshold, so freed image buffers go back to the system
     Malloc.set_option (Malloc.MMAP_THRESHOLD, 1024 * 1024);
@@ -43,7 +60,7 @@ int main (string[] args) {
     string? mode = null;
     var delay = 0;
     foreach (var arg in args[1:args.length]) {
-        if (arg.has_prefix ("--screenshot-file")) {
+        if (arg.has_prefix ("--screenshot-file") || arg.has_prefix ("--capture-file")) {
             continue;
         } else if (arg.has_prefix ("--screenshot")) {
             var parts = arg.split ("=", 2);
@@ -58,13 +75,14 @@ int main (string[] args) {
     }
 
     if (mode == "INTERACTIVE" || mode == "FULL") {
-        var flags = mode == "INTERACTIVE" ? Xdp.ScreenshotFlags.INTERACTIVE : Xdp.ScreenshotFlags.NONE;
-        var path = take_startup_screenshot (flags, delay);
+        var bus = register_with_portal ();
+        var path = take_startup_screenshot (Xdp.ScreenshotFlags.NONE, delay);
+        bus = null;
         if (path == null) {
             printerr ("Screenshot was cancelled or failed. Exiting.\n");
             return 1;
         }
-        argv += "--screenshot-file=" + path;
+        argv += (mode == "INTERACTIVE" ? "--capture-file=" : "--screenshot-file=") + path;
     }
 
     var stdin_image = Gd.App.read_image_from_stdin ();
