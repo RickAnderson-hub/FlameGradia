@@ -19,8 +19,8 @@ msgstr ""
 
 #: data/be.alexandervanhee.gradia.desktop.in.in:2
 #: data/be.alexandervanhee.gradia.metainfo.xml.in.in:11
-msgid "Gradia"
-msgstr "Gradia"
+msgid "FlameGradia"
+msgstr "FlameGradia"
 
 #: data/be.alexandervanhee.gradia.desktop.in.in:3
 msgid "Make your images ready for the world"
@@ -48,10 +48,10 @@ msgstr "Dodaj bilješke tvojim snimkama ekrana"
 
 #: data/be.alexandervanhee.gradia.metainfo.xml.in.in:15
 msgid ""
-"Gradia helps you get your screenshots ready for sharing, whether quickly "
+"FlameGradia helps you get your screenshots ready for sharing, whether quickly "
 "with friends or colleagues, or professionally with the entire world."
 msgstr ""
-"Gradia pomaže u pripremanju tvojih snimki ekrana za dijeljenje, bilo brzo s "
+"FlameGradia pomaže u pripremanju tvojih snimki ekrana za dijeljenje, bilo brzo s "
 "prijateljima ili kolegama ili profesionalno s cijelim svijetom."
 
 #: data/be.alexandervanhee.gradia.metainfo.xml.in.in:16
@@ -121,8 +121,8 @@ msgid "Image"
 msgstr "Slika"
 
 #: data/ui/confirm_close_dialog.blp:5
-msgid "Close Gradia?"
-msgstr "Zatvoriti aplikaciju Gradia?"
+msgid "Close FlameGradia?"
+msgstr "Zatvoriti aplikaciju FlameGradia?"
 
 #: data/ui/confirm_close_dialog.blp:6
 msgid "Are you sure you want to exit? All unsaved changes will be lost."
@@ -311,8 +311,8 @@ msgid "Keyboard Shortcuts"
 msgstr "Tipkovni prečaci"
 
 #: data/ui/image_sidebar.blp:243 data/ui/welcome_page.blp:93
-msgid "About Gradia"
-msgstr "O aplikaciji Gradia"
+msgid "About FlameGradia"
+msgstr "O aplikaciji FlameGradia"
 
 #: data/ui/image_stack.blp:8 data/ui/welcome_page.blp:15
 msgid "Drop Image Here"
@@ -490,7 +490,7 @@ msgid ""
 "1. Go to <b>Settings</b> → <b>Keyboard</b> → <b>View and Customize "
 "Shortcuts</b> → <b>Custom Shortcuts</b>.\n"
 "2. Click the <b>+</b> button to create a new shortcut.\n"
-"3. Set the <b>Name</b> to something like <i>Open Gradia with Screenshot</"
+"3. Set the <b>Name</b> to something like <i>Open FlameGradia with Screenshot</"
 "i>.\n"
 "4. For the <b>Command</b>, copy one of the commands below:"
 msgstr ""
@@ -501,7 +501,7 @@ msgstr ""
 "1. Idi na <b>Postavke</b> → <b>Tipkovnica</b> → <b>Prikaži i prilagodi "
 "prečace</b> → <b>Prilagođeni prečaci</b>.\n"
 "2. Pritisni <b>gumb +</b> za stvaranje novog prečaca.\n"
-"3. <b>Postavi ime</b> na nešto poput <i>Otvori Gradia sa snimkom ekrana</"
+"3. <b>Postavi ime</b> na nešto poput <i>Otvori FlameGradia sa snimkom ekrana</"
 "i>.\n"
 "4. Za <b>naredbu</b> kopiraj jednu od naredbi u nastavku:"
 

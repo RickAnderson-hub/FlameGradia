@@ -1,7 +1,7 @@
 # List of source files containing translatable strings.
 # Please keep this file sorted alphabetically.
-data/be.alexandervanhee.gradia.desktop.in.in
-data/be.alexandervanhee.gradia.metainfo.xml.in.in
+data/io.github.rickanderson_hub.FlameGradia.desktop.in.in
+data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in
 src/app-constants.vala
 src/application.vala
 src/aspect-ratio-button.vala

@@ -23,8 +23,8 @@ msgstr ""
 #: data/be.alexandervanhee.gradia.desktop.in.in:2
 #: data/be.alexandervanhee.gradia.metainfo.xml.in.in:11
 #, fuzzy
-msgid "Gradia"
-msgstr "Gradia"
+msgid "FlameGradia"
+msgstr "FlameGradia"
 
 #: data/be.alexandervanhee.gradia.desktop.in.in:3
 msgid "Make your images ready for the world"
@@ -54,10 +54,10 @@ msgstr "pripomni"
 
 #: data/be.alexandervanhee.gradia.metainfo.xml.in.in:15
 msgid ""
-"Gradia helps you get your screenshots ready for sharing, whether quickly "
+"FlameGradia helps you get your screenshots ready for sharing, whether quickly "
 "with friends or colleagues, or professionally with the entire world."
 msgstr ""
-"Gradia vam pomaga pripraviti posnetke zaslona za deljenje, pa naj bo to "
+"FlameGradia vam pomaga pripraviti posnetke zaslona za deljenje, pa naj bo to "
 "hitro s prijatelji oz. sodelavci ali pa profesionalno s celim svetom."
 
 #: data/be.alexandervanhee.gradia.metainfo.xml.in.in:16
@@ -237,7 +237,7 @@ msgstr "_Slika"
 
 #: src/confirm_close_dialog.blp:5
 #, fuzzy
-msgid "Close Gradia?"
+msgid "Close FlameGradia?"
 msgstr "Ali želite zapreti Gradio?"
 
 #: src/confirm_close_dialog.blp:6
@@ -742,8 +742,8 @@ msgstr "D_onirajte Gradii"
 
 #: src/image_sidebar.blp:344 src/welcome_page.blp:130
 #, fuzzy
-msgid "_About Gradia"
-msgstr "_O programu Gradia"
+msgid "_About FlameGradia"
+msgstr "_O programu FlameGradia"
 
 #: src/image_stack.blp:24
 msgid "Back"

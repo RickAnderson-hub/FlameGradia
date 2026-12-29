@@ -1,9 +1,9 @@
 {
-  "id": "be.alexandervanhee.gradia",
+  "id": "io.github.rickanderson_hub.FlameGradia.Devel",
   "runtime": "org.gnome.Platform",
   "runtime-version": "51",
   "sdk": "org.gnome.Sdk",
-  "command": "gradia",
+  "command": "flamegradia",
   "finish-args": [
     "--share=ipc",
     "--socket=fallback-x11",
@@ -79,11 +79,11 @@
       ]
     },
     {
-      "name": "gradia",
+      "name": "flamegradia",
       "builddir": true,
       "buildsystem": "meson",
       "config-opts": [
-        "-Dbuildtype=release"
+        "-Dbuildtype=debug"
       ],
       "sources": [
         {

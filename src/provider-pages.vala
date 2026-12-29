@@ -42,7 +42,7 @@ public class Gd.ProviderListPage : Adw.NavigationPage {
     }
 
     private async void load_providers () {
-        var url = "https://gradia.alexandervanhee.be/upload-providers/%s.json".printf (Config.RELEASE_VER);
+        var url = "https://gradia.alexandervanhee.be/upload-providers/%s.json".printf (Config.GRADIA_VERSION);
         try {
             var providers = Misc.parse_json_object ((string) (yield Http.fetch (url)).get_data ());
             if (providers == null)

@@ -21,8 +21,8 @@ msgstr ""
 
 #: data/be.alexandervanhee.gradia.desktop.in.in:2
 #: data/be.alexandervanhee.gradia.metainfo.xml.in.in:11
-msgid "Gradia"
-msgstr "Gradia"
+msgid "FlameGradia"
+msgstr "FlameGradia"
 
 #: data/be.alexandervanhee.gradia.desktop.in.in:3
 msgid "Make your images ready for the world"
@@ -50,10 +50,10 @@ msgstr "Anote suas capturas de tela"
 
 #: data/be.alexandervanhee.gradia.metainfo.xml.in.in:15
 msgid ""
-"Gradia helps you get your screenshots ready for sharing, whether quickly "
+"FlameGradia helps you get your screenshots ready for sharing, whether quickly "
 "with friends or colleagues, or professionally with the entire world."
 msgstr ""
-"Gradia ajuda você a preparar suas capturas de tela para compartilhar, seja "
+"FlameGradia ajuda você a preparar suas capturas de tela para compartilhar, seja "
 "rapidamente com amigos ou colegas, ou profissionalmente com o mundo inteiro."
 
 #: data/be.alexandervanhee.gradia.metainfo.xml.in.in:16
@@ -219,8 +219,8 @@ msgid "_Image"
 msgstr "_Imagem"
 
 #: src/confirm_close_dialog.blp:5
-msgid "Close Gradia?"
-msgstr "Fechar o Gradia?"
+msgid "Close FlameGradia?"
+msgstr "Fechar o FlameGradia?"
 
 #: src/confirm_close_dialog.blp:6
 msgid "Are you sure you want to exit? All unsaved changes will be lost."
@@ -672,8 +672,8 @@ msgid "D_onate to Gradia"
 msgstr "D_oar ao Gradia"
 
 #: src/image_sidebar.blp:344 src/welcome_page.blp:130
-msgid "_About Gradia"
-msgstr "_Sobre o Gradia"
+msgid "_About FlameGradia"
+msgstr "_Sobre o FlameGradia"
 
 #: src/image_stack.blp:24
 msgid "Back"

@@ -21,8 +21,8 @@ msgstr ""
 
 #: data/be.alexandervanhee.gradia.desktop.in.in:2
 #: data/be.alexandervanhee.gradia.metainfo.xml.in.in:11
-msgid "Gradia"
-msgstr "Gradia"
+msgid "FlameGradia"
+msgstr "FlameGradia"
 
 #: data/be.alexandervanhee.gradia.desktop.in.in:3
 msgid "Make your images ready for the world"
@@ -50,10 +50,10 @@ msgstr "Annotez vos captures d’écran"
 
 #: data/be.alexandervanhee.gradia.metainfo.xml.in.in:15
 msgid ""
-"Gradia helps you get your screenshots ready for sharing, whether quickly "
+"FlameGradia helps you get your screenshots ready for sharing, whether quickly "
 "with friends or colleagues, or professionally with the entire world."
 msgstr ""
-"Gradia vous aide à préparer vos captures d’écran pour les partager, que ce "
+"FlameGradia vous aide à préparer vos captures d’écran pour les partager, que ce "
 "soit rapidement avec des amis ou des collègues, ou professionnellement avec "
 "le monde entier."
 
@@ -126,13 +126,13 @@ msgid "Image"
 msgstr "Image"
 
 #: data/ui/confirm_close_dialog.blp:5
-msgid "Close Gradia?"
-msgstr "Fermer Gradia ?"
+msgid "Close FlameGradia?"
+msgstr "Fermer FlameGradia ?"
 
 #: data/ui/confirm_close_dialog.blp:6
 msgid "Are you sure you want to exit? All unsaved changes will be lost."
 msgstr ""
-"Voulez-vous vraiment fermer Gradia ?\n"
+"Voulez-vous vraiment fermer FlameGradia ?\n"
 "Toutes les modifications non enregistrées seront perdues."
 
 #: data/ui/confirm_close_dialog.blp:11
@@ -317,8 +317,8 @@ msgid "Keyboard Shortcuts"
 msgstr "Raccourcis clavier"
 
 #: data/ui/image_sidebar.blp:243 data/ui/welcome_page.blp:93
-msgid "About Gradia"
-msgstr "À propos de Gradia"
+msgid "About FlameGradia"
+msgstr "À propos de FlameGradia"
 
 #: data/ui/image_stack.blp:8 data/ui/welcome_page.blp:15
 msgid "Drop Image Here"
@@ -498,7 +498,7 @@ msgid ""
 "1. Go to <b>Settings</b> → <b>Keyboard</b> → <b>View and Customize "
 "Shortcuts</b> → <b>Custom Shortcuts</b>.\n"
 "2. Click the <b>+</b> button to create a new shortcut.\n"
-"3. Set the <b>Name</b> to something like <i>Open Gradia with Screenshot</"
+"3. Set the <b>Name</b> to something like <i>Open FlameGradia with Screenshot</"
 "i>.\n"
 "4. For the <b>Command</b>, copy one of the commands below:"
 msgstr ""
@@ -509,7 +509,7 @@ msgstr ""
 "1. Accédez à <b>Paramètres</b> → <b>Clavier</b> → <b>Voir et personnaliser "
 "les raccourcis</b> → <b>Raccourcis personnalisés</b>.\n"
 "2. Cliquez sur le bouton <b>+</b> pour créer un raccourci.\n"
-"3. Définissez le <b>Nom</b> sur quelque chose comme <i>Ouvrir Gradia avec "
+"3. Définissez le <b>Nom</b> sur quelque chose comme <i>Ouvrir FlameGradia avec "
 "une capture d’écran</i>.\n"
 "4. Pour la <b>Commande</b>, copiez l’une des commandes ci-dessous :"
 
@@ -1230,8 +1230,8 @@ msgstr "Faire un _don à Gradia"
 msgid "D_onate to Gradia"
 msgstr "Faire un _don à Gradia"
 
-msgid "_About Gradia"
-msgstr "_À propos de Gradia"
+msgid "_About FlameGradia"
+msgstr "_À propos de FlameGradia"
 
 msgid "_Recent Directory"
 msgstr "_Dossier récent"

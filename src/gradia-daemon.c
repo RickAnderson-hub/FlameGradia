@@ -93,7 +93,7 @@ on_activated (sd_bus_message *m, void *data, sd_bus_error *error)
   signal (SIGCHLD, SIG_DFL);
   if ((token = lookup (m, "activation_token")))
     setenv ("XDG_ACTIVATION_TOKEN", token, 1);
-  execl (BINDIR "/gradia", "gradia", strcmp (id, "screenshot") == 0 ? "--screenshot=INTERACTIVE" : "--screenshot=FULL", NULL);
+  execl (BINDIR "/flamegradia", "flamegradia", strcmp (id, "screenshot") == 0 ? "--screenshot=INTERACTIVE" : "--screenshot=FULL", NULL);
   _exit (127);
 }
 

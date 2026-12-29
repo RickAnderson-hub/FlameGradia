@@ -235,7 +235,7 @@ public class Gd.ImageBackground : Background {
     private bool loading;
 
     public static string saved_image_path () {
-        return Path.build_filename (Environment.get_user_cache_dir (), "gradia", "last_image.png");
+        return Path.build_filename (Environment.get_user_cache_dir (), "flamegradia", "last_image.png");
     }
 
     public ImageBackground () {

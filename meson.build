@@ -1,5 +1,5 @@
-project('gradia', ['c', 'vala'],
-            version: '1.14.0',
+project('flamegradia', ['c', 'vala'],
+            version: '0.1.0',
       meson_version: '>= 1.0.0',
     default_options: ['warning_level=2',
                       'werror=false'
@@ -11,13 +11,16 @@ i18n = import('i18n')
 gnome = import('gnome')
 
 # Project information
-PROJECT_URL = 'https://gradia.alexandervanhee.be/'
-VCS_URL = 'https://github.com/AlexanderVanhee/Gradia'
+PROJECT_URL = 'https://github.com/RickAnderson-hub/FlameGradia'
+VCS_URL = 'https://github.com/RickAnderson-hub/FlameGradia'
 BUGTRACKER_URL = 'https://github.com/RickAnderson-hub/FlameGradia/issues'
 HELP_URL = 'https://github.com/RickAnderson-hub/FlameGradia#readme'
 
 # Constants
-PROJECT_RDNN_NAME = 'be.alexandervanhee.gradia'
+PROJECT_RDNN_NAME = 'io.github.rickanderson_hub.FlameGradia'
+# The Gradia release this is based on, whose list of upload providers is used
+GRADIA_VERSION = '1.14.0'
+# Resource paths stay the same as in Gradia, so that its changes can still be merged
 ROOT_PATH = '/be/alexandervanhee/gradia'
 PKGDATA_DIR = join_paths(get_option('prefix'), get_option('datadir'), meson.project_name())
 
@@ -49,6 +52,8 @@ conf.set('APP_ID', APPLICATION_ID)
 conf.set('ROOT_PATH', ROOT_PATH)
 conf.set('PATH_SUFFIX', APPLICATION_ID.endswith('.Devel') ? '-devel' : '')
 conf.set('PKGDATA_DIR', PKGDATA_DIR)
+# GNOME ignores a desktop file when it cannot find the command, and then refuses screenshots
+conf.set('BINDIR', get_option('prefix') / get_option('bindir'))
 conf.set('DATA_DIR', join_paths(get_option('prefix'), get_option('datadir')))
 conf.set('LOCALE_DIR', join_paths(get_option('prefix'), get_option('localedir')))
 conf.set('VERSION', meson.project_version() + VERSION_SUFFIX)
@@ -61,7 +66,7 @@ conf.set('OCR_DATADIR', get_option('prefix') / get_option('datadir'))
 conf.set('GETTEXT_PACKAGE', meson.project_name())
 
 # Install project information
-conf.set('RELEASE_VER', meson.project_version())
+conf.set('GRADIA_VERSION', GRADIA_VERSION)
 conf.set('PROJECT_URL', PROJECT_URL)
 conf.set('VCS_URL', VCS_URL)
 conf.set('BUGTRACKER_URL', BUGTRACKER_URL)

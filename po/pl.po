@@ -23,8 +23,8 @@ msgstr ""
 
 #: data/be.alexandervanhee.gradia.desktop.in.in:2
 #: data/be.alexandervanhee.gradia.metainfo.xml.in.in:11
-msgid "Gradia"
-msgstr "Gradia"
+msgid "FlameGradia"
+msgstr "FlameGradia"
 
 #: data/be.alexandervanhee.gradia.desktop.in.in:3
 msgid "Make your images ready for the world"
@@ -52,7 +52,7 @@ msgstr "Dodaj adnotacje do zrzutów ekranu"
 
 #: data/be.alexandervanhee.gradia.metainfo.xml.in.in:15
 msgid ""
-"Gradia helps you get your screenshots ready for sharing, whether quickly "
+"FlameGradia helps you get your screenshots ready for sharing, whether quickly "
 "with friends or colleagues, or professionally with the entire world."
 msgstr ""
 "Program pomaga przygotować zrzuty ekranu do udostępniania, niezależnie od "
@@ -115,7 +115,7 @@ msgid "Source Snippets"
 msgstr "Fragment kodu źródłowego"
 
 #: data/ui/confirm_close_dialog.blp:5
-msgid "Close Gradia?"
+msgid "Close FlameGradia?"
 msgstr "Zamknąć program?"
 
 #: data/ui/confirm_close_dialog.blp:6
@@ -313,7 +313,7 @@ msgid "D_onate to Gradia"
 msgstr "_Przekaż darowiznę"
 
 #: data/ui/image_sidebar.blp:276 data/ui/welcome_page.blp:109
-msgid "_About Gradia"
+msgid "_About FlameGradia"
 msgstr "_O programie"
 
 #: data/ui/image_stack.blp:8 data/ui/welcome_page.blp:18
@@ -510,7 +510,7 @@ msgid ""
 "1. Go to <b>Settings</b> → <b>Keyboard</b> → <b>View and Customize "
 "Shortcuts</b> → <b>Custom Shortcuts</b>.\n"
 "2. Click the <b>+</b> button to create a new shortcut.\n"
-"3. Set the <b>Name</b> to something like <i>Open Gradia with Screenshot</"
+"3. Set the <b>Name</b> to something like <i>Open FlameGradia with Screenshot</"
 "i>.\n"
 "4. For the <b>Command</b>, copy one of the commands below:"
 msgstr ""
@@ -521,7 +521,7 @@ msgstr ""
 "1. Przejdź do <b>Ustawień</b> → <b>Klawiatura</b> → <b>Wyświetl i dostosuj "
 "skróty</b> → <b>Niestandardowe skróty</b>.\n"
 "2. Kliknij przycisk <b>+</b>, aby utworzyć nowy skrót.\n"
-"3. Ustaw <b>Nazwę</b> na coś w rodzaju <i>Zrzut ekranu w Gradia</i>.\n"
+"3. Ustaw <b>Nazwę</b> na coś w rodzaju <i>Zrzut ekranu w FlameGradia</i>.\n"
 "4. W polu <b>Polecenie</b> wklej jedno z poniższych poleceń:"
 
 #: data/ui/preferences/screenshot_guide_page.blp:61

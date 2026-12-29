@@ -23,7 +23,7 @@ public class Gd.CapturePermission : Adw.ApplicationWindow {
         page = new Adw.StatusPage () {
             icon_name = "screenshooter-symbolic",
             title = _("Allow Screenshots"),
-            description = _("Gradia needs your permission to capture the screen. You only have to allow this once."),
+            description = _("FlameGradia needs your permission to capture the screen. You only have to allow this once."),
             child = button
         };
         var view = new Adw.ToolbarView () { content = page };
@@ -47,7 +47,7 @@ public class Gd.CapturePermission : Adw.ApplicationWindow {
             File.new_for_uri (trial).trash ();
         } catch (Error e) {
             info ("No permission to take screenshots: %s", e.message);
-            page.description = _("The screenshot was not allowed. You can try again, or allow it for Gradia in the system settings.");
+            page.description = _("The screenshot was not allowed. You can try again, or allow it for FlameGradia in the system settings.");
             button.sensitive = true;
             application.release ();
             return;

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+	<id>@APP_ID@</id>
+	<metadata_license>CC0-1.0</metadata_license>
+	<project_license>GPL-3.0-or-later</project_license>
+	<supports>
+		<control>pointing</control>
+		<control>keyboard</control>
+		<control>touch</control>
+	</supports>
+	<name>FlameGradia</name>
+	<summary>Annotate your screenshots</summary>
+  <launchable type="desktop-id">@APP_ID@.desktop</launchable>
+	<description>
+    <p>FlameGradia helps you get your screenshots ready for sharing, whether quickly with friends or colleagues, or professionally with the entire world.</p>
+    <p>It is a fork of Gradia with a capture overlay modelled on Flameshot. It is not affiliated with either project.</p>
+    <p>Key features:</p>
+    <ul>
+      <li>Ten annotation modes, including text, arrow, and censor</li>
+      <li>Optional image and gradient backgrounds</li>
+      <li>Image settings like shadow, padding, and auto-balance</li>
+      <li>Quick upload flow to easily share images via services like Imgur</li>
+		  <li>Convert code snippets into clean high-resolution images</li>
+		</ul>
+	</description>
+	<developer id="io.github.rickanderson_hub">
+		<name>Rick Anderson</name>
+	</developer>
+	<url type="homepage">@PROJECT_URL@</url>
+	<url type="vcs-browser">@VCS_URL@</url>
+	<url type="bugtracker">@BUGTRACKER_URL@</url>
+  <url type="donation">https://ko-fi.com/alexandervanhee</url>
+	<translation type="gettext">flamegradia</translation>
+	<content_rating type="oars-1.1"/>
+	<branding>
+		<color type="primary" scheme_preference="light">#8ff0a4</color>
+		<color type="primary" scheme_preference="dark">#119458</color>
+	</branding>
+	<releases>
+		<release version="0.1.0" date="2026-12-29">
+			<description translate="no">
+				<p>First release, based on Gradia 1.14.0. Adds a capture overlay in the style of Flameshot.</p>
+			</description>
+		</release>
+	</releases>
+	<screenshots>
+		<screenshot type="default">
+			<image>https://raw.githubusercontent.com/RickAnderson-hub/FlameGradia/main/screenshots/overlay.png</image>
+			<caption translate="no">The capture overlay</caption>
+		</screenshot>
+	</screenshots>
+</component>
+

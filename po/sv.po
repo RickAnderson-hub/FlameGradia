@@ -20,8 +20,8 @@ msgstr ""
 
 #: data/be.alexandervanhee.gradia.desktop.in.in:2
 #: data/be.alexandervanhee.gradia.metainfo.xml.in.in:11
-msgid "Gradia"
-msgstr "Gradia"
+msgid "FlameGradia"
+msgstr "FlameGradia"
 
 #: data/be.alexandervanhee.gradia.desktop.in.in:3
 msgid "Make your images ready for the world"
@@ -49,10 +49,10 @@ msgstr "Kommentera dina skärmbilder"
 
 #: data/be.alexandervanhee.gradia.metainfo.xml.in.in:15
 msgid ""
-"Gradia helps you get your screenshots ready for sharing, whether quickly "
+"FlameGradia helps you get your screenshots ready for sharing, whether quickly "
 "with friends or colleagues, or professionally with the entire world."
 msgstr ""
-"Gradia hjälper dig få dina skärmbilder redo för delning, oavsett om det är "
+"FlameGradia hjälper dig få dina skärmbilder redo för delning, oavsett om det är "
 "snabbt med vänner och kollegor, eller professionellt med hela världen."
 
 #: data/be.alexandervanhee.gradia.metainfo.xml.in.in:16
@@ -104,8 +104,8 @@ msgid "Source Snippets"
 msgstr "Källkodssnuttar"
 
 #: data/ui/confirm_close_dialog.blp:5
-msgid "Close Gradia?"
-msgstr "Stäng Gradia?"
+msgid "Close FlameGradia?"
+msgstr "Stäng FlameGradia?"
 
 #: data/ui/confirm_close_dialog.blp:6
 msgid "Are you sure you want to exit? All unsaved changes will be lost."
@@ -302,8 +302,8 @@ msgid "D_onate to Gradia"
 msgstr "D_onera till Gradia"
 
 #: data/ui/image_sidebar.blp:276 data/ui/welcome_page.blp:109
-msgid "_About Gradia"
-msgstr "_Om Gradia"
+msgid "_About FlameGradia"
+msgstr "_Om FlameGradia"
 
 #: data/ui/image_stack.blp:8 data/ui/welcome_page.blp:18
 msgid "Drop Image Here"
@@ -499,7 +499,7 @@ msgid ""
 "1. Go to <b>Settings</b> → <b>Keyboard</b> → <b>View and Customize "
 "Shortcuts</b> → <b>Custom Shortcuts</b>.\n"
 "2. Click the <b>+</b> button to create a new shortcut.\n"
-"3. Set the <b>Name</b> to something like <i>Open Gradia with Screenshot</"
+"3. Set the <b>Name</b> to something like <i>Open FlameGradia with Screenshot</"
 "i>.\n"
 "4. For the <b>Command</b>, copy one of the commands below:"
 msgstr ""
@@ -510,7 +510,7 @@ msgstr ""
 "1. Gå till <b>Inställningar</b> → <b>Tangentbord</b> → <b>Visa och anpassa "
 "kortkommandon</b> → <b>Anpassade kortkommandon</b>.\n"
 "2. Klicka på knappen <b>+</b> för att skapa ett nytt kortkommando.\n"
-"3. Sätt <b>Namn</b> till något som <i>Öppna Gradia med skärmbild</i>.\n"
+"3. Sätt <b>Namn</b> till något som <i>Öppna FlameGradia med skärmbild</i>.\n"
 "4. För <b>Kommando</b>, kopiera ett av kommandona nedan:"
 
 #: data/ui/preferences/screenshot_guide_page.blp:61

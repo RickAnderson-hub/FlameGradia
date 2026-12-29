@@ -23,8 +23,8 @@ msgstr ""
 
 #: data/be.alexandervanhee.gradia.desktop.in.in:2
 #: data/be.alexandervanhee.gradia.metainfo.xml.in.in:11
-msgid "Gradia"
-msgstr "Gradia"
+msgid "FlameGradia"
+msgstr "FlameGradia"
 
 #: data/be.alexandervanhee.gradia.desktop.in.in:3
 msgid "Make your images ready for the world"
@@ -52,10 +52,10 @@ msgstr "Анотуйте ваші знімки екрану"
 
 #: data/be.alexandervanhee.gradia.metainfo.xml.in.in:15
 msgid ""
-"Gradia helps you get your screenshots ready for sharing, whether quickly "
+"FlameGradia helps you get your screenshots ready for sharing, whether quickly "
 "with friends or colleagues, or professionally with the entire world."
 msgstr ""
-"Gradia допомагає швидко підготувати знімки екрана для поширення — серед "
+"FlameGradia допомагає швидко підготувати знімки екрана для поширення — серед "
 "друзів, колег або й усього світу."
 
 #: data/be.alexandervanhee.gradia.metainfo.xml.in.in:16
@@ -123,8 +123,8 @@ msgid "Image"
 msgstr "Зображення"
 
 #: data/ui/confirm_close_dialog.blp:5
-msgid "Close Gradia?"
-msgstr "Закрити Gradia?"
+msgid "Close FlameGradia?"
+msgstr "Закрити FlameGradia?"
 
 #: data/ui/confirm_close_dialog.blp:6
 msgid "Are you sure you want to exit? All unsaved changes will be lost."
@@ -312,8 +312,8 @@ msgid "Keyboard Shortcuts"
 msgstr "Клавіатурні скорочення"
 
 #: data/ui/image_sidebar.blp:243 data/ui/welcome_page.blp:93
-msgid "About Gradia"
-msgstr "Про Gradia"
+msgid "About FlameGradia"
+msgstr "Про FlameGradia"
 
 #: data/ui/image_stack.blp:8 data/ui/welcome_page.blp:15
 msgid "Drop Image Here"
@@ -491,7 +491,7 @@ msgid ""
 "1. Go to <b>Settings</b> → <b>Keyboard</b> → <b>View and Customize "
 "Shortcuts</b> → <b>Custom Shortcuts</b>.\n"
 "2. Click the <b>+</b> button to create a new shortcut.\n"
-"3. Set the <b>Name</b> to something like <i>Open Gradia with Screenshot</"
+"3. Set the <b>Name</b> to something like <i>Open FlameGradia with Screenshot</"
 "i>.\n"
 "4. For the <b>Command</b>, copy one of the commands below:"
 msgstr ""
@@ -501,7 +501,7 @@ msgstr ""
 "1. Перейдіть до <b>Налаштування</b> → <b>Клавіатура</b> → <b>Перегляд і "
 "налаштування скорочень</b> → <b>Власне скорочення</b>.\n"
 "2. Клацніть на <b>Додати скорочення...</b> щоб створити нове скорочення.\n"
-"3. Встановіть <b>Назва</b> на щось на кшталт <i>Відкрити Gradia для знімку "
+"3. Встановіть <b>Назва</b> на щось на кшталт <i>Відкрити FlameGradia для знімку "
 "екрана</i>.\n"
 "4. Для <b>Команда</b> скопіюйте одну з команд наданих нижче:"
 

@@ -19,8 +19,8 @@ msgstr ""
 
 #: data/be.alexandervanhee.gradia.desktop.in.in:2
 #: data/be.alexandervanhee.gradia.metainfo.xml.in.in:11
-msgid "Gradia"
-msgstr "Gradia"
+msgid "FlameGradia"
+msgstr "FlameGradia"
 
 #: data/be.alexandervanhee.gradia.desktop.in.in:3
 msgid "Make your images ready for the world"
@@ -48,8 +48,8 @@ msgstr "為您的螢幕截圖加上標註"
 
 #: data/be.alexandervanhee.gradia.metainfo.xml.in.in:15
 msgid ""
-"Gradia helps you get your screenshots ready for sharing, whether quickly with friends or colleagues, or professionally with the entire world."
-msgstr "Gradia 協助您準備好分享螢幕截圖，無論是快速與朋友或同事分享，還是專業地與全世界分享。"
+"FlameGradia helps you get your screenshots ready for sharing, whether quickly with friends or colleagues, or professionally with the entire world."
+msgstr "FlameGradia 協助您準備好分享螢幕截圖，無論是快速與朋友或同事分享，還是專業地與全世界分享。"
 
 #: data/be.alexandervanhee.gradia.metainfo.xml.in.in:16
 msgid "Key features:"
@@ -116,8 +116,8 @@ msgid "Image"
 msgstr "圖片"
 
 #: data/ui/confirm_close_dialog.blp:5
-msgid "Close Gradia?"
-msgstr "關閉 Gradia？"
+msgid "Close FlameGradia?"
+msgstr "關閉 FlameGradia？"
 
 #: data/ui/confirm_close_dialog.blp:6
 msgid "Are you sure you want to exit? All unsaved changes will be lost."
@@ -305,8 +305,8 @@ msgid "Keyboard Shortcuts"
 msgstr "鍵盤快速鍵"
 
 #: data/ui/image_sidebar.blp:243 data/ui/welcome_page.blp:93
-msgid "About Gradia"
-msgstr "關於 Gradia"
+msgid "About FlameGradia"
+msgstr "關於 FlameGradia"
 
 #: data/ui/image_stack.blp:8 data/ui/welcome_page.blp:15
 msgid "Drop Image Here"
@@ -476,7 +476,7 @@ msgid ""
 "<b>Steps:</b>\n"
 "1. Go to <b>Settings</b> → <b>Keyboard</b> → <b>View and Customize Shortcuts</b> → <b>Custom Shortcuts</b>.\n"
 "2. Click the <b>+</b> button to create a new shortcut.\n"
-"3. Set the <b>Name</b> to something like <i>Open Gradia with Screenshot</i>.\n"
+"3. Set the <b>Name</b> to something like <i>Open FlameGradia with Screenshot</i>.\n"
 "4. For the <b>Command</b>, copy one of the commands below:"
 msgstr ""
 "如果您希望在擷取螢幕截圖後讓應用程式<b>自動開啟</b>，您可以設定自訂鍵盤快速鍵：\n"
@@ -484,7 +484,7 @@ msgstr ""
 "<b>步驟：</b>\n"
 "1. 前往<b>設定</b> → <b>鍵盤</b> → <b>檢視及自訂快速鍵</b> → <b>自訂快速鍵</b>。\n"
 "2. 按一下<b>+</b>按鈕以建立新的快速鍵。\n"
-"3. 將<b>名稱</b>設為類似<i>以截圖開啟 Gradia</i>。\n"
+"3. 將<b>名稱</b>設為類似<i>以截圖開啟 FlameGradia</i>。\n"
 "4. 在<b>指令</b>中，貼上以下其中一個指令："
 
 #: data/ui/preferences/screenshot_guide_page.blp:59

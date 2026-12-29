@@ -22,8 +22,8 @@ msgstr ""
 
 #: ../data/be.alexandervanhee.gradia.desktop.in.in:2
 #: ../data/be.alexandervanhee.gradia.metainfo.xml.in.in:11
-msgid "Gradia"
-msgstr "Gradia"
+msgid "FlameGradia"
+msgstr "FlameGradia"
 
 #: ../data/be.alexandervanhee.gradia.desktop.in.in:3
 msgid "Make your images ready for the world"
@@ -51,10 +51,10 @@ msgstr "Anotujte svoje snímky obrazovky"
 
 #: ../data/be.alexandervanhee.gradia.metainfo.xml.in.in:15
 msgid ""
-"Gradia helps you get your screenshots ready for sharing, whether quickly "
+"FlameGradia helps you get your screenshots ready for sharing, whether quickly "
 "with friends or colleagues, or professionally with the entire world."
 msgstr ""
-"Gradia vám pomôže pripraviť snímky obrazovky na zdieľanie, či už rýchlo s "
+"FlameGradia vám pomôže pripraviť snímky obrazovky na zdieľanie, či už rýchlo s "
 "priateľmi alebo kolegmi alebo profesionálne s celým svetom."
 
 #: ../data/be.alexandervanhee.gradia.metainfo.xml.in.in:16
@@ -356,7 +356,7 @@ msgstr "Nástroj orezávania pre orezy obrázka pred exportom."
 #: ../data/be.alexandervanhee.gradia.metainfo.xml.in.in:184
 msgid ""
 "Added Source Snippets, making it easier for developers to showcase their "
-"code using Gradia."
+"code using FlameGradia."
 msgstr ""
 "Pridané útržky kódu, ktoré uľahčujú vývojárom prezentáciu ich kódu "
 "pomocou Gradie."
@@ -577,7 +577,7 @@ msgid "A fix for the window not properly updating when pasting from clipboard"
 msgstr "Oprava nesprávnej aktualizácie okna pri vkladaní zo schránky"
 
 #: ../data/be.alexandervanhee.gradia.metainfo.xml.in.in:310
-msgid "Initial release of Gradia. Includes:"
+msgid "Initial release of FlameGradia. Includes:"
 msgstr "Počiatočné vydanie Gradie. Obsahuje:"
 
 #: ../data/be.alexandervanhee.gradia.metainfo.xml.in.in:312
@@ -616,7 +616,7 @@ msgid "Source Snippets"
 msgstr "Útržky kódu"
 
 #: ../data/ui/confirm_close_dialog.blp:5
-msgid "Close Gradia?"
+msgid "Close FlameGradia?"
 msgstr "Zatvoriť Gradiu?"
 
 #: ../data/ui/confirm_close_dialog.blp:6
@@ -812,8 +812,8 @@ msgid "D_onate to Gradia"
 msgstr "_Prispieť na Gradiu"
 
 #: ../data/ui/image_sidebar.blp:276 ../data/ui/welcome_page.blp:109
-msgid "_About Gradia"
-msgstr "_O aplikácii Gradia"
+msgid "_About FlameGradia"
+msgstr "_O aplikácii FlameGradia"
 
 #: ../data/ui/image_stack.blp:8 ../data/ui/welcome_page.blp:18
 msgid "Drop Image Here"
@@ -1009,7 +1009,7 @@ msgid ""
 "1. Go to <b>Settings</b> → <b>Keyboard</b> → <b>View and Customize "
 "Shortcuts</b> → <b>Custom Shortcuts</b>.\n"
 "2. Click the <b>+</b> button to create a new shortcut.\n"
-"3. Set the <b>Name</b> to something like <i>Open Gradia with Screenshot</"
+"3. Set the <b>Name</b> to something like <i>Open FlameGradia with Screenshot</"
 "i>.\n"
 "4. For the <b>Command</b>, copy one of the commands below:"
 msgstr ""
@@ -1020,7 +1020,7 @@ msgstr ""
 "1. Prejdite do <b>Nastavenia</b> → <b>Klávesnica</b> → <b>Zobraziť a "
 "prispôsobiť skratky</b> → <b>Vlastné skratky</b>.\n"
 "2. Kliknite na tlačidlo <b>+</b> a vytvorte novú skratku.\n"
-"3. Nastavte <b>Názov</b> na niečo ako <i>Otvoriť Gradia so snímkou</i>.\n"
+"3. Nastavte <b>Názov</b> na niečo ako <i>Otvoriť FlameGradia so snímkou</i>.\n"
 "4. Pre <b>Príkaz</b> skopírujte jeden z nasledujúcich príkazov:"
 
 #: ../data/ui/preferences/screenshot_guide_page.blp:61

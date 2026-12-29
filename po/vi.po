@@ -20,8 +20,8 @@ msgstr ""
 
 #: data/be.alexandervanhee.gradia.desktop.in.in:2
 #: data/be.alexandervanhee.gradia.metainfo.xml.in.in:11
-msgid "Gradia"
-msgstr "Gradia"
+msgid "FlameGradia"
+msgstr "FlameGradia"
 
 #: data/be.alexandervanhee.gradia.desktop.in.in:3
 msgid "Make your images ready for the world"
@@ -49,10 +49,10 @@ msgstr "Chú thích ảnh chụp màn hình của bạn"
 
 #: data/be.alexandervanhee.gradia.metainfo.xml.in.in:15
 msgid ""
-"Gradia helps you get your screenshots ready for sharing, whether quickly with "
+"FlameGradia helps you get your screenshots ready for sharing, whether quickly with "
 "friends or colleagues, or professionally with the entire world."
 msgstr ""
-"Gradia giúp bạn chuẩn bị ảnh chụp màn hình để chia sẻ, dù là nhanh chóng với bạn bè "
+"FlameGradia giúp bạn chuẩn bị ảnh chụp màn hình để chia sẻ, dù là nhanh chóng với bạn bè "
 "hoặc đồng nghiệp, hay chuyên nghiệp với cả thế giới."
 
 #: data/be.alexandervanhee.gradia.metainfo.xml.in.in:16
@@ -119,8 +119,8 @@ msgid "Image"
 msgstr "Hình Ảnh"
 
 #: data/ui/confirm_close_dialog.blp:5
-msgid "Close Gradia?"
-msgstr "Đóng Gradia?"
+msgid "Close FlameGradia?"
+msgstr "Đóng FlameGradia?"
 
 #: data/ui/confirm_close_dialog.blp:6
 msgid "Are you sure you want to exit? All unsaved changes will be lost."
@@ -307,8 +307,8 @@ msgid "Keyboard Shortcuts"
 msgstr "Phím Tắt"
 
 #: data/ui/image_sidebar.blp:243 data/ui/welcome_page.blp:93
-msgid "About Gradia"
-msgstr "Giới Thiệu Gradia"
+msgid "About FlameGradia"
+msgstr "Giới Thiệu FlameGradia"
 
 #: data/ui/image_stack.blp:8 data/ui/welcome_page.blp:15
 msgid "Drop Image Here"
@@ -484,7 +484,7 @@ msgid ""
 "1. Go to <b>Settings</b> → <b>Keyboard</b> → <b>View and Customize Shortcuts</b> → "
 "<b>Custom Shortcuts</b>.\n"
 "2. Click the <b>+</b> button to create a new shortcut.\n"
-"3. Set the <b>Name</b> to something like <i>Open Gradia with Screenshot</i>.\n"
+"3. Set the <b>Name</b> to something like <i>Open FlameGradia with Screenshot</i>.\n"
 "4. For the <b>Command</b>, copy one of the commands below:"
 msgstr ""
 "Nếu bạn muốn ứng dụng <b>mở tự động</b> sau khi chụp ảnh màn hình, bạn có thể thiết "
@@ -494,7 +494,7 @@ msgstr ""
 "1. Vào <b>Cài đặt</b> → <b>Bàn phím</b> → <b>Xem và Tùy chỉnh Phím tắt</b> → "
 "<b>Phím tắt tùy chỉnh</b>.\n"
 "2. Nhấp vào nút <b>+</b> để tạo phím tắt mới.\n"
-"3. Đặt <b>Tên</b> thành cái gì đó như <i>Mở Gradia với Ảnh chụp màn hình</i>.\n"
+"3. Đặt <b>Tên</b> thành cái gì đó như <i>Mở FlameGradia với Ảnh chụp màn hình</i>.\n"
 "4. Đối với <b>Lệnh</b>, sao chép một trong các lệnh bên dưới:"
 
 #: data/ui/preferences/screenshot_guide_page.blp:59

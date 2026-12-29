@@ -20,8 +20,8 @@ msgstr ""
 
 #: data/be.alexandervanhee.gradia.desktop.in.in:2
 #: data/be.alexandervanhee.gradia.metainfo.xml.in.in:11
-msgid "Gradia"
-msgstr "Gradia"
+msgid "FlameGradia"
+msgstr "FlameGradia"
 
 #: data/be.alexandervanhee.gradia.desktop.in.in:3
 msgid "Make your images ready for the world"
@@ -49,10 +49,10 @@ msgstr "Annoteer je schermafbeeldingen"
 
 #: data/be.alexandervanhee.gradia.metainfo.xml.in.in:15
 msgid ""
-"Gradia helps you get your screenshots ready for sharing, whether quickly "
+"FlameGradia helps you get your screenshots ready for sharing, whether quickly "
 "with friends or colleagues, or professionally with the entire world."
 msgstr ""
-"Gradia helpt je om je schermafbeeldingen klaar te maken om te delen, of dit "
+"FlameGradia helpt je om je schermafbeeldingen klaar te maken om te delen, of dit "
 "nu snel is met vrienden of collega's, of professioneel met de hele wereld."
 
 #: data/be.alexandervanhee.gradia.metainfo.xml.in.in:16
@@ -123,8 +123,8 @@ msgid "Image"
 msgstr "Beeld"
 
 #: data/ui/confirm_close_dialog.blp:5
-msgid "Close Gradia?"
-msgstr "Gradia Sluiten?"
+msgid "Close FlameGradia?"
+msgstr "FlameGradia Sluiten?"
 
 #: data/ui/confirm_close_dialog.blp:6
 msgid "Are you sure you want to exit? All unsaved changes will be lost."
@@ -314,8 +314,8 @@ msgid "Keyboard Shortcuts"
 msgstr "Sneltoetsen"
 
 #: data/ui/image_sidebar.blp:243 data/ui/welcome_page.blp:93
-msgid "About Gradia"
-msgstr "Over Gradia"
+msgid "About FlameGradia"
+msgstr "Over FlameGradia"
 
 #: data/ui/image_stack.blp:8 data/ui/welcome_page.blp:15
 msgid "Drop Image Here"
@@ -494,7 +494,7 @@ msgid ""
 "1. Go to <b>Settings</b> → <b>Keyboard</b> → <b>View and Customize "
 "Shortcuts</b> → <b>Custom Shortcuts</b>.\n"
 "2. Click the <b>+</b> button to create a new shortcut.\n"
-"3. Set the <b>Name</b> to something like <i>Open Gradia with Screenshot</"
+"3. Set the <b>Name</b> to something like <i>Open FlameGradia with Screenshot</"
 "i>.\n"
 "4. For the <b>Command</b>, copy one of the commands below:"
 msgstr ""
@@ -505,7 +505,7 @@ msgstr ""
 "1. Ga naar <b>Instellingen</b> → <b>Toetsenbord</b> → <b>Sneltoetsen "
 "bekijken en aanpassen</b> → <b>Aangepaste sneltoetsen</b>.\n"
 "2. Klik op de <b>+</b> knop om een nieuwe sneltoets te maken.\n"
-"3. Stel de <b>Naam</b> in op iets als <i>Gradia openen met schermafbeelding</"
+"3. Stel de <b>Naam</b> in op iets als <i>FlameGradia openen met schermafbeelding</"
 "i>.\n"
 "4. Kopieer voor de <b>Opdracht</b> een van de onderstaande commando's:"
 

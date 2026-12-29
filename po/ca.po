@@ -21,8 +21,8 @@ msgstr ""
 
 #: data/be.alexandervanhee.gradia.desktop.in.in:2
 #: data/be.alexandervanhee.gradia.metainfo.xml.in.in:11
-msgid "Gradia"
-msgstr "Gradia"
+msgid "FlameGradia"
+msgstr "FlameGradia"
 
 #: data/be.alexandervanhee.gradia.desktop.in.in:3
 msgid "Make your images ready for the world"
@@ -50,10 +50,10 @@ msgstr "Anota les captures de pantalla"
 
 #: data/be.alexandervanhee.gradia.metainfo.xml.in.in:15
 msgid ""
-"Gradia helps you get your screenshots ready for sharing, whether quickly "
+"FlameGradia helps you get your screenshots ready for sharing, whether quickly "
 "with friends or colleagues, or professionally with the entire world."
 msgstr ""
-"El Gradia us ajuda a preparar les captures de pantalla per compartir-les, ja "
+"El FlameGradia us ajuda a preparar les captures de pantalla per compartir-les, ja "
 "sigui ràpidament amb amics o companys de treball, o de forma professional "
 "amb tot el món."
 
@@ -125,8 +125,8 @@ msgid "Image"
 msgstr "Imatge"
 
 #: data/ui/confirm_close_dialog.blp:5
-msgid "Close Gradia?"
-msgstr "Tanca el Gradia?"
+msgid "Close FlameGradia?"
+msgstr "Tanca el FlameGradia?"
 
 #: data/ui/confirm_close_dialog.blp:6
 msgid "Are you sure you want to exit? All unsaved changes will be lost."
@@ -314,8 +314,8 @@ msgid "Keyboard Shortcuts"
 msgstr "Dreceres de teclat"
 
 #: data/ui/image_sidebar.blp:243 data/ui/welcome_page.blp:93
-msgid "About Gradia"
-msgstr "Quant al Gradia"
+msgid "About FlameGradia"
+msgstr "Quant al FlameGradia"
 
 #: data/ui/image_stack.blp:8 data/ui/welcome_page.blp:15
 msgid "Drop Image Here"
@@ -495,7 +495,7 @@ msgid ""
 "1. Go to <b>Settings</b> → <b>Keyboard</b> → <b>View and Customize "
 "Shortcuts</b> → <b>Custom Shortcuts</b>.\n"
 "2. Click the <b>+</b> button to create a new shortcut.\n"
-"3. Set the <b>Name</b> to something like <i>Open Gradia with Screenshot</"
+"3. Set the <b>Name</b> to something like <i>Open FlameGradia with Screenshot</"
 "i>.\n"
 "4. For the <b>Command</b>, copy one of the commands below:"
 msgstr ""
@@ -506,7 +506,7 @@ msgstr ""
 "1. Aneu a <b>Paràmetres</b> → <b>Teclat</b> → <b>Visualitza i personalitza "
 "les dreceres</b> → <b>Dreceres persoanlitzades</b>.\n"
 "2. Feu clic al botó <b>+</b> per crear una drecera nova.\n"
-"3. Establiu el <b>Nom</b> com, per exemple, <i>Obre el Gradia amb la "
+"3. Establiu el <b>Nom</b> com, per exemple, <i>Obre el FlameGradia amb la "
 "captura</i>.\n"
 "4. Per a l'<b>Ordre</b>, copieu una de les ordres següents:"
 

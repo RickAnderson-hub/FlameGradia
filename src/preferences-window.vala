@@ -77,11 +77,11 @@ public class Gd.PreferencesWindow : Adw.PreferencesDialog {
         var snap_data = Environment.get_variable ("SNAP_USER_DATA");
         if (snap_data != null) {
             var dir = Path.build_filename (snap_data, ".config", "autostart");
-            var file = Path.build_filename (dir, "gradia-background.desktop");
+            var file = Path.build_filename (dir, "flamegradia-background.desktop");
             try {
                 if (enabled) {
                     DirUtils.create_with_parents (dir, 0755);
-                    FileUtils.set_contents (file, "[Desktop Entry]\nType=Application\nName=Gradia\nExec=gradia-daemon\n");
+                    FileUtils.set_contents (file, "[Desktop Entry]\nType=Application\nName=FlameGradia\nExec=flamegradia-daemon\n");
                 } else {
                     FileUtils.remove (file);
                 }
@@ -92,7 +92,7 @@ public class Gd.PreferencesWindow : Adw.PreferencesDialog {
             return;
         }
         var commandline = new GenericArray<weak string> ();
-        commandline.add ("gradia-daemon");
+        commandline.add ("flamegradia-daemon");
         try {
             if (!yield new Xdp.Portal ().request_background (Xdp.parent_new_gtk ((Gtk.Window) get_root ()),
                                                               _("Take screenshots with a keyboard shortcut"), commandline,

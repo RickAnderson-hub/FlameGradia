@@ -27,7 +27,7 @@ endif
 # Install D-Bus service file (for D-Bus activation)
 foreach suffix : ['', '.Daemon']
   configure_file(
-    input: 'be.alexandervanhee.gradia@0@.service.in'.format(suffix),
+    input: 'io.github.rickanderson_hub.FlameGradia@0@.service.in'.format(suffix),
     output: '@0@@1@.service'.format(APPLICATION_ID, suffix),
     configuration: configuration_data({
       'APP_ID': APPLICATION_ID,
@@ -76,7 +76,7 @@ endif
 # Install fonts
 install_data(
   [ 'fonts/Caveat-VariableFont_wght.ttf', 'fonts/LICENSE-OFL.txt' ],
-  install_dir: join_paths(get_option('datadir'), 'fonts')
+  install_dir: join_paths(get_option('datadir'), 'fonts', 'flamegradia')
 )
 
 # Install GSettings schema

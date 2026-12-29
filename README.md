@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="data/icons/hicolor/scalable/apps/be.alexandervanhee.gradia.svg" alt="Gradia Logo" height="128">
+  <img src="data/icons/hicolor/scalable/apps/io.github.rickanderson_hub.FlameGradia.svg" alt="FlameGradia logo" height="128">
 </p>
 
 <h1 align="center">FlameGradia</h1>
@@ -35,40 +35,51 @@ This is a new project. It has only been tested on GNOME 51 with Wayland and a si
 
 ## Install
 
-There are no packages yet, so you build it from source. You need GTK 4.18 and libadwaita 1.8 or newer.
+FlameGradia has its own name, app ID and settings, so you can keep Gradia installed next to it.
 
-1. Install what the build needs. On Arch Linux:
+### Arch Linux
 
-   ```sh
-   sudo pacman -S --needed base-devel git meson vala blueprint-compiler \
-     gtk4 libadwaita gtksourceview5 libsoup3 json-glib libgee libportal libportal-gtk4 \
-     glycin glycin-gtk4 libepoxy mesa vulkan-headers vulkan-icd-loader
-   ```
+Download the `.pkg.tar.zst` file from the [latest release](https://github.com/RickAnderson-hub/FlameGradia/releases/latest), then install it from the folder you saved it in:
 
-   To extract text from screenshots, also install `tesseract` and the data for your language, such as `tesseract-data-eng`.
+```sh
+sudo pacman -U flamegradia-*-x86_64.pkg.tar.zst
+```
 
-2. Build and install it for your user:
+pacman installs everything it needs. The package is not signed and does not update itself, so check the releases page for new versions. To extract text from screenshots, also install `tesseract` and the data for your language, such as `tesseract-data-eng`.
 
-   ```sh
-   git clone https://github.com/RickAnderson-hub/FlameGradia.git
-   cd FlameGradia
-   meson setup build --prefix ~/.local --bindir lib/flamegradia
-   meson install -C build
-   ```
+To build the package yourself, run `makepkg -si` in `build-aux/arch`.
 
-3. Start it with `~/.local/lib/flamegradia/gradia`.
+### From source
 
-> [!WARNING]
-> **If Gradia is installed too:** keep the default debug build, as above. It has its own app ID and settings, so both can be installed. A release build (`--buildtype release`) uses the same ID as Gradia and conflicts with it. Both apps are called "Gradia" in the app list.
+You need GTK 4.18 and libadwaita 1.8 or newer. On Arch Linux, this installs what the build needs:
+
+```sh
+sudo pacman -S --needed base-devel git meson vala blueprint-compiler \
+  gtk4 libadwaita gtksourceview5 libsoup3 json-glib libgee libportal libportal-gtk4 \
+  glycin glycin-gtk4 libepoxy mesa vulkan-headers vulkan-icd-loader
+```
+
+Then build and install it for your user:
+
+```sh
+git clone https://github.com/RickAnderson-hub/FlameGradia.git
+cd FlameGradia
+meson setup build --prefix ~/.local --buildtype release
+meson install -C build
+```
+
+Start it with `~/.local/bin/flamegradia`.
 
 ## Open it with Print Screen
 
 1. In GNOME Settings, go to **Keyboard → View and Customize Shortcuts → Custom Shortcuts** and add a shortcut.
-2. Use this command, with your own user name:
+2. Use this command:
 
    ```
-   /home/YOUR_NAME/.local/lib/flamegradia/gradia --screenshot
+   flamegradia --screenshot
    ```
+
+   If you built it from source, use the full path: `/home/YOUR_NAME/.local/bin/flamegradia --screenshot`.
 
 3. Set the shortcut to <kbd>Print</kbd>. GNOME offers to replace its own screenshot shortcut.
 
@@ -120,7 +131,7 @@ These steps come from Gradia and have not been tested with this fork.
 
 1. Install Builder from [Flathub](https://flathub.org/apps/org.gnome.Builder).
 2. Click the **Clone Repository** button at the bottom right and enter the repository URL.
-3. Once cloned, locate the dropdown menu next to the `be.alexandervanhee.gradia.json` text at the top of the screen.
+3. Once cloned, locate the dropdown menu next to the `io.github.rickanderson_hub.FlameGradia.json` text at the top of the screen.
 4. In the dropdown, use the **Active Configuration** option to select either the *Devel* Flatpak build file or the regular one, then press the **Run** button.
 
 ## License

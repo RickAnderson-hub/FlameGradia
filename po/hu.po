@@ -20,8 +20,8 @@ msgstr ""
 
 #: data/be.alexandervanhee.gradia.desktop.in.in:2
 #: data/be.alexandervanhee.gradia.metainfo.xml.in.in:11
-msgid "Gradia"
-msgstr "Gradia"
+msgid "FlameGradia"
+msgstr "FlameGradia"
 
 #: data/be.alexandervanhee.gradia.desktop.in.in:3
 msgid "Make your images ready for the world"
@@ -49,10 +49,10 @@ msgstr "Adj kiemeléseket a képernyőképeidhez"
 
 #: data/be.alexandervanhee.gradia.metainfo.xml.in.in:15
 msgid ""
-"Gradia helps you get your screenshots ready for sharing, whether quickly "
+"FlameGradia helps you get your screenshots ready for sharing, whether quickly "
 "with friends or colleagues, or professionally with the entire world."
 msgstr ""
-"A Gradia segít, hogy képernyőképeid megosztásra készen álljanak – legyen szó "
+"A FlameGradia segít, hogy képernyőképeid megosztásra készen álljanak – legyen szó "
 "gyors megosztásról barátokkal vagy kollégákkal, vagy professzionális "
 "publikálásról a nagyvilág felé."
 
@@ -123,8 +123,8 @@ msgid "Image"
 msgstr "Kép"
 
 #: data/ui/confirm_close_dialog.blp:5
-msgid "Close Gradia?"
-msgstr "Gradia bezárása?"
+msgid "Close FlameGradia?"
+msgstr "FlameGradia bezárása?"
 
 #: data/ui/confirm_close_dialog.blp:6
 msgid "Are you sure you want to exit? All unsaved changes will be lost."
@@ -312,7 +312,7 @@ msgid "Keyboard Shortcuts"
 msgstr "Gyorsbillentyűk"
 
 #: data/ui/image_sidebar.blp:243 data/ui/welcome_page.blp:93
-msgid "About Gradia"
+msgid "About FlameGradia"
 msgstr "Névjegy"
 
 #: data/ui/image_stack.blp:8 data/ui/welcome_page.blp:15
@@ -491,7 +491,7 @@ msgid ""
 "1. Go to <b>Settings</b> → <b>Keyboard</b> → <b>View and Customize "
 "Shortcuts</b> → <b>Custom Shortcuts</b>.\n"
 "2. Click the <b>+</b> button to create a new shortcut.\n"
-"3. Set the <b>Name</b> to something like <i>Open Gradia with Screenshot</"
+"3. Set the <b>Name</b> to something like <i>Open FlameGradia with Screenshot</"
 "i>.\n"
 "4. For the <b>Command</b>, copy one of the commands below:"
 msgstr ""
@@ -503,7 +503,7 @@ msgstr ""
 "megtekintése és személyre szabása</b> → <b>Egyéni gyorsbillentyűk</b> "
 "menüpontot.\n"
 "2. Kattints a <b>+</b> gombra egy új parancs létrehozásához.\n"
-"3. A <b>Név</b> mezőbe írj valami hasonlót, például <i>Gradia megnyitása "
+"3. A <b>Név</b> mezőbe írj valami hasonlót, például <i>FlameGradia megnyitása "
 "képernyőképpel</i>.\n"
 "4. A <b>Parancs</b> mezőbe másold be az alábbi parancsok egyikét:"
 
