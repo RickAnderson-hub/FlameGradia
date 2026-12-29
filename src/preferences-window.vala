@@ -2,6 +2,7 @@
 public class Gd.PreferencesWindow : Adw.PreferencesDialog {
     private const string[] EXIT_METHODS = { "confirm", "copy", "none" };
 
+    [GtkChild] private unowned Adw.SwitchRow print_switch;
     [GtkChild] private unowned Adw.SwitchRow background_switch;
     [GtkChild] private unowned Adw.SwitchRow delete_screenshot_switch;
     [GtkChild] private unowned Adw.SwitchRow overwrite_screenshot_switch;
@@ -15,6 +16,8 @@ public class Gd.PreferencesWindow : Adw.PreferencesDialog {
     public bool ocr_enabled { get; default = Config.OCR_ENABLED; }
 
     private ulong background_handler;
+    private ulong print_handler;
+    private PrintShortcut? print_shortcut;
 
     construct {
         var settings = Settings.get_default ();
@@ -71,6 +74,40 @@ public class Gd.PreferencesWindow : Adw.PreferencesDialog {
         settings.bind ("close-after-copy", close_after_copy_switch, "active");
         settings.bind ("run-in-background", background_switch, "active");
         background_handler = background_switch.notify["active"].connect (() => request_background.begin (background_switch.active));
+
+        print_switch.visible = PrintShortcut.available ();
+        if (print_switch.visible) {
+            print_shortcut = new PrintShortcut ();
+            print_switch.active = print_shortcut.active;
+            print_handler = print_switch.notify["active"].connect (() => change_print_shortcut.begin (print_switch.active));
+        }
+    }
+
+    private async void change_print_shortcut (bool enabled) {
+        print_switch.sensitive = false;
+        if (!enabled)
+            print_shortcut.disable ();
+        else if (yield confirm_print_shortcut ())
+            yield print_shortcut.enable ();
+        SignalHandler.block (print_switch, print_handler);
+        print_switch.active = print_shortcut.active;
+        SignalHandler.unblock (print_switch, print_handler);
+        print_switch.sensitive = true;
+    }
+
+    private async bool confirm_print_shortcut () {
+        var use = print_shortcut.current_use ();
+        if (use == null)
+            return true;
+        var dialog = new Adw.AlertDialog (_("Replace Print Screen Shortcut?"),
+            _("Print Screen is currently used by “%s”. Turning this switch off again brings that back.").printf (use)) {
+            close_response = "cancel",
+            default_response = "replace"
+        };
+        dialog.add_response ("cancel", _("Cancel"));
+        dialog.add_response ("replace", _("Replace"));
+        dialog.set_response_appearance ("replace", Adw.ResponseAppearance.SUGGESTED);
+        return (yield dialog.choose (this, null)) == "replace";
     }
 
     private async void request_background (bool enabled) {

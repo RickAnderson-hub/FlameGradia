@@ -33,6 +33,7 @@ src/ocr-dialog.vala
 src/ocr_model_page.blp
 src/preferences_window.blp
 src/preferences-window.vala
+src/print-shortcut.vala
 src/provider_detail_page.blp
 src/provider_list_page.blp
 src/provider-pages.vala
