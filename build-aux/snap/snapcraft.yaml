@@ -1,20 +1,20 @@
 # Thank you Soumya Dghosh for the guidance https://github.com/soumyaDghosh
-name: gradia
-version: '1.14.0'
+name: flamegradia
+version: '0.1.0'
 summary: Make your screenshots ready for all
 description: |
-    Gradia helps you quickly prepare your screenshots for sharing by fixing common issues   like transparency and awkward sizing. With simple tools to add backgrounds, adjust aspect ratios, and annotate images, you can enhance your screenshots to look professional and consistent across social media, blogs, and other platforms on the internet.
+    FlameGradia helps you quickly prepare your screenshots for sharing by fixing common issues   like transparency and awkward sizing. With simple tools to add backgrounds, adjust aspect ratios, and annotate images, you can enhance your screenshots to look professional and consistent across social media, blogs, and other platforms on the internet.
 base: core26
-adopt-info: gradia
+adopt-info: flamegradia
 compression: lzo
 grade: stable
 confinement: strict
 parts:
-  gradia:
+  flamegradia:
     plugin: meson
     source: ..
     meson-parameters:
-      - --prefix=/snap/gradia/current/usr
+      - --prefix=/snap/flamegradia/current/usr
       - -Dbuildtype=release
     build-packages:
       - valac
@@ -32,26 +32,26 @@ parts:
       - libgee-0.8-2
       - tesseract-ocr
       - tesseract-ocr-eng
-    parse-info: [ usr/share/metainfo/be.alexandervanhee.gradia.metainfo.xml ]
+    parse-info: [ usr/share/metainfo/io.github.rickanderson_hub.FlameGradia.metainfo.xml ]
     organize:
-      snap/gradia/current: .
+      snap/flamegradia/current: .
     override-build: |
       craftctl default
-      sed -i '/^DBusActivatable=/d' "$CRAFT_PART_INSTALL"/snap/gradia/current/usr/share/applications/be.alexandervanhee.gradia.desktop
+      sed -i -e '/^DBusActivatable=/d' -e 's|^Exec=.*/flamegradia|Exec=flamegradia|' "$CRAFT_PART_INSTALL"/snap/flamegradia/current/usr/share/applications/io.github.rickanderson_hub.FlameGradia.desktop
 slots:
-  gradia:
+  flamegradia:
     interface: dbus
     bus: session
-    name: be.alexandervanhee.gradia
+    name: io.github.rickanderson_hub.FlameGradia
   daemon:
     interface: dbus
     bus: session
-    name: be.alexandervanhee.gradia.Daemon
+    name: io.github.rickanderson_hub.FlameGradia.Daemon
 apps:
-  gradia:
-    command: usr/bin/gradia
-    common-id: be.alexandervanhee.gradia
-    desktop: usr/share/applications/be.alexandervanhee.gradia.desktop
+  flamegradia:
+    command: usr/bin/flamegradia
+    common-id: io.github.rickanderson_hub.FlameGradia
+    desktop: usr/share/applications/io.github.rickanderson_hub.FlameGradia.desktop
     extensions: [gnome]
     environment:
       TESSDATA_PREFIX: $SNAP/usr/share/tesseract-ocr/5/tessdata
@@ -61,8 +61,8 @@ apps:
       - network-status
       - gsettings
   background:
-    command: usr/bin/gradia-daemon
-    autostart: gradia-background.desktop
+    command: usr/bin/flamegradia-daemon
+    autostart: flamegradia-background.desktop
     extensions: [gnome]
     environment:
       TESSDATA_PREFIX: $SNAP/usr/share/tesseract-ocr/5/tessdata

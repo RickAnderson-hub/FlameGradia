@@ -20,8 +20,8 @@ msgstr ""
 
 #: data/be.alexandervanhee.gradia.desktop.in.in:2
 #: data/be.alexandervanhee.gradia.metainfo.xml.in.in:11
-msgid "Gradia"
-msgstr "Gradia"
+msgid "FlameGradia"
+msgstr "FlameGradia"
 
 #: data/be.alexandervanhee.gradia.desktop.in.in:3
 msgid "Make your images ready for the world"
@@ -51,10 +51,10 @@ msgstr "Ekran görüntülerine açıklama ekle"
 
 #: data/be.alexandervanhee.gradia.metainfo.xml.in.in:15
 msgid ""
-"Gradia helps you get your screenshots ready for sharing, whether quickly "
+"FlameGradia helps you get your screenshots ready for sharing, whether quickly "
 "with friends or colleagues, or professionally with the entire world."
 msgstr ""
-"Gradia, ekran görüntülerinizi arkadaşlarınızla, iş arkadaşlarınızla ya da "
+"FlameGradia, ekran görüntülerinizi arkadaşlarınızla, iş arkadaşlarınızla ya da "
 "tüm dünyayla profesyonel olarak paylaşmaya hazır hale getirmenizi sağlar."
 
 #: data/be.alexandervanhee.gradia.metainfo.xml.in.in:16
@@ -124,8 +124,8 @@ msgid "Image"
 msgstr "Görüntü"
 
 #: data/ui/confirm_close_dialog.blp:5
-msgid "Close Gradia?"
-msgstr "Gradia Kapatılsın Mı?"
+msgid "Close FlameGradia?"
+msgstr "FlameGradia Kapatılsın Mı?"
 
 #: data/ui/confirm_close_dialog.blp:6
 msgid "Are you sure you want to exit? All unsaved changes will be lost."
@@ -315,8 +315,8 @@ msgid "Keyboard Shortcuts"
 msgstr "Klavye Kısayolları"
 
 #: data/ui/image_sidebar.blp:243 data/ui/welcome_page.blp:93
-msgid "About Gradia"
-msgstr "Gradia Hakkında"
+msgid "About FlameGradia"
+msgstr "FlameGradia Hakkında"
 
 #: data/ui/image_stack.blp:8 data/ui/welcome_page.blp:15
 msgid "Drop Image Here"
@@ -494,7 +494,7 @@ msgid ""
 "1. Go to <b>Settings</b> → <b>Keyboard</b> → <b>View and Customize "
 "Shortcuts</b> → <b>Custom Shortcuts</b>.\n"
 "2. Click the <b>+</b> button to create a new shortcut.\n"
-"3. Set the <b>Name</b> to something like <i>Open Gradia with Screenshot</"
+"3. Set the <b>Name</b> to something like <i>Open FlameGradia with Screenshot</"
 "i>.\n"
 "4. For the <b>Command</b>, copy one of the commands below:"
 msgstr ""
@@ -505,7 +505,7 @@ msgstr ""
 "1. Bilgisayarınızdan <b>Ayarlar</b> → <b>Klavye</b> → <b>Kısayolları Gör ve "
 "Özelleştir</b> → <b>Özel Kısayollar</b> iletişim kutusuna gidin.\n"
 "2. Yeni kısayol oluşturmak için <b>+</b> düğmesine tıklayın.\n"
-"3. <b>Ad</b> alanını <i>Gradia ile Ekran Görüntüsü Al</i> gibi bir şey "
+"3. <b>Ad</b> alanını <i>FlameGradia ile Ekran Görüntüsü Al</i> gibi bir şey "
 "olarak ayarlayın.\n"
 "4. <b>Komut</b> için aşağıdaki komutlardan birini kopyalayın:"
 

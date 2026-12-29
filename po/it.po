@@ -20,8 +20,8 @@ msgstr ""
 
 #: data/be.alexandervanhee.gradia.desktop.in.in:2
 #: data/be.alexandervanhee.gradia.metainfo.xml.in.in:11
-msgid "Gradia"
-msgstr "Gradia"
+msgid "FlameGradia"
+msgstr "FlameGradia"
 
 #: data/be.alexandervanhee.gradia.desktop.in.in:3
 msgid "Make your images ready for the world"
@@ -49,10 +49,10 @@ msgstr "Annota le tue schermate"
 
 #: data/be.alexandervanhee.gradia.metainfo.xml.in.in:15
 msgid ""
-"Gradia helps you get your screenshots ready for sharing, whether quickly "
+"FlameGradia helps you get your screenshots ready for sharing, whether quickly "
 "with friends or colleagues, or professionally with the entire world."
 msgstr ""
-"Gradia ti aiuta a preparare le tue schermate per condividerle, sia "
+"FlameGradia ti aiuta a preparare le tue schermate per condividerle, sia "
 "rapidamente con amici o colleghi, sia professionalmente con tutto il mondo."
 
 #: data/be.alexandervanhee.gradia.metainfo.xml.in.in:16
@@ -105,8 +105,8 @@ msgid "Source Snippets"
 msgstr "Snippet di codice"
 
 #: data/ui/confirm_close_dialog.blp:5
-msgid "Close Gradia?"
-msgstr "Chiudere Gradia?"
+msgid "Close FlameGradia?"
+msgstr "Chiudere FlameGradia?"
 
 #: data/ui/confirm_close_dialog.blp:6
 msgid "Are you sure you want to exit? All unsaved changes will be lost."
@@ -302,8 +302,8 @@ msgid "D_onate to Gradia"
 msgstr "Fai una d_onazione a Gradia"
 
 #: data/ui/image_sidebar.blp:276 data/ui/welcome_page.blp:109
-msgid "_About Gradia"
-msgstr "_Informazioni su Gradia"
+msgid "_About FlameGradia"
+msgstr "_Informazioni su FlameGradia"
 
 #: data/ui/image_stack.blp:8 data/ui/welcome_page.blp:18
 msgid "Drop Image Here"
@@ -500,7 +500,7 @@ msgid ""
 "1. Go to <b>Settings</b> → <b>Keyboard</b> → <b>View and Customize "
 "Shortcuts</b> → <b>Custom Shortcuts</b>.\n"
 "2. Click the <b>+</b> button to create a new shortcut.\n"
-"3. Set the <b>Name</b> to something like <i>Open Gradia with Screenshot</"
+"3. Set the <b>Name</b> to something like <i>Open FlameGradia with Screenshot</"
 "i>.\n"
 "4. For the <b>Command</b>, copy one of the commands below:"
 msgstr ""
@@ -511,7 +511,7 @@ msgstr ""
 "1. Vai a <b>Impostazioni</b> → <b>Tastiera</b> → <b>Visualizza e "
 "personalizza scorciatoie</b> → <b>Scorciatoie personalizzate</b>.\n"
 "2. Fai clic sul pulsante <b>+</b> per creare una nuova scorciatoia.\n"
-"3. Imposta il <b>Nome</b> su qualcosa come <i>Apri Gradia con schermata</"
+"3. Imposta il <b>Nome</b> su qualcosa come <i>Apri FlameGradia con schermata</"
 "i>.\n"
 "4. Per il <b>Comando</b>, copia uno dei comandi seguenti:"
 

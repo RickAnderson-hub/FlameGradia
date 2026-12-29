@@ -5,16 +5,16 @@
          xmlns:gnome="http://api.gnome.org/doap-extensions#"
          xmlns="http://usefulinc.com/ns/doap#">
 
-  <name>Gradia</name>
+  <name>FlameGradia</name>
   <shortdesc xml:lang="en">Make your screenshots ready for all</shortdesc>
   <description xml:lang="en">
-    Gradia is a GTK 4 app for enhancing and preparing screenshots for blogs, social media, and documentation.
+    FlameGradia is a fork of Gradia with a Flameshot-style capture overlay. It is a GTK 4 app for enhancing and preparing screenshots for blogs, social media, and documentation.
     It supports background customization, annotation tools (pen, arrow, text, highlight, stamp), padding, cropping,
     and various export formats.
   </description>
 
-  <homepage rdf:resource="https://github.com/AlexanderVanhee/Gradia" />
-  <download-page rdf:resource="https://github.com/AlexanderVanhee/Gradia/releases" />
+  <homepage rdf:resource="https://github.com/RickAnderson-hub/FlameGradia" />
+  <download-page rdf:resource="https://github.com/RickAnderson-hub/FlameGradia/releases" />
   <bug-database rdf:resource="https://github.com/RickAnderson-hub/FlameGradia/issues" />
 
   <programming-language>Vala</programming-language>
@@ -23,17 +23,15 @@
   <platform>Libadwaita</platform>
 
   <license rdf:resource="https://www.gnu.org/licenses/gpl-3.0.html" />
-  <created>2023-11-11</created>
+  <created>2026-12-29</created>
 
   <maintainer>
     <foaf:Person>
-      <foaf:name>Alexander Vanhee</foaf:name>
-      <gnome:userid>Alexander.Vanhee</gnome:userid>
-      <foaf:mbox rdf:resource="mailto:alexanderv@gnome.org" />
+      <foaf:name>Rick Anderson</foaf:name>
       <foaf:account>
         <foaf:OnlineAccount>
           <foaf:accountServiceHomepage rdf:resource="https://github.com" />
-          <foaf:accountName>AlexanderVanhee</foaf:accountName>
+          <foaf:accountName>RickAnderson-hub</foaf:accountName>
         </foaf:OnlineAccount>
       </foaf:account>
     </foaf:Person>

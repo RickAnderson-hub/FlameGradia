@@ -11,7 +11,7 @@ public class Gd.App : Adw.Application {
                 return null;
 
             var texture = ImageIO.load_bytes (bytes);
-            var dir = Path.build_filename (Environment.get_user_cache_dir (), "gradia", "stdin");
+            var dir = Path.build_filename (Environment.get_user_cache_dir (), "flamegradia", "stdin");
             DirUtils.create_with_parents (dir, 0755);
             var path = Path.build_filename (dir, Misc.timestamped_name (_("Edited Image From %Y-%m-%d %H-%M-%S")) + ".png");
             ImageIO.save_png (texture, path);
@@ -128,7 +128,7 @@ public class Gd.App : Adw.Application {
         var snap = Environment.get_variable ("SNAP");
         if (ping && snap != null) {
             try {
-                Process.spawn_async (null, { Path.build_filename (snap, "usr", "bin", "gradia-daemon") }, null, 0, null, null);
+                Process.spawn_async (null, { Path.build_filename (snap, "usr", "bin", "flamegradia-daemon") }, null, 0, null, null);
             } catch (SpawnError e) {
                 warning ("Failed to start the background service: %s", e.message);
             }

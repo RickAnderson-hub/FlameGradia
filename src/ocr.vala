@@ -29,7 +29,7 @@ public class Gd.OCR : Object {
     construct {
         var data_dir = Environment.get_user_data_dir ();
         user_folder = FileUtils.test ("/.flatpak-info", FileTest.EXISTS) ? Path.build_filename (data_dir, "tessdata")
-                                                                         : Path.build_filename (data_dir, "gradia", "tessdata");
+                                                                         : Path.build_filename (data_dir, "flamegradia", "tessdata");
         system_folder = find_system_folder ();
         load_models ();
     }

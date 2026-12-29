@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="face" x1="12" y1="10" x2="116" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a51fd0"/>
+      <stop offset="1" stop-color="#5c0078"/>
+    </linearGradient>
+    <linearGradient id="flame" x1="64" y1="25" x2="64" y2="99" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ed333b"/>
+      <stop offset=".55" stop-color="#ff7800"/>
+      <stop offset="1" stop-color="#ffbe6f"/>
+    </linearGradient>
+    <linearGradient id="core" x1="64" y1="62" x2="64" y2="95" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f8e45c"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+    <clipPath id="tile"><rect x="12" y="10" width="104" height="106" rx="22"/></clipPath>
+  </defs>
+  <rect x="12" y="14" width="104" height="106" rx="22" fill="#32004a"/>
+  <rect x="12" y="10" width="104" height="106" rx="22" fill="url(#face)"/>
+  <g clip-path="url(#tile)">
+    <path d="M12 96h104v20H12z" fill="#f6d32d"/>
+    <g fill="#241f31"><path d="M-10 116l12-20h10l-12 20z"/><path d="M10 116l12-20h10l-12 20z"/><path d="M30 116l12-20h10l-12 20z"/><path d="M50 116l12-20h10l-12 20z"/><path d="M70 116l12-20h10l-12 20z"/><path d="M90 116l12-20h10l-12 20z"/><path d="M110 116l12-20h10l-12 20z"/><path d="M130 116l12-20h10l-12 20z"/></g>
+  </g>
+  <g transform="translate(0 -7) translate(64 62) scale(.88) translate(-64 -62)">
+    <path d="M28 44V34a8 8 0 0 1 8-8h10M82 26h10a8 8 0 0 1 8 8v10M100 82v10a8 8 0 0 1-8 8H82M46 100H36a8 8 0 0 1-8-8V82" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M66 25C70 41 89 52 89 74.500C89 89.500 78 99 64 99C50 99 39 89 39 74C39 62.500 46 56 49.500 46.500C52.500 50.500 54.500 54 56 58.500C62 49.500 65.500 38 66 25Z" fill="url(#flame)"/>
+    <path d="M65.500 62C67.500 70 76 74.500 76 83.500C76 91 70.500 95 64 95C57.500 95 52 90.500 52 83.500C52 78 55.500 75 57.500 70.500C59 72.500 60 74 60.800 76C63.500 72 65.200 67.500 65.500 62Z" fill="url(#core)"/>
+  </g>
+</svg>

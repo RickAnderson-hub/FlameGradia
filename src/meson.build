@@ -137,7 +137,7 @@ gradia_deps = [
 ]
 
 add_project_arguments(
-  '-DGETTEXT_PACKAGE="gradia"',
+  '-DGETTEXT_PACKAGE="flamegradia"',
   '-w',
   language: 'c',
 )
@@ -152,7 +152,7 @@ foreach vapi : ['epoxy', 'epoxy-egl', 'gbm', 'gd-vk', 'malloc']
   gradia_deps += meson.get_compiler('vala').find_library(vapi, dirs: meson.current_source_dir() / 'vapi')
 endforeach
 
-executable('gradia',
+executable('flamegradia',
   gradia_sources + [config_vala, settings_vala, gradia_resources, gradia_src_resources,
    gnome.compile_resources('shaders-resources', 'shaders.gresource.xml')],
   dependencies: gradia_deps,
@@ -168,7 +168,7 @@ executable('gradia',
   install: true,
 )
 
-executable('gradia-daemon', 'gradia-daemon.c',
+executable('flamegradia-daemon', 'gradia-daemon.c',
   dependencies: dependency('libsystemd'),
   c_args: [
     '-DAPP_ID="@0@"'.format(APPLICATION_ID),

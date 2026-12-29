@@ -388,5 +388,5 @@ msgstr "Негізгі мәзір"
 msgid "Delete taken screenshot(s)"
 msgstr "Жасалған скриншот(тар)ды жою"
 #: data/ui/header_bar.blp:50
-msgid "About Gradia"
-msgstr "Gradia туралы"
+msgid "About FlameGradia"
+msgstr "FlameGradia туралы"

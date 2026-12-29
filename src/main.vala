@@ -35,7 +35,7 @@ string? take_startup_screenshot (Xdp.ScreenshotFlags flags, int delay_ms, out bo
     return result;
 }
 
-// Tells the portal who is asking, so that GNOME stores the screenshot permission for Gradia only.
+// Tells the portal who is asking, so that GNOME stores the screenshot permission for FlameGradia only.
 // The registration belongs to the returned connection, which has to stay open during the capture.
 DBusConnection? register_with_portal () {
     if (FileUtils.test ("/.flatpak-info", FileTest.EXISTS) || Environment.get_variable ("SNAP") != null)
@@ -58,7 +58,7 @@ int main (string[] args) {
     Intl.bindtextdomain (Config.GETTEXT_PACKAGE, Config.LOCALE_DIR);
     Intl.bind_textdomain_codeset (Config.GETTEXT_PACKAGE, "UTF-8");
     Intl.textdomain (Config.GETTEXT_PACKAGE);
-    Environment.set_prgname ("gradia");
+    Environment.set_prgname ("flamegradia");
 
     string[] argv = args;
     string? mode = null;

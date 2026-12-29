@@ -20,7 +20,7 @@ msgstr ""
 
 #: data/be.alexandervanhee.gradia.desktop.in.in:2
 #: data/be.alexandervanhee.gradia.metainfo.xml.in.in:11
-msgid "Gradia"
+msgid "FlameGradia"
 msgstr "గ్రేడియా"
 
 #: data/be.alexandervanhee.gradia.desktop.in.in:3
@@ -49,7 +49,7 @@ msgstr "మీ స్క్రీన్‌షాట్‌లను వ్యా�
 
 #: data/be.alexandervanhee.gradia.metainfo.xml.in.in:15
 msgid ""
-"Gradia helps you get your screenshots ready for sharing, whether quickly "
+"FlameGradia helps you get your screenshots ready for sharing, whether quickly "
 "with friends or colleagues, or professionally with the entire world."
 msgstr ""
 "గ్రాడియా మీ స్క్రీన్‌షాట్‌లను స్నేహితులతో లేదా సహోద్యోగులతో త్వరగా లేదా మొత్తం ప్రపంచంతో వృత్తిపరంగా భాగస్వామ్యం "
@@ -120,8 +120,8 @@ msgid "Image"
 msgstr "చిత్రం"
 
 #: data/ui/confirm_close_dialog.blp:5
-msgid "Close Gradia?"
-msgstr "Gradia ని మూసివేయాలా?"
+msgid "Close FlameGradia?"
+msgstr "FlameGradia ని మూసివేయాలా?"
 
 #: data/ui/confirm_close_dialog.blp:6
 msgid "Are you sure you want to exit? All unsaved changes will be lost."
@@ -309,7 +309,7 @@ msgid "Keyboard Shortcuts"
 msgstr "కీబోర్డ్ సత్వరమార్గాలు"
 
 #: data/ui/image_sidebar.blp:243 data/ui/welcome_page.blp:93
-msgid "About Gradia"
+msgid "About FlameGradia"
 msgstr "గ్రాడియా గురించి"
 
 #: data/ui/image_stack.blp:8 data/ui/welcome_page.blp:15
@@ -486,7 +486,7 @@ msgid ""
 "1. Go to <b>Settings</b> → <b>Keyboard</b> → <b>View and Customize "
 "Shortcuts</b> → <b>Custom Shortcuts</b>.\n"
 "2. Click the <b>+</b> button to create a new shortcut.\n"
-"3. Set the <b>Name</b> to something like <i>Open Gradia with Screenshot</"
+"3. Set the <b>Name</b> to something like <i>Open FlameGradia with Screenshot</"
 "i>.\n"
 "4. For the <b>Command</b>, copy one of the commands below:"
 msgstr ""

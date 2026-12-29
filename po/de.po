@@ -20,8 +20,8 @@ msgstr ""
 "X-Generator: Poedit 3.7\n"
 
 #: data/be.alexandervanhee.gradia.desktop.in.in:2 data/be.alexandervanhee.gradia.metainfo.xml.in.in:11
-msgid "Gradia"
-msgstr "Gradia"
+msgid "FlameGradia"
+msgstr "FlameGradia"
 
 #: data/be.alexandervanhee.gradia.desktop.in.in:3
 msgid "Make your images ready for the world"
@@ -49,10 +49,10 @@ msgstr "Bildschirmfotos mit Anmerkungen versehen"
 
 #: data/be.alexandervanhee.gradia.metainfo.xml.in.in:15
 msgid ""
-"Gradia helps you get your screenshots ready for sharing, whether quickly with friends or "
+"FlameGradia helps you get your screenshots ready for sharing, whether quickly with friends or "
 "colleagues, or professionally with the entire world."
 msgstr ""
-"Gradia hilft dabei, Bildschirmfotos zur Veröffentlichung vorzubereiten, entweder schnell für "
+"FlameGradia hilft dabei, Bildschirmfotos zur Veröffentlichung vorzubereiten, entweder schnell für "
 "Freunde oder Kollegen oder professionell für ein großes Publikum."
 
 #: data/be.alexandervanhee.gradia.metainfo.xml.in.in:16
@@ -119,12 +119,12 @@ msgid "Image"
 msgstr "Bild"
 
 #: data/ui/confirm_close_dialog.blp:5
-msgid "Close Gradia?"
-msgstr "Gradia schließen?"
+msgid "Close FlameGradia?"
+msgstr "FlameGradia schließen?"
 
 #: data/ui/confirm_close_dialog.blp:6
 msgid "Are you sure you want to exit? All unsaved changes will be lost."
-msgstr "Wollen Sie Gradia wirklich verlassen? Alle nicht gespeicherten Änderungen gehen verloren."
+msgstr "Wollen Sie FlameGradia wirklich verlassen? Alle nicht gespeicherten Änderungen gehen verloren."
 
 #: data/ui/confirm_close_dialog.blp:11 gradia/ui/dialog/delete_screenshots_dialog.py:54
 #: gradia/ui/image_exporters.py:149 gradia/ui/window.py:474
@@ -305,8 +305,8 @@ msgid "Keyboard Shortcuts"
 msgstr "Tastenkürzel"
 
 #: data/ui/image_sidebar.blp:243 data/ui/welcome_page.blp:93
-msgid "About Gradia"
-msgstr "Info zu Gradia"
+msgid "About FlameGradia"
+msgstr "Info zu FlameGradia"
 
 #: data/ui/image_stack.blp:8 data/ui/welcome_page.blp:15
 msgid "Drop Image Here"
@@ -474,7 +474,7 @@ msgid ""
 "1. Go to <b>Settings</b> → <b>Keyboard</b> → <b>View and Customize Shortcuts</b> → <b>Custom "
 "Shortcuts</b>.\n"
 "2. Click the <b>+</b> button to create a new shortcut.\n"
-"3. Set the <b>Name</b> to something like <i>Open Gradia with Screenshot</i>.\n"
+"3. Set the <b>Name</b> to something like <i>Open FlameGradia with Screenshot</i>.\n"
 "4. For the <b>Command</b>, copy one of the commands below:"
 msgstr ""
 "Wenn Sie wünschen, dass die Anwendung <b>automatisch geöffnet</b> wird, nachdem ein Bildschirmfoto "
@@ -484,7 +484,7 @@ msgstr ""
 "1. Gehen Sie zu <b>Einstellungen</b> → <b>Tastatur</b> → <b>Tastenkürzel anzeigen und anpassen</b> "
 "→ <b>Eigene Tastenkürzel</b>.\n"
 "2. Erstellen Sie mit einem Klick auf <b>+</b> ein neues Tastenkürzel.\n"
-"3. Wählen Sie als <b>Name</b> beispielsweise <i>Gradia bei Bildschirmfoto öffnen</i>.\n"
+"3. Wählen Sie als <b>Name</b> beispielsweise <i>FlameGradia bei Bildschirmfoto öffnen</i>.\n"
 "4. Als <b>Befehl</b> kppieren Sie einen der folgenden Befehle:"
 
 #: data/ui/preferences/screenshot_guide_page.blp:59

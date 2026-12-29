@@ -1,6 +1,6 @@
 A screenshot editor application.
 
-Usage: gradia [OPTIONS] [FILES...]
+Usage: flamegradia [OPTIONS] [FILES...]
 
 Options:
   -h, --help                    Show this help message and exit
@@ -14,12 +14,12 @@ Arguments:
   FILES...                     Image files to open
 
 Examples:
-  gradia                       Start Gradia normally
-  gradia image.png             Open image.png in Gradia
-  gradia --screenshot          Select an area of the screen
-  gradia --screenshot=FULL     Take a full screen screenshot
-  gradia --screenshot --delay=3000   Take screenshot after 3 second delay
-  gradia --screenshot=FULL --delay=1500   Take full screenshot after 1.5 second delay
-  cat image.png | gradia       Open image from standard input (stdin)
+  flamegradia                       Start FlameGradia normally
+  flamegradia image.png             Open image.png in FlameGradia
+  flamegradia --screenshot          Select an area of the screen
+  flamegradia --screenshot=FULL     Take a full screen screenshot
+  flamegradia --screenshot --delay=3000   Take screenshot after 3 second delay
+  flamegradia --screenshot=FULL --delay=1500   Take full screenshot after 1.5 second delay
+  cat image.png | flamegradia       Open image from standard input (stdin)
 
 Report bugs to: https://github.com/RickAnderson-hub/FlameGradia/issues

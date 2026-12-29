@@ -23,8 +23,8 @@ msgstr ""
 
 #: data/be.alexandervanhee.gradia.desktop.in.in:3
 #: data/be.alexandervanhee.gradia.metainfo.xml.in.in:11
-msgid "Gradia"
-msgstr "Gradia"
+msgid "FlameGradia"
+msgstr "FlameGradia"
 
 #: data/be.alexandervanhee.gradia.desktop.in.in:4
 msgid "Make your images ready for the world"
@@ -40,13 +40,13 @@ msgstr "Сделайте свои снимки экрана готовыми д�
 
 #: data/be.alexandervanhee.gradia.metainfo.xml.in.in:15
 msgid ""
-"Gradia helps you quickly prepare your screenshots for sharing by fixing "
+"FlameGradia helps you quickly prepare your screenshots for sharing by fixing "
 "common issues like transparency and awkward sizing. With simple tools to add "
 "backgrounds, adjust aspect ratios, and annotate images, you can enhance your "
 "screenshots to look professional and consistent across social media, blogs, "
 "and other platforms on the internet."
 msgstr ""
-"Gradia помогает быстро подготовить снимки экрана для публикации, исправляя "
+"FlameGradia помогает быстро подготовить снимки экрана для публикации, исправляя "
 "распространенные проблемы, такие как прозрачность и неудобные размеры. С "
 "помощью простых инструментов для добавления фонов, настройки соотношения "
 "сторон и аннотирования изображений вы можете улучшить свои снимки экрана, "
@@ -703,8 +703,8 @@ msgid "Delete Taken Screenshot(s)"
 msgstr "Удалить сделанные снимки экрана"
 
 #: data/ui/image_sidebar.blp:253 data/ui/welcome_page.blp:86
-msgid "About Gradia"
-msgstr "О Gradia"
+msgid "About FlameGradia"
+msgstr "О FlameGradia"
 
 #: data/ui/image_stack.blp:82
 msgid "Reset Crop Selection"
@@ -853,7 +853,7 @@ msgid ""
 "1. Go to <b>Settings</b> → <b>Keyboard</b> → <b>View and Customize "
 "Shortcuts</b> → <b>Custom Shortcuts</b>.\n"
 "2. Click the <b>+</b> button to create a new shortcut.\n"
-"3. Set the <b>Name</b> to something like <i>Open Gradia with Screenshot</"
+"3. Set the <b>Name</b> to something like <i>Open FlameGradia with Screenshot</"
 "i>.\n"
 "4. For the <b>Command</b>, copy one of the commands below:"
 msgstr ""
@@ -865,7 +865,7 @@ msgstr ""
 "1. Перейдите в <b>Настройки</b> → <b>Клавиатура</b> → <b>Просмотр и "
 "изменение комбинаций клавиш</b> → <b>Дополнительные комбинации клавиш</b>.\n"
 "2. Нажмите кнопку <b>+</b>, чтобы создать новую комбинацию клавиш.\n"
-"3. Задайте <b>Имя</b>, что-то вроде <i>Открывать Gradia для снимка экрана</"
+"3. Задайте <b>Имя</b>, что-то вроде <i>Открывать FlameGradia для снимка экрана</"
 "i>.\n"
 "4. В <b>Команду</b> скопируйте одну из приведенных ниже команд:"
 
@@ -898,8 +898,8 @@ msgstr ""
 "умолчанию должно быть свободным)."
 
 #: data/ui/confirm_close_dialog.blp:5
-msgid "Close Gradia?"
-msgstr "Закрыть Gradia?"
+msgid "Close FlameGradia?"
+msgstr "Закрыть FlameGradia?"
 
 #: data/ui/confirm_close_dialog.blp:6
 msgid "Are you sure you want to exit? All unsaved changes will be lost."

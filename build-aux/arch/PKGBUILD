@@ -1,0 +1,37 @@
+# Maintainer: Rick Anderson <https://github.com/RickAnderson-hub>
+
+pkgname=flamegradia
+pkgver=0.1.0
+pkgrel=1
+pkgdesc="Screenshot tool for GNOME with a Flameshot-style capture overlay, based on Gradia"
+arch=('x86_64')
+url="https://github.com/RickAnderson-hub/FlameGradia"
+license=('GPL-3.0-or-later')
+depends=(
+  'cairo' 'dconf' 'glib2' 'glibc' 'glycin' 'glycin-gtk4' 'graphene' 'gtk4'
+  'gtksourceview5' 'hicolor-icon-theme' 'json-glib' 'libadwaita' 'libepoxy' 'libgee' 'libportal'
+  'libportal-gtk4' 'libsoup3' 'mesa' 'pango' 'systemd-libs' 'vulkan-icd-loader'
+  'xdg-desktop-portal'
+)
+makedepends=('blueprint-compiler' 'git' 'meson' 'vala' 'vulkan-headers')
+checkdepends=('appstream' 'desktop-file-utils')
+optdepends=(
+  'tesseract: extract text from screenshots'
+  'xdg-desktop-portal-gnome: take screenshots on GNOME'
+)
+options=('!debug')
+source=("git+$url.git#tag=v$pkgver")
+sha256sums=('SKIP')
+
+build() {
+  arch-meson FlameGradia build
+  meson compile -C build
+}
+
+check() {
+  meson test -C build --print-errorlogs
+}
+
+package() {
+  meson install -C build --destdir "$pkgdir"
+}

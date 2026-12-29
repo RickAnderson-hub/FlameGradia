@@ -21,8 +21,8 @@ msgstr ""
 
 #: data/be.alexandervanhee.gradia.desktop.in.in:2
 #: data/be.alexandervanhee.gradia.metainfo.xml.in.in:11
-msgid "Gradia"
-msgstr "Gradia"
+msgid "FlameGradia"
+msgstr "FlameGradia"
 
 #: data/be.alexandervanhee.gradia.desktop.in.in:3
 msgid "Make your images ready for the world"
@@ -52,11 +52,11 @@ msgstr "批注您的截图"
 
 #: data/be.alexandervanhee.gradia.metainfo.xml.in.in:15
 msgid ""
-"Gradia helps you get your screenshots ready for sharing, whether quickly "
+"FlameGradia helps you get your screenshots ready for sharing, whether quickly "
 "with friends or colleagues, or professionally with the entire world."
 msgstr ""
-"Gradia 使您的截图易于分享，无论是快速地跟好友或同事分享，还是专业地向全世界分"
-"享，Gradia 都能做到。"
+"FlameGradia 使您的截图易于分享，无论是快速地跟好友或同事分享，还是专业地向全世界分"
+"享，FlameGradia 都能做到。"
 
 #: data/be.alexandervanhee.gradia.metainfo.xml.in.in:16
 msgid "Key features:"
@@ -218,8 +218,8 @@ msgid "_Image"
 msgstr "图像(_I)"
 
 #: src/confirm_close_dialog.blp:5
-msgid "Close Gradia?"
-msgstr "关闭 Gradia？"
+msgid "Close FlameGradia?"
+msgstr "关闭 FlameGradia？"
 
 #: src/confirm_close_dialog.blp:6
 msgid "Are you sure you want to exit? All unsaved changes will be lost."
@@ -667,8 +667,8 @@ msgid "D_onate to Gradia"
 msgstr "向 Gradia 捐助(_O)"
 
 #: src/image_sidebar.blp:344 src/welcome_page.blp:130
-msgid "_About Gradia"
-msgstr "关于 Gradia(_A)"
+msgid "_About FlameGradia"
+msgstr "关于 FlameGradia(_A)"
 
 #: src/image_stack.blp:24
 msgid "Back"

@@ -69,7 +69,7 @@ public class Gd.Renderer : Object, Painter {
         context.get_version (out major, out minor);
         var es = context.get_use_es ();
         if (es ? major < 3 : (major * 10 + minor) < 33)
-            throw new IOError.NOT_SUPPORTED ("Gradia needs OpenGL 3.3 or GLES 3.0, got %d.%d", major, minor);
+            throw new IOError.NOT_SUPPORTED ("FlameGradia needs OpenGL 3.3 or GLES 3.0, got %d.%d", major, minor);
         var header = es ? "#version 300 es\nprecision highp float;\n" : "#version 330 core\n";
 
         image_program = new Program (header, "quad.vert", "image.frag");

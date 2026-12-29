@@ -15,22 +15,27 @@ public class Gd.ConfirmCloseDialog : Adw.AlertDialog {
 public class Gd.Dialogs {
     public static void present_about_dialog (Gtk.Widget parent) {
         var about = new Adw.AboutDialog () {
-            application_name = "Gradia",
+            application_name = "FlameGradia",
             version = Config.VERSION,
-            comments = _("Make your images ready for all"),
-            website = "https://github.com/AlexanderVanhee/Gradia",
+            comments = _("A Flameshot-style capture overlay, built on Gradia"),
+            website = Config.PROJECT_URL,
             issue_url = Config.BUGTRACKER_URL,
-            developer_name = "Alexander Vanhee",
+            developer_name = "Rick Anderson",
             developers = {
+                "Rick Anderson https://github.com/RickAnderson-hub",
                 "Alexander Vanhee https://github.com/AlexanderVanhee",
                 "tfuxu https://github.com/tfuxu",
             },
             designers = { "drpetrikov https://github.com/drpetrikov" },
             application_icon = Config.APP_ID,
             translator_credits = _("translator-credits"),
-            copyright = "Copyright © 2025 Alexander Vanhee",
+            copyright = "Copyright © 2025 Alexander Vanhee\nCopyright © 2026 Rick Anderson",
             license_type = Gtk.License.GPL_3_0
         };
+        about.add_acknowledgement_section (_("Based on"), {
+            "Gradia by Alexander Vanhee https://github.com/AlexanderVanhee/Gradia",
+            "Flameshot https://flameshot.org/",
+        });
         about.add_acknowledgement_section (_("Code and Design Borrowed from"), {
             "Switcheroo https://apps.gnome.org/en-GB/Converter/",
             "Halftone https://github.com/tfuxu/Halftone",
