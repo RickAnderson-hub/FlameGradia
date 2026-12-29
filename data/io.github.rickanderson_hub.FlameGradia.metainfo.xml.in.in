@@ -37,6 +37,11 @@
 		<color type="primary" scheme_preference="dark">#119458</color>
 	</branding>
 	<releases>
+		<release version="0.2.0" date="2026-12-29">
+			<description translate="no">
+				<p>Adds a switch in Preferences to open the capture overlay with Print Screen.</p>
+			</description>
+		</release>
 		<release version="0.1.0" date="2026-12-29">
 			<description translate="no">
 				<p>First release, based on Gradia 1.14.0. Adds a capture overlay in the style of Flameshot.</p>
