@@ -127,6 +127,18 @@
       <default>'Adwaita'</default>
       <summary>Color scheme of the source snippet</summary>
     </key>
+    <key name="print-shortcut-path" type="s">
+      <default>''</default>
+      <summary>Custom shortcut that was set to open the overlay with Print Screen</summary>
+    </key>
+    <key name="print-shortcut-previous" type="as">
+      <default>[]</default>
+      <summary>Name and command that shortcut had before, or nothing if it was new</summary>
+    </key>
+    <key name="print-shortcut-shell-keys" type="as">
+      <default>[]</default>
+      <summary>Keys of GNOME’s screenshot tool before Print Screen was taken from it</summary>
+    </key>
     <key name="run-in-background" type="b">
       <default>false</default>
     </key>

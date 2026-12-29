@@ -48,6 +48,7 @@ gradia_sources = files(
   'picture-geometry.vala',
   'pin-window.vala',
   'preferences-window.vala',
+  'print-shortcut.vala',
   'preset-button.vala',
   'provider-pages.vala',
   'quick-color-picker.vala',

@@ -13,6 +13,12 @@ template $GdPreferencesWindow: Adw.PreferencesDialog {
     Adw.PreferencesGroup {
       title: _("Screenshots");
 
+      Adw.SwitchRow print_switch {
+        title: _("_Print Screen Key");
+        subtitle: _("Open the capture overlay with Print Screen");
+        use-underline: true;
+      }
+
       Adw.SwitchRow background_switch {
         title: _("_Global Screenshot Shortcut");
         subtitle: _("Set the key combination in system settings");

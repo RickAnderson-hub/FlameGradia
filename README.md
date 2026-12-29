@@ -72,16 +72,9 @@ Start it with `~/.local/bin/flamegradia`.
 
 ## Open it with Print Screen
 
-1. In GNOME Settings, go to **Keyboard → View and Customize Shortcuts → Custom Shortcuts** and add a shortcut.
-2. Use this command:
+In FlameGradia, open **Preferences** and turn on **Print Screen Key**. If something else uses the key, it asks before replacing it, and turning the switch off brings the old shortcut back.
 
-   ```
-   flamegradia --screenshot
-   ```
-
-   If you built it from source, use the full path: `/home/YOUR_NAME/.local/bin/flamegradia --screenshot`.
-
-3. Set the shortcut to <kbd>Print</kbd>. GNOME offers to replace its own screenshot shortcut.
+To use another key, add a custom shortcut in GNOME's keyboard settings that runs `flamegradia --screenshot`. If you built it from source, use the full path: `/home/YOUR_NAME/.local/bin/flamegradia --screenshot`.
 
 The first time, GNOME needs your permission: click **Continue**, then **Allow**. You only do this once.
 
