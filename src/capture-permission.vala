@@ -41,16 +41,28 @@ public class Gd.CapturePermission : Adw.ApplicationWindow {
     private async void ask () {
         button.sensitive = false;
         application.hold ();
+        string trial;
         try {
-            // This image still shows this window, so it is only good for getting the permission
-            var trial = yield new Xdp.Portal ().take_screenshot (null, Xdp.ScreenshotFlags.NONE, null);
-            File.new_for_uri (trial).trash ();
+            trial = yield new Xdp.Portal ().take_screenshot (null, Xdp.ScreenshotFlags.NONE, null);
         } catch (Error e) {
             info ("No permission to take screenshots: %s", e.message);
             page.description = _("The screenshot was not allowed. You can try again, or allow it for FlameGradia in the system settings.");
             button.sensitive = true;
             application.release ();
             return;
+        }
+
+        // This image still shows this window, so it was only good for getting the permission
+        var file = File.new_for_uri (trial);
+        try {
+            file.trash ();
+        } catch (Error e) {
+            // Not every folder has a trash
+            try {
+                file.delete ();
+            } catch (Error e) {
+                warning ("Could not remove the trial screenshot: %s", e.message);
+            }
         }
 
         done = true;
