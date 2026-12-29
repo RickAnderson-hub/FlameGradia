@@ -42,10 +42,10 @@ FlameGradia has its own name, app ID and settings, so you can keep Gradia instal
 Download the `.pkg.tar.zst` file from the [latest release](https://github.com/RickAnderson-hub/FlameGradia/releases/latest), then install it from the folder you saved it in:
 
 ```sh
-sudo pacman -U flamegradia-*-x86_64.pkg.tar.zst
+sudo pacman -U flamegradia-VERSION-x86_64.pkg.tar.zst
 ```
 
-pacman installs everything it needs. The package is not signed and does not update itself, so check the releases page for new versions. To extract text from screenshots, also install `tesseract` and the data for your language, such as `tesseract-data-eng`.
+Replace `VERSION` with the one in the file name, such as `0.2.0-1`. pacman installs everything it needs. The package is not signed and does not update itself, so check the releases page for new versions. Installing a newer file updates the app and keeps your settings. To extract text from screenshots, also install `tesseract` and the data for your language, such as `tesseract-data-eng`.
 
 To build the package yourself, run `makepkg -si` in `build-aux/arch`.
 
@@ -130,5 +130,3 @@ These steps come from Gradia and have not been tested with this fork.
 ## License
 
 FlameGradia is licensed under the [GNU General Public License v3](COPYING), like Gradia.
-
-This project follows the [GNOME Code of Conduct](CODE_OF_CONDUCT.md).
