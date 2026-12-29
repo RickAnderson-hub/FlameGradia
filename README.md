@@ -45,9 +45,20 @@ Download the `.pkg.tar.zst` file from the [latest release](https://github.com/Ri
 sudo pacman -U flamegradia-VERSION-x86_64.pkg.tar.zst
 ```
 
-Replace `VERSION` with the one in the file name, such as `0.2.0-1`. pacman installs everything it needs. The package is not signed and does not update itself, so check the releases page for new versions. Installing a newer file updates the app and keeps your settings. To extract text from screenshots, also install `tesseract` and the data for your language, such as `tesseract-data-eng`.
+Replace `VERSION` with the one in the file name, such as `0.2.1-1`. pacman installs everything it needs. The package is not signed and does not update itself, so check the releases page for new versions. Installing a newer file updates the app and keeps your settings. To extract text from screenshots, also install `tesseract` and the data for your language, such as `tesseract-data-eng`.
 
 To build the package yourself, run `makepkg -si` in `build-aux/arch`.
+
+### Flatpak
+
+For other distributions. You need [Flathub](https://flathub.org/setup) set up, to get the GNOME 51 runtime. Download the `.flatpak` file from the [latest release](https://github.com/RickAnderson-hub/FlameGradia/releases/latest), then run this in the folder you saved it in, with the version from the file name:
+
+```sh
+flatpak install --user flamegradia-VERSION-x86_64.flatpak
+flatpak run io.github.rickanderson_hub.FlameGradia
+```
+
+It does not update itself either. Install either the Arch package or the Flatpak, not both, because they are the same app.
 
 ### From source
 
@@ -72,9 +83,12 @@ Start it with `~/.local/bin/flamegradia`.
 
 ## Open it with Print Screen
 
-In FlameGradia, open **Preferences** and turn on **Print Screen Key**. If something else uses the key, it asks before replacing it, and turning the switch off brings the old shortcut back.
+In FlameGradia, open **Preferences** and turn on **Print Screen Key**. If something else uses the key, it asks before replacing it, and turning the switch off brings the old shortcut back. The Flatpak does not have this switch, because it cannot change that setting.
 
-To use another key, add a custom shortcut in GNOME's keyboard settings that runs `flamegradia --screenshot`. If you built it from source, use the full path: `/home/YOUR_NAME/.local/bin/flamegradia --screenshot`.
+To use another key, add a custom shortcut in GNOME's keyboard settings that runs `flamegradia --screenshot`. The command is different for these:
+
+- **Flatpak:** `flatpak run io.github.rickanderson_hub.FlameGradia --screenshot`
+- **Built from source:** `/home/YOUR_NAME/.local/bin/flamegradia --screenshot`
 
 The first time, GNOME needs your permission: click **Continue**, then **Allow**. You only do this once.
 

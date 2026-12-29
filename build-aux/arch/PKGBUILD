@@ -1,7 +1,7 @@
 # Maintainer: Rick Anderson <https://github.com/RickAnderson-hub>
 
 pkgname=flamegradia
-pkgver=0.2.0
+pkgver=0.2.1
 pkgrel=1
 pkgdesc="Screenshot tool for GNOME with a Flameshot-style capture overlay, based on Gradia"
 arch=('x86_64')
