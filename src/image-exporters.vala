@@ -233,7 +233,8 @@ public class Gd.ExportManager : Object {
 
     public async bool copy_for_close () {
         try {
-            copy_and_hold (yield render ());
+            copy_and_hold (yield render (), window.get_renderer ());
+            window.show_close_confirmation = false;
             return true;
         } catch (Error e) {
             window.show_notification (_("Failed to copy image to clipboard"));
@@ -242,16 +243,15 @@ public class Gd.ExportManager : Object {
         }
     }
 
-    private void copy_and_hold (Gdk.Texture texture) {
+    public static void copy_and_hold (Gdk.Texture texture, Gsk.Renderer renderer) {
         Misc.copy_texture_to_clipboard (texture);
-        SystemNotifier.send_notification (_("Image Copied"), _("You can now paste it from the clipboard."), thumbnail_icon (texture));
-        window.show_close_confirmation = false;
+        SystemNotifier.send_notification (_("Image Copied"), _("You can now paste it from the clipboard."), thumbnail_icon (texture, renderer));
         keep_clipboard_alive ();
     }
 
-    private Icon thumbnail_icon (Gdk.Texture texture) {
+    private static Icon thumbnail_icon (Gdk.Texture texture, Gsk.Renderer renderer) {
         try {
-            return new BytesIcon (ImageIO.encode (ImageIO.thumbnail (texture, NOTIFICATION_ICON_SIZE, window.get_renderer ())));
+            return new BytesIcon (ImageIO.encode (ImageIO.thumbnail (texture, NOTIFICATION_ICON_SIZE, renderer)));
         } catch (Error e) {
             warning ("Failed to create notification thumbnail: %s", e.message);
             return new ThemedIcon ("edit-copy-symbolic");
@@ -271,8 +271,10 @@ public class Gd.ExportManager : Object {
                 yield write (texture, image.file);
             }
 
-            if (copy)
-                copy_and_hold (texture);
+            if (copy) {
+                copy_and_hold (texture, window.get_renderer ());
+                window.show_close_confirmation = false;
+            }
         } catch (Error e) {
             SystemNotifier.send_notification (_("Close Operation Failed"), _("Failed to export image"), new ThemedIcon ("dialog-error"));
             warning ("Error in close handler: %s", e.message);
@@ -281,7 +283,7 @@ public class Gd.ExportManager : Object {
 
     private const uint CLIPBOARD_HOLD_SECONDS = 600;
 
-    private void keep_clipboard_alive () {
+    private static void keep_clipboard_alive () {
         var app = Application.get_default ();
         var clipboard = Gdk.Display.get_default ().get_clipboard ();
         app.hold ();

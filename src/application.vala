@@ -73,7 +73,11 @@ public class Gd.App : Adw.Application {
         typeof (GtkSource.Buffer).ensure ();
     }
 
+    public bool capture_early { get; set; }
+
     public override void startup () {
+        if (capture_early)
+            CaptureSession.request_early ();
         base.startup ();
         ensure_types ();
 
@@ -97,8 +101,7 @@ public class Gd.App : Adw.Application {
         full_screenshot_action.activate.connect (() => take_screenshot (false));
         add_action (full_screenshot_action);
 
-        if (Settings.get_default ().gsettings.get_boolean ("run-in-background"))
-            call_daemon ("Ping");
+        update_daemon.begin ();
     }
 
     public void take_screenshot (bool capture, MainWindow? origin = null) {
@@ -122,26 +125,42 @@ public class Gd.App : Adw.Application {
         });
     }
 
-    public static void call_daemon (string method) {
+    public static string[] daemon_command () {
+        var settings = Settings.get_default ();
+        string[] command = { "flamegradia-daemon" };
+        if (settings.run_in_background)
+            command += "--screenshot";
+        if (settings.overlay_shortcut)
+            command += "--overlay";
+        return command;
+    }
+
+    public static async void update_daemon () {
+        var settings = Settings.get_default ();
         var name = Config.APP_ID + ".Daemon";
-        var ping = method == "Ping";
         var snap = Environment.get_variable ("SNAP");
-        if (ping && snap != null) {
-            try {
-                Process.spawn_async (null, { Path.build_filename (snap, "usr", "bin", "flamegradia-daemon") }, null, 0, null, null);
-            } catch (SpawnError e) {
-                warning ("Failed to start the background service: %s", e.message);
-            }
-            return;
-        }
-        Bus.get.begin (BusType.SESSION, null, (obj, res) => {
-            try {
-                Bus.get.end (res).call.begin (name, "/be/alexandervanhee/gradia/Daemon", ping ? "org.freedesktop.DBus.Peer" : name,
-                                              method, null, null, ping ? DBusCallFlags.NONE : DBusCallFlags.NO_AUTO_START, -1, null);
-            } catch (Error e) {
+        var command = daemon_command ();
+        var start = command.length > 1;
+        try {
+            var bus = yield Bus.get (BusType.SESSION);
+            yield bus.call (name, "/be/alexandervanhee/gradia/Daemon", name, "SetShortcuts",
+                            new Variant ("(bb)", settings.run_in_background, settings.overlay_shortcut), null,
+                            start && snap == null ? DBusCallFlags.NONE : DBusCallFlags.NO_AUTO_START, -1, null);
+        } catch (Error e) {
+            if (start && snap != null)
+                spawn_daemon (Path.build_filename (snap, "usr", "bin", command[0]), command);
+            else if (start)
                 warning ("Failed to reach the background service: %s", e.message);
-            }
-        });
+        }
+    }
+
+    private static void spawn_daemon (string path, string[] command) {
+        command[0] = path;
+        try {
+            Process.spawn_async (null, command, null, 0, null, null);
+        } catch (SpawnError e) {
+            warning ("Failed to start the background service: %s", e.message);
+        }
     }
 
     public override int command_line (ApplicationCommandLine command_line) {
@@ -149,6 +168,8 @@ public class Gd.App : Adw.Application {
         string[] files_to_open = {};
         string? screenshot_file = null;
         string? capture_file = null;
+        var overlay = false;
+        var delay = 0;
         string? ocr_file = null;
         var pin = false;
 
@@ -165,6 +186,10 @@ public class Gd.App : Adw.Application {
                 return 0;
             } else if (arg.has_prefix ("--capture-file=")) {
                 capture_file = arg.substring ("--capture-file=".length);
+            } else if (arg.has_prefix ("--screenshot=")) {
+                overlay = arg.substring ("--screenshot=".length).strip ().up () == "OVERLAY";
+            } else if (arg.has_prefix ("--delay=")) {
+                int.try_parse (arg.substring ("--delay=".length), out delay);
             } else if (arg.has_prefix ("--ocr-file=")) {
                 ocr_file = arg.substring ("--ocr-file=".length);
             } else if (arg == "--pin") {
@@ -178,7 +203,9 @@ public class Gd.App : Adw.Application {
             }
         }
 
-        if (ocr_file != null) {
+        if (overlay) {
+            CaptureSession.capture (this, delay);
+        } else if (ocr_file != null) {
             open_ocr_standalone (ocr_file);
         } else if (pin) {
             foreach (var path in files_to_open)

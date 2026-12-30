@@ -11,6 +11,9 @@ src/capture-buttons.vala
 src/capture-mode.vala
 src/capture-permission.vala
 src/color-wheel.vala
+src/capture-session.vala
+src/capture-style-controls.vala
+src/capture-window.vala
 src/confirm_close_dialog.blp
 src/custom_provider_page.blp
 src/dialogs.vala

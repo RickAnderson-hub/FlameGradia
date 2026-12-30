@@ -1,4 +1,5 @@
 gradia_sources = files(
+  'alignment-guides.vala',
   'angle-selector.vala',
   'app-constants.vala',
   'application.vala',
@@ -14,6 +15,9 @@ gradia_sources = files(
   'capture-permission.vala',
   'capture-selection.vala',
   'color-wheel.vala',
+  'capture-session.vala',
+  'capture-style-controls.vala',
+  'capture-window.vala',
   'colors.vala',
   'composition.vala',
   'crop-overlay.vala',
