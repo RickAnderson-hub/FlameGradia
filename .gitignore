@@ -7,4 +7,5 @@ builddir
 /_repo
 /_devenv
 /.vscode
+.idea
 node_modules
