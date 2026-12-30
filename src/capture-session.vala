@@ -26,6 +26,7 @@ public class Gd.CaptureSession : Object {
 
     private static bool active = false;
     private static ScreenshotRequest? early = null;
+    private static MainWindow? hidden_origin = null;
 
     public File? file { get; private set; }
     public Gdk.Texture? screenshot { get; private set; }
@@ -48,9 +49,13 @@ public class Gd.CaptureSession : Object {
     }
 
     public static void capture (App app, int delay, MainWindow? origin = null) {
-        if (active)
+        if (active) {
+            if (origin != hidden_origin)
+                origin?.reveal ();
             return;
+        }
         active = true;
+        hidden_origin = origin;
         app.hold ();
         var session = new CaptureSession () { origin = origin };
         Timeout.add (int.max (delay, 0), () => {
@@ -187,11 +192,16 @@ public class Gd.CaptureSession : Object {
     private void hide () {
         anchor.minimize ();
         Timeout.add (HIDE_DELAY, () => {
-            windows.foreach ((window) => window.destroy ());
+            windows.foreach ((window) => {
+                window.destroy ();
+                // The handlers inside refer back to the window, which would keep its image in memory
+                ((Object) window).dispose ();
+            });
             windows.length = 0;
             selected = null;
             anchor.destroy ();
             active = false;
+            hidden_origin = null;
             origin?.reveal ();
             return Source.REMOVE;
         });

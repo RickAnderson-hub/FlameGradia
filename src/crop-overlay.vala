@@ -83,8 +83,8 @@ public class Gd.CropOverlay : Gtk.Widget {
     public void set_picture_reference (Gtk.Picture picture) {
         this.picture = picture;
         picture.notify["paintable"].connect (() => {
-            if (picture.paintable != null)
-                picture.paintable.invalidate_size.connect (() => fit (w, h, x + w / 2, y + h / 2, 0));
+            if (this.picture.paintable != null)
+                this.picture.paintable.invalidate_size.connect (() => fit (w, h, x + w / 2, y + h / 2, 0));
             fit (w, h, x + w / 2, y + h / 2, 0);
         });
     }

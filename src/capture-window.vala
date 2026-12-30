@@ -278,9 +278,9 @@ public class Gd.CaptureWindow : Adw.ApplicationWindow {
         drawing.add_controller (scroll);
 
         var reselect = new Gtk.GestureDrag () { propagation_phase = Gtk.PropagationPhase.CAPTURE };
-        reselect.drag_begin.connect ((x, y) => {
-            if (drawing.can_reselect (reselect, x, y))
-                area.begin_drawing (reselect, x, y);
+        reselect.drag_begin.connect ((gesture, x, y) => {
+            if (drawing.can_reselect (gesture, x, y))
+                area.begin_drawing (gesture, x, y);
         });
         reselect.drag_update.connect (area.on_drag_update);
         reselect.drag_end.connect (area.on_drag_end);

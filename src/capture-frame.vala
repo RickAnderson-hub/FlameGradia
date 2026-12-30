@@ -4,6 +4,7 @@ public class Gd.CaptureFrame : Object {
     private Composition framed = new Composition ();
     private Scene scene = new Scene ();
     private ScreenshotAction screenshot = new ScreenshotAction ();
+    private weak BackgroundSelector selector;
     private bool loading;
     private bool busy;
     private uint serial;
@@ -19,12 +20,15 @@ public class Gd.CaptureFrame : Object {
         settings.bind ("image-aspect-ratio", framed, "aspect-ratio", SettingsBindFlags.GET);
         selector.bind_property ("current-background", framed, "background", BindingFlags.SYNC_CREATE);
         framed.notify["frame-enabled"].connect (() => framed.frame_progress = framed.frame_enabled ? 1 : 0);
-        selector.bind_property ("current-mode", framed, "frame-enabled", BindingFlags.SYNC_CREATE, (b, from, ref to) => {
-            to.set_boolean (from.get_string () != "none");
-            return true;
-        });
+        this.selector = selector;
+        selector.notify["current-mode"].connect (update_enabled);
+        update_enabled ();
         framed.changed.connect (on_changed);
         framed.notify.connect (on_changed);
+    }
+
+    private void update_enabled () {
+        framed.frame_enabled = selector.current_mode != "none";
     }
 
     private void on_changed () {

@@ -45,6 +45,13 @@ public class Gd.FlameCaptureWindow : CaptureWindow {
         preview_timeout = 0;
         if (wheel?.get_parent () != null)
             wheel.unparent ();
+        if (sidebar != null)
+            sidebar.capture_preview.paintable = null;
+        // Their callbacks refer back to this window
+        foreach (var name in capture_actions.list_actions ())
+            capture_actions.remove_action (name);
+        foreach (var name in list_actions ())
+            remove_action (name);
         base.dispose ();
     }
 
@@ -88,11 +95,11 @@ public class Gd.FlameCaptureWindow : CaptureWindow {
         wheel.set_parent (overlay);
         wheel.picked.connect ((color) => sidebar.drawing_tools_group.pick_color (color));
         var click = new Gtk.GestureClick () { button = Gdk.BUTTON_SECONDARY, propagation_phase = Gtk.PropagationPhase.CAPTURE };
-        click.pressed.connect ((n, x, y) => {
+        click.pressed.connect ((gesture, n, x, y) => {
             // A pen's side button erases instead
-            if (sidebar == null || click.get_current_event ()?.get_device_tool () != null)
+            if (sidebar == null || gesture.get_current_event ()?.get_device_tool () != null)
                 return;
-            click.set_state (Gtk.EventSequenceState.CLAIMED);
+            gesture.set_state (Gtk.EventSequenceState.CLAIMED);
             wheel.open_at (x, y);
         });
         overlay.add_controller (click);
@@ -132,7 +139,7 @@ public class Gd.FlameCaptureWindow : CaptureWindow {
         // The sidebar's own buttons
         foreach (var name in new string[] { "save", "copy", "command" }) {
             var action = new SimpleAction (name, null);
-            action.activate.connect (() => capture_actions.activate_action (action.name, null));
+            action.activate.connect ((source, param) => capture_actions.activate_action (source.name, null));
             add_action (action);
         }
         var add_image = new SimpleAction ("add-image", null);
