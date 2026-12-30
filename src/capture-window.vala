@@ -1,4 +1,4 @@
-public class Gd.CaptureWindow : Gtk.ApplicationWindow {
+public class Gd.CaptureWindow : Adw.ApplicationWindow {
     private const int GAP = 8;
     private const int HANDLE_GAP = CropOverlay.HANDLE_SIZE / 2 + GAP;
     private const uint FADE_TIME = 200;
@@ -10,17 +10,17 @@ public class Gd.CaptureWindow : Gtk.ApplicationWindow {
     private const int MIN_SCALE_WIDTH = 80;
     private const int CHAR_WIDTH = 9;
 
-    private CaptureSession session;
-    private Gdk.Monitor monitor;
-    private Gdk.Texture? texture;
-    private Composition composition = new Composition () { frame_enabled = false, frame_progress = 0 };
+    protected CaptureSession session;
+    protected Gdk.Monitor monitor;
+    protected Gdk.Texture? texture;
+    protected Composition composition = new Composition () { frame_enabled = false, frame_progress = 0 };
 
-    private Gtk.Overlay overlay = new Gtk.Overlay () { opacity = 0 };
+    protected Gtk.Overlay overlay = new Gtk.Overlay () { opacity = 0 };
     private Adw.TimedAnimation? dim_fade;
     private bool mapped = false;
     private Gtk.Picture picture = new Gtk.Picture () { content_fit = Gtk.ContentFit.FILL };
-    private DrawingOverlay drawing = new DrawingOverlay () { can_target = false, lock_screenshot = true };
-    private CropOverlay area = new CropOverlay () { freehand = true, interactive = true };
+    protected DrawingOverlay drawing = new DrawingOverlay () { can_target = false, lock_screenshot = true };
+    protected CropOverlay area;
     private enum BarsSide {
         BELOW,
         ABOVE,
@@ -33,7 +33,7 @@ public class Gd.CaptureWindow : Gtk.ApplicationWindow {
         }
     }
 
-    private class BarStack : Gtk.Widget {
+    protected class BarStack : Gtk.Widget {
         public Gtk.Widget row { get; construct; }
         public Gtk.Widget main { get; construct; }
         public Gtk.Widget first { get; construct; }
@@ -221,14 +221,14 @@ public class Gd.CaptureWindow : Gtk.ApplicationWindow {
         }
     }
 
-    private BarStack bars;
+    protected BarStack bars;
     private Gdk.Rectangle bars_position = {};
     private Gtk.Box row = new BarBox () { spacing = GAP };
     private Gtk.Box main_row = new BarBox () { spacing = GAP };
     private Gtk.Box toolbar = new Gtk.Box (Gtk.Orientation.HORIZONTAL, 6) { css_classes = { "toolbar", "capture-bar" } };
     private HashTable<ToolLayout, StylePage> style_pages = new HashTable<ToolLayout, StylePage> (null, null);
     private Gtk.Label size_label = new Gtk.Label (null) { css_classes = { "numeric", "capture-label" } };
-    private Gtk.Revealer hint_revealer = new Gtk.Revealer () {
+    protected Gtk.Revealer hint_revealer = new Gtk.Revealer () {
         transition_type = Gtk.RevealerTransitionType.CROSSFADE, transition_duration = 200, can_target = false,
         halign = Gtk.Align.CENTER, valign = Gtk.Align.CENTER
     };
@@ -248,11 +248,12 @@ public class Gd.CaptureWindow : Gtk.ApplicationWindow {
 
     public CaptureWindow (App app, CaptureSession session, Gdk.Monitor monitor) {
         Object (application: app, decorated: false, title: _("Take a Screenshot"), transient_for: session.anchor,
-                default_width: 1, default_height: 1);
+                default_width: 1, default_height: 1, width_request: 1, height_request: 1);
         this.session = session;
         this.monitor = monitor;
         add_css_class ("capture");
 
+        area = create_area ();
         area.set_picture_reference (picture);
         drawing.set_picture_reference (picture);
         area.changed.connect (update_toolbar);
@@ -265,7 +266,7 @@ public class Gd.CaptureWindow : Gtk.ApplicationWindow {
         bars = new BarStack (row, main_row, toolbar);
         overlay.add_overlay (bars);
         overlay.get_child_position.connect (place_child);
-        child = overlay;
+        content = overlay;
         build_toolbar ();
 
         var keys = new Gtk.EventControllerKey () { propagation_phase = Gtk.PropagationPhase.CAPTURE };
@@ -289,7 +290,7 @@ public class Gd.CaptureWindow : Gtk.ApplicationWindow {
         session.ready.connect (try_reveal);
     }
 
-    private void build_toolbar () {
+    protected virtual void build_toolbar () {
         hint_revealer.child = new Gtk.Label (_("Drag to select an area")) { css_classes = { "capture-label" } };
         size_revealer.child = size_label;
         main_row.append (toolbar);
@@ -350,7 +351,7 @@ public class Gd.CaptureWindow : Gtk.ApplicationWindow {
             apply_option ();
     }
 
-    private void show_bars (bool shown) {
+    protected virtual void show_bars (bool shown) {
         bars.can_target = bars.can_focus = shown;
         if (shown)
             bars.remove_css_class ("hidden");
@@ -358,7 +359,7 @@ public class Gd.CaptureWindow : Gtk.ApplicationWindow {
             bars.add_css_class ("hidden");
     }
 
-    private void show_style (ToolLayout? layout) {
+    protected virtual void show_style (ToolLayout? layout) {
         StylePage? page = null;
         if (layout != null && (layout.has_primary_color || layout.has_scale)) {
             page = style_pages[layout];
@@ -378,7 +379,7 @@ public class Gd.CaptureWindow : Gtk.ApplicationWindow {
         place_bars ();
     }
 
-    private void place_bars () {
+    protected virtual void place_bars () {
         if (area.has_crop () && !area.dragging)
             bars.style_above = bars_side (selection_rect ()) != BarsSide.BELOW;
         overlay.queue_allocate ();
@@ -409,7 +410,7 @@ public class Gd.CaptureWindow : Gtk.ApplicationWindow {
         show_style (active != null ? ToolLayout.for_mode (active.mode) : null);
     }
 
-    private bool on_scroll (double dx, double dy) {
+    protected virtual bool on_scroll (double dx, double dy) {
         var option = active_option ();
         if (option == null || !ToolLayout.for_mode (option.mode).has_scale)
             return Gdk.EVENT_PROPAGATE;
@@ -429,13 +430,25 @@ public class Gd.CaptureWindow : Gtk.ApplicationWindow {
             return;
         canvas_requested = true;
         try {
-            var unit_scale = (double) texture.width / monitor.geometry.width * UNIT_SIZE;
-            composition.load (yield LoadedImage.from_texture (texture, ImageOrigin.SCREENSHOT, "", unit_scale));
+            composition.load (yield LoadedImage.from_texture (texture, ImageOrigin.SCREENSHOT, "", unit_scale ()));
             picture.paintable = composition;
             tools.sensitive = true;
         } catch (Error e) {
             warning ("Failed to prepare the drawing tools: %s", e.message);
         }
+        on_canvas_loaded ();
+    }
+
+    protected virtual void on_canvas_loaded () {
+    }
+
+    protected virtual CropOverlay create_area () {
+        return new CropOverlay () { freehand = true, interactive = true };
+    }
+
+    // How many image pixels a drawing unit takes, or 0 for the same as in the editor
+    protected virtual double unit_scale () {
+        return (double) texture.width / monitor.geometry.width * UNIT_SIZE;
     }
 
     private void on_realize () {
@@ -486,7 +499,7 @@ public class Gd.CaptureWindow : Gtk.ApplicationWindow {
         };
     }
 
-    private void selected_pixels (out int x, out int y, out int width, out int height) {
+    protected void selected_pixels (out int x, out int y, out int width, out int height) {
         double rx, ry, rw, rh;
         area.get_crop_rectangle (out rx, out ry, out rw, out rh);
         x = (int) Math.round (rx * texture.width);
@@ -495,7 +508,7 @@ public class Gd.CaptureWindow : Gtk.ApplicationWindow {
         height = ((int) Math.round (rh * texture.height)).clamp (1, texture.height - y);
     }
 
-    private async Gdk.Texture result () throws Error {
+    protected async Gdk.Texture result () throws Error {
         int x, y, width, height;
         selected_pixels (out x, out y, out width, out height);
         if (composition.image == null)
@@ -523,7 +536,7 @@ public class Gd.CaptureWindow : Gtk.ApplicationWindow {
         place_bars ();
     }
 
-    private Gdk.Rectangle selection_rect () {
+    protected Gdk.Rectangle selection_rect () {
         double x, y, w, h;
         area.get_crop_rectangle (out x, out y, out w, out h);
         var left = (int) (x * overlay.get_width ());
@@ -569,7 +582,7 @@ public class Gd.CaptureWindow : Gtk.ApplicationWindow {
         return true;
     }
 
-    public bool on_key (uint key, uint code, Gdk.ModifierType state) {
+    public virtual bool on_key (uint key, uint code, Gdk.ModifierType state) {
         if (session.selected != null && session.selected != this)
             return session.selected.on_key (key, code, state);
         var lower = Gdk.keyval_to_lower (key);

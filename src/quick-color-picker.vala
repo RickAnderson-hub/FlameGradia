@@ -146,12 +146,6 @@ public class Gd.QuickColorPicker : Gtk.Box {
         update_selection ();
     }
 
-    public Gdk.RGBA? palette_color (int index) {
-        if (index < 0 || index >= palette.length)
-            return null;
-        return palette[index].color;
-    }
-
     public void pick_color (Gdk.RGBA picked) {
         color = picked;
         color_changed (picked);

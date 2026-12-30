@@ -33,6 +33,8 @@ public class Gd.CaptureSession : Object {
     public CaptureWindow? selected { get; private set; }
     public ToolOptionsManager tool_manager { get; default = new ToolOptionsManager (); }
     public bool busy { get; set; default = false; }
+    // Hidden while the screenshot is taken, and shown again afterwards
+    public MainWindow? origin { get; set; }
 
     private GenericArray<CaptureWindow> windows = new GenericArray<CaptureWindow> ();
     private Gdk.Rectangle bounds;
@@ -45,12 +47,12 @@ public class Gd.CaptureSession : Object {
         early = new ScreenshotRequest ();
     }
 
-    public static void capture (App app, int delay) {
+    public static void capture (App app, int delay, MainWindow? origin = null) {
         if (active)
             return;
         active = true;
         app.hold ();
-        var session = new CaptureSession ();
+        var session = new CaptureSession () { origin = origin };
         Timeout.add (int.max (delay, 0), () => {
             session.request.begin (app);
             return Source.REMOVE;
@@ -69,6 +71,10 @@ public class Gd.CaptureSession : Object {
         try {
             var uri = yield pending.finish ();
             path = uri != null ? File.new_for_uri (uri).get_path () : null;
+        } catch (IOError.FAILED e) {
+            // Cancelling is reported separately, so this is a missing permission
+            new CapturePermission (app, true, origin).present ();
+            origin = null;
         } catch (Error e) {
             warning ("Screenshot failed: %s", e.message);
         }
@@ -119,7 +125,7 @@ public class Gd.CaptureSession : Object {
                 bounds = monitor.geometry;
             else
                 bounds.union (monitor.geometry, out bounds);
-            windows.add (new CaptureWindow (app, this, monitor));
+            windows.add (new FlameCaptureWindow (app, this, monitor));
         }
     }
 
@@ -186,6 +192,7 @@ public class Gd.CaptureSession : Object {
             selected = null;
             anchor.destroy ();
             active = false;
+            origin?.reveal ();
             return Source.REMOVE;
         });
     }

@@ -64,11 +64,10 @@ int main (string[] args) {
     string? mode = null;
     var delay = 0;
     foreach (var arg in args[1:args.length]) {
-        if (arg.has_prefix ("--screenshot-file") || arg.has_prefix ("--capture-file")) {
+        if (arg.has_prefix ("--screenshot-file")) {
             continue;
         } else if (arg.has_prefix ("--screenshot")) {
-            var parts = arg.split ("=", 2);
-            mode = parts.length == 2 ? parts[1].strip ().up () : "INTERACTIVE";
+            mode = Gd.App.screenshot_mode (arg);
         } else if (arg.has_prefix ("--delay")) {
             var parts = arg.split ("=", 2);
             if (parts.length == 2 && !int.try_parse (parts[1], out delay)) {
@@ -78,7 +77,7 @@ int main (string[] args) {
         }
     }
 
-    if (mode == "INTERACTIVE" || mode == "FULL") {
+    if (mode == "FULL") {
         var bus = register_with_portal ();
         bool refused;
         var path = take_startup_screenshot (Xdp.ScreenshotFlags.NONE, delay, out refused);
@@ -90,11 +89,11 @@ int main (string[] args) {
             return 1;
         }
         if (path != null)
-            argv += (mode == "INTERACTIVE" ? "--capture-file=" : "--screenshot-file=") + path;
+            argv += "--screenshot-file=" + path;
     }
 
     var stdin_image = Gd.App.read_image_from_stdin ();
     if (stdin_image != null)
         argv += stdin_image;
-    return new Gd.App () { capture_early = "--screenshot=OVERLAY" in args }.run (argv);
+    return new Gd.App () { capture_early = Gd.App.opens_overlay (mode) && delay <= 0 }.run (argv);
 }

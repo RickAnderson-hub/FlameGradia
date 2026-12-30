@@ -164,19 +164,10 @@ public class Gd.LoadedImage : Object {
         return yield prepare (new LoadedImage (file, file.get_basename (), origin), null);
     }
 
-    // The padding analysis is slow on a whole desktop, and a capture does not need it
-    public static async LoadedImage load_capture (File file) throws Error {
-        return yield prepare (new LoadedImage (file, file.get_basename (), ImageOrigin.SCREENSHOT), null, false);
-    }
-
     // Annotations are measured in units, so they only stay in place when the unit scale is kept
-    public async LoadedImage cropped (int x, int y, int width, int height, bool keep_scale = false) throws Error {
-        var buffer = new PixelBuffer (texture);
-        var part = new Bytes.from_bytes (buffer.bytes, y * buffer.stride + x * 4, (height - 1) * buffer.stride + width * 4);
-        var area = new Gdk.MemoryTexture (width, height, Gdk.MemoryFormat.R8G8B8A8, part, buffer.stride);
-        var image = yield prepare (new LoadedImage (file, name, origin), area, keep_scale);
-        if (keep_scale)
-            image.unit_scale = unit_scale;
+    public static async LoadedImage from_capture (Gdk.Texture texture, File file, double unit_scale) throws Error {
+        var image = yield prepare (new LoadedImage (file, file.get_basename (), ImageOrigin.SCREENSHOT), texture);
+        image.unit_scale = unit_scale;
         return image;
     }
 
@@ -188,12 +179,12 @@ public class Gd.LoadedImage : Object {
         return image;
     }
 
-    private static async LoadedImage prepare (LoadedImage image, Gdk.Texture? decoded, bool analyze = true) throws Error {
+    private static async LoadedImage prepare (LoadedImage image, Gdk.Texture? decoded) throws Error {
         Error? error = null;
         new Thread<void> ("load-image", () => {
             try {
                 image.texture = decoded ?? ImageIO.load (image.file);
-                image.analysis = analyze ? ImageAnalysis.of (image.texture) : new ImageAnalysis ();
+                image.analysis = ImageAnalysis.of (image.texture);
                 image.unit_scale = compute_unit_scale (image.texture.width, image.texture.height);
                 if (image.file?.get_path () != null)
                     image.host_path = resolve_host_path (image.file.get_path ());

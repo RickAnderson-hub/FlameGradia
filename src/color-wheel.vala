@@ -58,7 +58,7 @@ public class Gd.ColorWheel : Gtk.Popover {
 
     private async void choose_custom () {
         popdown ();
-        var color = yield ColorPicker.choose_color (get_parent (), CaptureSelection.UI_COLOR, true);
+        var color = yield ColorPicker.choose_color (get_parent (), CaptureArea.UI_COLOR, true);
         if (color != null)
             picked (color);
     }

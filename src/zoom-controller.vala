@@ -43,9 +43,6 @@ public class Gd.ZoomController : Gtk.Widget {
         }
     }
 
-    // Keeps the view at 100% but lets the wheel reach the drawing tools
-    public bool locked { get; set; }
-
     public signal void view_changed ();
 
     construct {
@@ -55,7 +52,7 @@ public class Gd.ZoomController : Gtk.Widget {
         var pinch = new Gtk.GestureZoom ();
         pinch.begin.connect (() => gesture_start_zoom = _zoom_level);
         pinch.scale_changed.connect ((scale) => {
-            if (_disable_zoom || locked)
+            if (_disable_zoom)
                 return;
             double cx, cy;
             pinch.get_bounding_box_center (out cx, out cy);
@@ -65,7 +62,7 @@ public class Gd.ZoomController : Gtk.Widget {
 
         var drag = new Gtk.GestureDrag () { button = Gdk.BUTTON_MIDDLE };
         drag.drag_begin.connect (() => {
-            if (_disable_zoom || locked) {
+            if (_disable_zoom) {
                 drag.set_state (Gtk.EventSequenceState.DENIED);
                 return;
             }
@@ -139,8 +136,6 @@ public class Gd.ZoomController : Gtk.Widget {
     }
 
     private bool on_scroll (Gtk.EventControllerScroll controller, double dx, double dy) {
-        if (locked)
-            return Gdk.EVENT_PROPAGATE;
         if (_disable_zoom)
             return Gdk.EVENT_STOP;
 
@@ -202,22 +197,22 @@ public class Gd.ZoomController : Gtk.Widget {
     }
 
     public void zoom_in (double factor = 1.2) {
-        if (!_disable_zoom && !locked)
+        if (!_disable_zoom)
             animate_to (_zoom_level * factor, pan_x, pan_y);
     }
 
     public void zoom_out (double factor = 0.8) {
-        if (!_disable_zoom && !locked)
+        if (!_disable_zoom)
             animate_to (_zoom_level * factor, pan_x, pan_y);
     }
 
     public void reset_zoom () {
-        if (!_disable_zoom && !locked)
+        if (!_disable_zoom)
             animate_to (1, 0, 0);
     }
 
     public void pan (double dx, double dy) {
-        if (!_disable_zoom && !locked && !is_unzoomed ())
+        if (!_disable_zoom && !is_unzoomed ())
             animate_to (_zoom_level, pan_x + dx, pan_y + dy);
     }
 

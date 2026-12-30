@@ -5,11 +5,11 @@ public class Gd.CropOverlay : Gtk.Widget {
     private const Gdk.RGBA DIM = { 0.2f, 0.2f, 0.2f, 0.6f };
     public const Gdk.RGBA SHELL_DIM = { 0, 0, 0, 0.5f };
     public const int HANDLE_SIZE = 24;
-    private const uint LEFT = 1;
-    private const uint TOP = 2;
-    private const uint RIGHT = 4;
-    private const uint BOTTOM = 8;
-    private const uint MOVE = 15;
+    protected const uint LEFT = 1;
+    protected const uint TOP = 2;
+    protected const uint RIGHT = 4;
+    protected const uint BOTTOM = 8;
+    protected const uint MOVE = 15;
 
     public bool interactive { get; set; default = false; }
     public double aspect_ratio { get; set; default = 0.0; }
@@ -24,11 +24,11 @@ public class Gd.CropOverlay : Gtk.Widget {
     private double y = 0;
     private double w = 1;
     private double h = 1;
-    private double sx;
-    private double sy;
-    private double sw;
-    private double sh;
-    private uint grabbed = 0;
+    protected double sx;
+    protected double sy;
+    protected double sw;
+    protected double sh;
+    protected uint grabbed = 0;
     private bool drawing = false;
     private bool drawn = false;
 
@@ -170,7 +170,7 @@ public class Gd.CropOverlay : Gtk.Widget {
         changed ();
     }
 
-    public void on_drag_update (double ox, double oy) {
+    public virtual void on_drag_update (double ox, double oy) {
         var img = image ();
         if (drawing) {
             var ex = (sx + ox / img.get_width ()).clamp (0, 1);

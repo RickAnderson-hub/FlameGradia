@@ -22,11 +22,13 @@ template $GdPreferencesWindow: Adw.PreferencesDialog {
 
       Adw.SwitchRow background_switch {
         title: _("Screens_hot");
-        subtitle: _("Take a screenshot and open it in FlameGradia");
+        subtitle: _("Open the capture overlay with a global shortcut");
         use-underline: true;
       }
 
       Adw.SwitchRow overlay_switch {
+        // The same as the switch above, because every screenshot opens the overlay here
+        visible: false;
         title: _("Overla_y");
         subtitle: _("Select and annotate an area directly on the screen");
         use-underline: true;
