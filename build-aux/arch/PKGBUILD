@@ -2,11 +2,11 @@
 
 pkgname=flamegradia
 pkgver=0.2.1
-pkgrel=1
+pkgrel=2
 pkgdesc="Screenshot tool for GNOME with a Flameshot-style capture overlay, based on Gradia"
 arch=('x86_64')
 url="https://github.com/RickAnderson-hub/FlameGradia"
-license=('GPL-3.0-or-later')
+license=('GPL-3.0-or-later' 'OFL-1.1')
 depends=(
   'cairo' 'dconf' 'glib2' 'glibc' 'glycin' 'glycin-gtk4' 'graphene' 'gtk4'
   'gtksourceview5' 'hicolor-icon-theme' 'json-glib' 'libadwaita' 'libepoxy' 'libgee' 'libportal'
@@ -21,7 +21,7 @@ optdepends=(
 )
 options=('!debug')
 source=("git+$url.git#tag=v$pkgver")
-sha256sums=('SKIP')
+sha256sums=('cec999b2a126d0cc3beff4bb7977ff6010f9d6973e73755bf058cde5b1c1e61c')
 
 build() {
   arch-meson FlameGradia build
@@ -34,4 +34,6 @@ check() {
 
 package() {
   meson install -C build --destdir "$pkgdir"
+  install -Dm644 FlameGradia/data/fonts/LICENSE-OFL.txt \
+    "$pkgdir/usr/share/licenses/$pkgname/LICENSE-OFL.txt"
 }
