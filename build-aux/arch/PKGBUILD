@@ -9,8 +9,8 @@ url="https://github.com/RickAnderson-hub/FlameGradia"
 license=('GPL-3.0-or-later' 'OFL-1.1')
 depends=(
   'cairo' 'dconf' 'glib2' 'glibc' 'glycin' 'glycin-gtk4' 'graphene' 'gtk4'
-  'gtksourceview5' 'hicolor-icon-theme' 'json-glib' 'libadwaita' 'libepoxy' 'libgee' 'libportal'
-  'libportal-gtk4' 'libsoup3' 'mesa' 'pango' 'systemd-libs' 'vulkan-icd-loader'
+  'gtksourceview5' 'hicolor-icon-theme' 'json-glib' 'libadwaita' 'libepoxy' 'libgcc' 'libgee'
+  'libportal' 'libportal-gtk4' 'libsoup3' 'mesa' 'pango' 'systemd-libs' 'vulkan-icd-loader'
   'xdg-desktop-portal'
 )
 makedepends=('blueprint-compiler' 'git' 'meson' 'vala' 'vulkan-headers')
