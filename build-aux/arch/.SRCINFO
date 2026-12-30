@@ -26,6 +26,7 @@ pkgbase = flamegradia
 	depends = json-glib
 	depends = libadwaita
 	depends = libepoxy
+	depends = libgcc
 	depends = libgee
 	depends = libportal
 	depends = libportal-gtk4
