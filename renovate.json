@@ -1,0 +1,37 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended"],
+  "timezone": "Pacific/Auckland",
+  "schedule": ["* 18-23 * * 0"],
+  "updateNotScheduled": false,
+  "prHourlyLimit": 0,
+  "prConcurrentLimit": 0,
+  "vulnerabilityAlerts": {
+    "enabled": false
+  },
+  "lockFileMaintenance": {
+    "enabled": true,
+    "schedule": ["* 18-23 * * 0"]
+  },
+  "customManagers": [
+    {
+      "customType": "regex",
+      "description": "Libraries built from a git tag in the Flatpak manifests",
+      "managerFilePatterns": ["/^build-aux/flatpak/.+\\.json$/"],
+      "matchStrings": [
+        "\"url\": \"https://github\\.com/(?<depName>[^\"]+?)\\.git\",\\s*\"tag\": \"(?<currentValue>[^\"]+)\""
+      ],
+      "datasourceTemplate": "github-tags"
+    }
+  ],
+  "packageRules": [
+    {
+      "matchManagers": ["custom.regex"],
+      "groupName": "Flatpak libraries"
+    },
+    {
+      "matchManagers": ["github-actions"],
+      "groupName": "GitHub Actions"
+    }
+  ]
+}
