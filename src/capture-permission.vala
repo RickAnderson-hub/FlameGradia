@@ -8,6 +8,7 @@ public class Gd.CapturePermission : Adw.ApplicationWindow {
     private Gtk.Button button;
     private Adw.StatusPage page;
     private bool done;
+    private bool closed;
 
     public CapturePermission (App app, bool capture, MainWindow? origin = null) {
         Object (application: app, title: _("Allow Screenshots"), default_width: 440, default_height: 460, resizable: false);
@@ -32,6 +33,7 @@ public class Gd.CapturePermission : Adw.ApplicationWindow {
         default_widget = button;
         focus_widget = button;
         close_request.connect (() => {
+            closed = true;
             if (!done)
                 origin?.reveal ();
             return false;
@@ -40,15 +42,19 @@ public class Gd.CapturePermission : Adw.ApplicationWindow {
 
     private async void ask () {
         button.sensitive = false;
-        application.hold ();
+        // Closing the window clears its application, also while the request is still open
+        var app = (App) application;
+        app.hold ();
         string trial;
         try {
             trial = yield new Xdp.Portal ().take_screenshot (null, Xdp.ScreenshotFlags.NONE, null);
         } catch (Error e) {
             info ("No permission to take screenshots: %s", e.message);
+            app.release ();
+            if (closed)
+                return;
             page.description = _("The screenshot was not allowed. You can try again, or allow it for FlameGradia in the system settings.");
             button.sensitive = true;
-            application.release ();
             return;
         }
 
@@ -65,8 +71,11 @@ public class Gd.CapturePermission : Adw.ApplicationWindow {
             }
         }
 
+        if (closed) {
+            app.release ();
+            return;
+        }
         done = true;
-        var app = (App) application;
         hide ();
         Timeout.add (HIDE_DELAY, () => {
             app.take_screenshot (capture, origin);
