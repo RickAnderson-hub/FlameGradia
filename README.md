@@ -71,7 +71,7 @@ You need GTK 4.18 and libadwaita 1.8 or newer. On Arch Linux, this installs what
 ```sh
 sudo pacman -S --needed base-devel git meson vala blueprint-compiler \
   gtk4 libadwaita gtksourceview5 libsoup3 json-glib libgee libportal libportal-gtk4 \
-  glycin glycin-gtk4 libepoxy mesa vulkan-headers vulkan-icd-loader
+  glycin glycin-gtk4 libepoxy mesa vulkan-headers vulkan-icd-loader zxing-cpp
 ```
 
 Then build and install it for your user:

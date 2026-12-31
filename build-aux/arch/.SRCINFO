@@ -36,6 +36,7 @@ pkgbase = flamegradia
 	depends = systemd-libs
 	depends = vulkan-icd-loader
 	depends = xdg-desktop-portal
+	depends = zxing-cpp
 	optdepends = tesseract: extract text from screenshots
 	optdepends = xdg-desktop-portal-gnome: take screenshots on GNOME
 	options = !debug

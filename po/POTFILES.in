@@ -27,6 +27,7 @@ src/image_generator_window.blp
 src/image-loaders.vala
 src/image_selector.blp
 src/image_sidebar.blp
+src/image-stack.vala
 src/image_stack.blp
 src/loaded-image.vala
 src/mesh-gradient-dialog.vala

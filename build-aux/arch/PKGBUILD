@@ -11,7 +11,7 @@ depends=(
   'cairo' 'dconf' 'glib2' 'glibc' 'glycin' 'glycin-gtk4' 'graphene' 'gtk4'
   'gtksourceview5' 'hicolor-icon-theme' 'json-glib' 'libadwaita' 'libepoxy' 'libgcc' 'libgee'
   'libportal' 'libportal-gtk4' 'libsoup3' 'mesa' 'pango' 'systemd-libs' 'vulkan-icd-loader'
-  'xdg-desktop-portal'
+  'xdg-desktop-portal' 'zxing-cpp'
 )
 makedepends=('blueprint-compiler' 'git' 'meson' 'vala' 'vulkan-headers')
 checkdepends=('appstream' 'desktop-file-utils')
