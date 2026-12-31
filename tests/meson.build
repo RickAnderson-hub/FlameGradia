@@ -55,9 +55,11 @@ test('Logic', flamegradia_tests,
   protocol: 'tap',
 )
 
+test_python = import('python').find_installation('python3')
+test('Resources', test_python, args: [files('resources.py'), meson.project_source_root()])
+
 # The others run in a desktop of their own, and are skipped where Mutter or PyGObject is missing
 headless = files('run-headless.py')
-test_python = import('python').find_installation('python3')
 one_monitor = ['--monitor', '1280x800']
 # GTest does not look inside nested groups, so each one is named
 editor_groups = ['-p', '/gui/editor', '-p', '/gui/export', '-p', '/gui/background', '-p', '/gui/dialogs']
