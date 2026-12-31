@@ -9,6 +9,8 @@ public class Gd.BackgroundSelector : Adw.Bin {
     public GradientBackground gradient { get; private set; }
     public ImageBackground image { get; private set; }
 
+    private SimpleAction mode_action;
+
     private string _current_mode = "";
     public string current_mode {
         get { return _current_mode; }
@@ -32,8 +34,8 @@ public class Gd.BackgroundSelector : Adw.Bin {
         gradient = GradientBackground.from_json (settings.gradient_state);
         image = new ImageBackground ();
 
-        solid.changed.connect (() => settings.solid_state = solid.to_json ());
-        gradient.changed.connect (() => settings.gradient_state = gradient.to_json ());
+        solid.changed.connect (() => Settings.get_default ().solid_state = solid.to_json ());
+        gradient.changed.connect (() => Settings.get_default ().gradient_state = gradient.to_json ());
         image.changed.connect (update_current_background);
 
         stack.add_named (new SolidSelector (solid), "solid");
@@ -42,8 +44,12 @@ public class Gd.BackgroundSelector : Adw.Bin {
 
         current_mode = settings.background_mode in MODES ? settings.background_mode : "gradient";
 
+        // A PropertyAction would refer back to this widget and keep it alive
+        mode_action = new SimpleAction.stateful ("mode", VariantType.STRING, new Variant.string (current_mode));
+        mode_action.activate.connect ((source, mode) => current_mode = mode.get_string ());
+        notify["current-mode"].connect (() => mode_action.set_state (new Variant.string (current_mode)));
         var actions = new SimpleActionGroup ();
-        actions.add_action (new PropertyAction ("mode", this, "current-mode"));
+        actions.add_action (mode_action);
         insert_action_group ("background", actions);
     }
 

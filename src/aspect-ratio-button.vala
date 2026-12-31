@@ -31,10 +31,11 @@ public class Gd.AspectRatioButton : Gtk.Button {
         hbox.append (new Gtk.Image.from_icon_name (icon_name) { icon_size = Gtk.IconSize.NORMAL });
         hbox.append (new Gtk.Label (label) { halign = Gtk.Align.START });
 
-        var button = new Gtk.Button () { has_frame = false, child = hbox };
-        button.clicked.connect (() => {
-            icon.icon_name = icon_name;
-            activate_action_variant ("win.aspect-ratio-crop", new Variant.double (ratio));
+        var button = new Gtk.Button () {
+            has_frame = false, child = hbox, action_name = "win.aspect-ratio-crop", action_target = new Variant.double (ratio)
+        };
+        button.clicked.connect ((source) => {
+            icon.icon_name = ((Gtk.Image) source.child.get_first_child ()).icon_name;
             popover.popdown ();
         });
         box.append (button);

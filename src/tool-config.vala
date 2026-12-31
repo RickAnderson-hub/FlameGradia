@@ -246,7 +246,10 @@ public class Gd.ToolOptionsManager : Object {
             if (option == null)
                 option = new ToolOption (mode);
             option.mode = mode;
-            option.notify.connect (() => settings.set_tool_config_item (key_for (option.mode), option.serialize ()));
+            option.notify.connect ((source, param) => {
+                var changed = (ToolOption) source;
+                Settings.get_default ().set_tool_config_item (key_for (changed.mode), changed.serialize ());
+            });
             tools[mode] = option;
         }
     }

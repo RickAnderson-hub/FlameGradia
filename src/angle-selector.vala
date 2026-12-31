@@ -45,9 +45,9 @@ public sealed class Gd.AngleSelector : Gtk.Widget {
             if (Math.hypotf ((float) x - knob.x, (float) y - knob.y) > KNOB + 5)
                 drag_to (x, y);
         });
-        drag.drag_update.connect ((dx, dy) => {
+        drag.drag_update.connect ((gesture, dx, dy) => {
             double x, y;
-            drag.get_start_point (out x, out y);
+            gesture.get_start_point (out x, out y);
             drag_to (x + dx, y + dy);
         });
         add_controller (drag);

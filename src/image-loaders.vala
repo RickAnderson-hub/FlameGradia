@@ -74,11 +74,13 @@ public class Gd.ImportManager : Object {
     public static Gtk.DropTarget create_drop_target (Gtk.Widget widget) {
         var target = new Gtk.DropTarget (Type.INVALID, Gdk.DragAction.COPY) { preload = true };
         target.set_gtypes ({ typeof (Gdk.Texture), typeof (File) });
-        target.drop.connect ((value, x, y) => {
-            var window = (MainWindow) widget.get_root ();
+        target.drop.connect ((source, value, x, y) => {
+            // Capturing the widget itself would keep it alive
+            var destination = source.widget;
+            var window = (MainWindow) destination.get_root ();
             Graphene.Point point;
             Graphene.Point? at = null;
-            if (widget.compute_point (window.drawing_overlay, { (float) x, (float) y }, out point))
+            if (destination.compute_point (window.drawing_overlay, { (float) x, (float) y }, out point))
                 at = point;
             return window.import_manager.drop (value, at);
         });

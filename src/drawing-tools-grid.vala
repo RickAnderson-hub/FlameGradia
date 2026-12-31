@@ -21,9 +21,8 @@ public class Gd.DrawingToolsGrid : Gtk.Grid {
             };
             ((Gtk.Image) button.get_first_child ()).pixel_size = 18;
 
-            var mode = layout.mode;
-            button.toggled.connect (() => on_button_toggled (button, mode));
-            buttons[mode] = button;
+            button.toggled.connect (on_button_toggled);
+            buttons[layout.mode] = button;
             attach (button, layout.column, layout.row, 1, 1);
         }
     }
@@ -36,9 +35,13 @@ public class Gd.DrawingToolsGrid : Gtk.Grid {
         tool_changed (ToolLayout.for_mode (initial));
     }
 
-    private void on_button_toggled (Gtk.ToggleButton button, DrawingMode mode) {
+    private void on_button_toggled (Gtk.ToggleButton button) {
         if (updating)
             return;
+        var index = 0;
+        while (buttons[index] != button)
+            index++;
+        var mode = (DrawingMode) index;
 
         if (button.active) {
             updating = true;

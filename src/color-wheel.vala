@@ -31,7 +31,7 @@ public class Gd.ColorWheel : Gtk.Popover {
             var color = colors[i].color;
             var button = new ColorSwatchButton (color, colors[i].name, SWATCH);
             button.margin_top = button.margin_bottom = button.margin_start = button.margin_end = 0;
-            button.clicked.connect (() => choose (color));
+            button.clicked.connect ((source) => choose (((ColorSwatchButton) source).color));
             var angle = 2 * Math.PI * i / colors.length - Math.PI / 2;
             ring.put (button, radius + radius * Math.cos (angle), radius + radius * Math.sin (angle));
         }

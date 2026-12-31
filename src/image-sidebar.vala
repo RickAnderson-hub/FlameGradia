@@ -42,7 +42,7 @@ public class Gd.ImageSidebar : Adw.Bin {
             if (picture != null)
                 picture.corner_radius = value;
             else if (!showing_picture)
-                settings.image_corner_radius = value;
+                Settings.get_default ().image_corner_radius = value;
             picture_changed ();
         });
         shadow_strength_scale.adjustment.value_changed.connect (() => {
@@ -50,7 +50,7 @@ public class Gd.ImageSidebar : Adw.Bin {
             if (picture != null)
                 picture.shadow_strength = value;
             else if (!showing_picture)
-                settings.image_shadow_strength = value;
+                Settings.get_default ().image_shadow_strength = value;
             picture_changed ();
         });
         auto_balance_toggle.active = settings.image_auto_balance;
@@ -58,7 +58,7 @@ public class Gd.ImageSidebar : Adw.Bin {
             if (picture != null)
                 picture.auto_balance = auto_balance_toggle.active;
             else if (!showing_picture)
-                settings.image_auto_balance = auto_balance_toggle.active;
+                Settings.get_default ().image_auto_balance = auto_balance_toggle.active;
             picture_changed ();
         });
         show_value (padding_adjustment, padding_value);

@@ -20,6 +20,9 @@ public class Gd.MainWindow : Adw.ApplicationWindow {
     public bool show_close_confirmation { get; set; default = false; }
     public bool image_ready { get; private set; default = false; }
     private bool uploading = false;
+    // Handlers that capture local variables would keep the window alive
+    private Adw.TimedAnimation frame_animation;
+    private Adw.TimedAnimation ratio_animation;
 
     public Composition composition { get; private set; }
     public ImageStack image_bin { get; private set; }
@@ -112,13 +115,9 @@ public class Gd.MainWindow : Adw.ApplicationWindow {
 
         var selector = sidebar.background_selector;
         selector.bind_property ("current-background", composition, "background", BindingFlags.SYNC_CREATE);
-        selector.bind_property ("current-mode", composition, "frame-enabled", BindingFlags.SYNC_CREATE,
-                                (b, from, ref to) => {
-                                    to.set_boolean (from.get_string () != "none");
-                                    return true;
-                                });
+        selector.bind_property ("current-mode", composition, "frame-enabled", BindingFlags.SYNC_CREATE, has_background);
         composition.frame_progress = composition.frame_enabled ? 1 : 0;
-        var frame_animation = new Adw.TimedAnimation (this, 0, 1, 300,
+        frame_animation = new Adw.TimedAnimation (this, 0, 1, 300,
                                                       new Adw.PropertyAnimationTarget (composition, "frame-progress")) {
             easing = Adw.Easing.EASE_OUT_CUBIC
         };
@@ -129,7 +128,7 @@ public class Gd.MainWindow : Adw.ApplicationWindow {
             frame_animation.play ();
         });
 
-        var ratio_animation = new Adw.TimedAnimation (this, 0, 1, 300,
+        ratio_animation = new Adw.TimedAnimation (this, 0, 1, 300,
                                                       new Adw.PropertyAnimationTarget (composition, "ratio-progress")) {
             easing = Adw.Easing.EASE_OUT_CUBIC
         };
@@ -144,6 +143,12 @@ public class Gd.MainWindow : Adw.ApplicationWindow {
             sidebar.processed_size_row.subtitle = "%d×%d".printf (resolution ? rw : composition.output_width,
                                                                   resolution ? rh : composition.output_height);
         });
+    }
+
+    // Static, as the binding would otherwise keep the window alive
+    private static bool has_background (Binding binding, Value from, ref Value to) {
+        to.set_boolean (from.get_string () != "none");
+        return true;
     }
 
     private SimpleAction create_action (string name, owned ActionCallback callback, string[]? shortcuts = null,
@@ -243,8 +248,8 @@ public class Gd.MainWindow : Adw.ApplicationWindow {
         var redo = create_action ("redo", () => drawing_overlay.redo (), { "<Primary><Shift>z" }, true, null, true);
         drawing_overlay.history.bind_property ("can-undo", undo, "enabled", BindingFlags.SYNC_CREATE);
         drawing_overlay.history.bind_property ("can-redo", redo, "enabled", BindingFlags.SYNC_CREATE);
-        var clear = create_action ("clear", () => drawing_overlay.clear_all (), null, false);
-        drawing_overlay.history.changed.connect (() => clear.set_enabled (drawing_overlay.can_clear));
+        create_action ("clear", () => drawing_overlay.clear_all (), null, false);
+        drawing_overlay.history.changed.connect (() => (lookup_action ("clear") as SimpleAction)?.set_enabled (drawing_overlay.can_clear));
         create_action ("draw-mode", (p) => drawing_overlay.set_drawing_mode (DrawingMode.from_name (p.get_string ())), null, true, "s");
 
         create_action ("delete-screenshots", () => Dialogs.present_delete_screenshots_dialog.begin (this, import_manager.get_screenshot_uris ()),
@@ -366,6 +371,9 @@ public class Gd.MainWindow : Adw.ApplicationWindow {
         hide ();
         Timeout.add (1000, () => {
             destroy ();
+            // Their callbacks refer back to this window
+            foreach (var name in list_actions ())
+                remove_action (name);
             return Source.REMOVE;
         });
     }

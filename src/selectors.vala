@@ -36,7 +36,7 @@ public class Gd.SolidSelector : Adw.PreferencesGroup {
         for (var i = 0; i < count; i++) {
             var color = Colors.hex_to_rgba (colors[i, 0]);
             var button = new ColorSwatchButton (color, colors[i, 1], 40);
-            button.clicked.connect (() => set_color (color));
+            button.clicked.connect ((source) => set_color (((ColorSwatchButton) source).color));
             color_presets_grid.attach (button, i % COLUMNS, i / COLUMNS, 1, 1);
             preset_buttons += button;
         }
@@ -224,7 +224,10 @@ public class Gd.GradientSelector : Adw.PreferencesGroup {
             angle_box.opacity = 1 - value;
             gradient_editor.opacity = 1 - value;
         }));
-        mesh_fade.play ();
+        // Its callback refers back to this widget
+        mesh_fade.done.connect (() => mesh_fade = null);
+        var fade = mesh_fade;
+        fade.play ();
         notify_gradient ();
     }
 }

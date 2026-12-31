@@ -51,19 +51,19 @@ public class Gd.ZoomController : Gtk.Widget {
 
         var pinch = new Gtk.GestureZoom ();
         pinch.begin.connect (() => gesture_start_zoom = _zoom_level);
-        pinch.scale_changed.connect ((scale) => {
+        pinch.scale_changed.connect ((gesture, scale) => {
             if (_disable_zoom)
                 return;
             double cx, cy;
-            pinch.get_bounding_box_center (out cx, out cy);
+            gesture.get_bounding_box_center (out cx, out cy);
             zoom_at_point (gesture_start_zoom * scale, cx, cy);
         });
         add_controller (pinch);
 
         var drag = new Gtk.GestureDrag () { button = Gdk.BUTTON_MIDDLE };
-        drag.drag_begin.connect (() => {
+        drag.drag_begin.connect ((gesture, x, y) => {
             if (_disable_zoom) {
-                drag.set_state (Gtk.EventSequenceState.DENIED);
+                gesture.set_state (Gtk.EventSequenceState.DENIED);
                 return;
             }
             drag_start_x = pan_x;
@@ -228,6 +228,9 @@ public class Gd.ZoomController : Gtk.Widget {
         animation = new Adw.TimedAnimation (this, 0, 1, ANIMATION_DURATION, target) {
             easing = Adw.Easing.EASE_OUT_CUBIC,
         };
-        animation.play ();
+        // Its callback refers back to this widget
+        animation.done.connect (() => animation = null);
+        var running = animation;
+        running.play ();
     }
 }

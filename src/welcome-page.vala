@@ -9,7 +9,7 @@ public class Gd.WelcomePage : Adw.BreakpointBin {
         });
 
         var drop = ImportManager.create_drop_target (this);
-        drop.notify["current-drop"].connect (() => drop_revealer.reveal_child = drop.current_drop != null);
+        drop.notify["current-drop"].connect ((source, param) => drop_revealer.reveal_child = ((Gtk.DropTarget) source).current_drop != null);
         add_controller (drop);
         add_css_class ("drop-area");
     }
