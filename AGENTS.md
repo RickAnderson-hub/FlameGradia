@@ -30,7 +30,7 @@ From the repo root. The packages needed are listed in `README.md` under "From so
 ```bash
 meson setup build --prefix "$PWD/_devenv"    # debug build, once
 meson compile -C build
-meson test -C build --print-errorlogs        # metadata only, see Testing
+meson test -C build --print-errorlogs        # see Testing, add --suite or a name to run less
 meson install -C build                       # needed before running: installs the settings schema
 XDG_DATA_DIRS="$PWD/_devenv/share:${XDG_DATA_DIRS:-/usr/local/share:/usr/share}" \
   _devenv/bin/flamegradia image.png </dev/null
@@ -57,6 +57,7 @@ XDG_DATA_DIRS="$PWD/_devenv/share:${XDG_DATA_DIRS:-/usr/local/share:/usr/share}"
 ## When you add something
 
 - **Vala file** → `gradia_sources` in `src/meson.build`
+- **Test file** → `test_sources` in `tests/meson.build`, and its tests in an `add_…_tests ()` function
 - **Blueprint file** → `blueprints` in `src/meson.build`, and its `.ui` name in `src/gradia.gresource.xml`
 - **Icon** → `src/gradia.gresource.xml`
 - **File with translatable strings** → `po/POTFILES.in`. Wrap text that users see in `_()`.
@@ -88,9 +89,43 @@ Do not run the `flamegradia-update-po` target as part of a feature: it rewrites 
 
 ## Testing
 
-There are no unit tests. `meson test` only validates the desktop file, settings schema and AppStream
-data, and can pass when the code does not compile. Compile, then try the change in the running app, and
-say what you did not test.
+`meson test` checks the metadata and runs the tests in `tests/`:
+
+- **`Logic`** (`tests/logic/`) needs no display. It is the only one that runs in CI.
+- **The `desktop` suite** (`tests/gui/`, and `tests/programs.py` for the finished app and daemon) uses real
+  pointer and keyboard input in a headless Mutter with its own bus, home folder and fake portal.
+  `tests/run-headless.py` sets that up. It is skipped where Mutter or PyGObject is missing.
+
+Add a test for every change in behavior, next to those of the same part. A test fails when the app logs an
+unexpected warning. Fix the cause, or use `expect_warning` where the warning is right. To run one test:
+
+```bash
+meson compile -C build flamegradia-tests test-schemas    # a plain compile leaves the tests out
+GSETTINGS_SCHEMA_DIR=build/tests python3 tests/run-headless.py --monitor 1280x800 -- \
+  build/tests/flamegradia-tests -p /capture/cancelled
+```
+
+Naming a group with `-p` does not include the groups inside it, so give each one: `-p /gui/editor -p /gui/export`.
+
+`meson test` skips the test in which the daemon starts the app, because that needs an installed build. After
+`meson install -C build`, run it with:
+
+```bash
+XDG_DATA_DIRS="$PWD/_devenv/share:/usr/share" python3 tests/run-headless.py --monitor 1280x800 -- \
+  python3 tests/programs.py --installed _devenv/bin/flamegradia _devenv/bin/flamegradia-daemon \
+  io.github.rickanderson_hub.FlameGradia.Devel
+```
+
+Keep the coverage of the code in `src/` at 80% or more:
+
+```bash
+meson setup build-coverage -Db_coverage=true --prefix "$PWD/_devenv"
+meson test -C build-coverage
+python3 tests/coverage.py build-coverage src --fail-under 80 --missing window.vala
+```
+
+Tests do not show how something looks, so also try the change in the running app, and say what you did
+not test.
 
 - **Test the overlay in a headless session**, not on the user's desktop: `mutter --headless
   --virtual-monitor 1920x1080` under `dbus-run-session`, with its own `HOME` and `XDG_RUNTIME_DIR` and a
