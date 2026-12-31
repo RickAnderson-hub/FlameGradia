@@ -176,7 +176,7 @@ flamegradia = executable('flamegradia', gradia_sources + gradia_generated,
   install: true,
 )
 
-executable('flamegradia-daemon', 'gradia-daemon.c',
+flamegradia_daemon = executable('flamegradia-daemon', 'gradia-daemon.c',
   dependencies: dependency('libsystemd'),
   c_args: [
     '-DAPP_ID="@0@"'.format(APPLICATION_ID),

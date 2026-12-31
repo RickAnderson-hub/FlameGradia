@@ -77,3 +77,11 @@ foreach name, options : desktop_tests
     suite: 'desktop',
   )
 endforeach
+
+test('Programs', test_python,
+  args: [headless, one_monitor, '--', test_python, files('programs.py'), flamegradia, flamegradia_daemon, APPLICATION_ID],
+  depends: test_schemas,
+  env: {'GSETTINGS_SCHEMA_DIR': meson.current_build_dir()},
+  timeout: 200,
+  suite: 'desktop',
+)
