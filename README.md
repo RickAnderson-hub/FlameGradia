@@ -35,7 +35,7 @@ You drag to select an area of the frozen screen, annotate it in place, and chang
 This is a new project. It has only been tested on GNOME 51 with Wayland and a single real monitor.
 
 - Flameshot's magnifier, color grabber and invert tool are not included.
-- Text that was added since the fork is only in English so far.
+- The translations of text that was added since the fork are machine-drafted, and still need a review by native speakers.
 
 ## Install
 
@@ -49,7 +49,7 @@ Download the `.pkg.tar.zst` file from the [latest release](https://github.com/Ri
 sudo pacman -U flamegradia-VERSION-x86_64.pkg.tar.zst
 ```
 
-Replace `VERSION` with the one in the file name, such as `0.2.1-1`. pacman installs everything it needs. The package is not signed and does not update itself, so check the releases page for new versions. Installing a newer file updates the app and keeps your settings. To extract text from screenshots, also install `tesseract` and the data for your language, such as `tesseract-data-eng`.
+Replace `VERSION` with the one in the file name, such as `0.3.0-1`. pacman installs everything it needs. The package is not signed and does not update itself, so check the releases page for new versions. Installing a newer file updates the app and keeps your settings. To extract text from screenshots, also install `tesseract` and the data for your language, such as `tesseract-data-eng`.
 
 To build the package yourself, run `makepkg -si` in `build-aux/arch`.
 
