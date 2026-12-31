@@ -396,7 +396,9 @@ public class Gd.MainWindow : Adw.ApplicationWindow {
         image_bin.reset_crop_selection (true);
         sidebar.filename_row.subtitle = image.get_proper_name ();
         sidebar.location_row.subtitle = image.get_proper_folder ();
-        welcome_content?.recent_picker.set_visible (false);
+        // Missing when the window was opened for a screenshot
+        if (welcome_content != null)
+            welcome_content.recent_picker.visible = false;
 
         composition.load (image);
         image_bin.on_image_loaded ();
