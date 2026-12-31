@@ -39,7 +39,7 @@ public class Gd.OCR : Object {
         if (prefix != null && prefix != "")
             return prefix;
         var fallback = Path.build_filename (Config.OCR_DATADIR, "tessdata");
-        foreach (var path in new string[] { fallback, "/usr/share/tesseract/tessdata", "/usr/share/tesseract-ocr/5/tessdata" })
+        foreach (var path in new string[] { fallback, "/usr/share/tessdata", "/usr/share/tesseract/tessdata", "/usr/share/tesseract-ocr/5/tessdata" })
             if (FileUtils.test (path, FileTest.IS_DIR))
                 return path;
         return fallback;
