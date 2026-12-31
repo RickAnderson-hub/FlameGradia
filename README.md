@@ -102,6 +102,7 @@ The first time, GNOME needs your permission: click **Continue**, then **Allow**.
 | <kbd>Ctrl</kbd>+<kbd>O</kbd> | Continue in the editor |
 | Arrow keys | Move the selection, or resize it with <kbd>Shift</kbd> |
 | <kbd>Ctrl</kbd>+<kbd>A</kbd> | Select the whole screen |
+| <kbd>Ctrl</kbd>+<kbd>Backspace</kbd> | Clear the selection |
 | <kbd>Esc</kbd> | Close the panel, then cancel |
 
 | Key | Tool | Key | Tool |

@@ -39,7 +39,7 @@ public class Gd.CaptureButtons : Gtk.Widget {
 
     private Gtk.Button add_button (string action, string icon, string label, string? key) {
         var button = new Gtk.Button.from_icon_name (icon) {
-            action_name = "win." + action,
+            action_name = "capture." + action,
             tooltip_text = key != null ? "%s (%s)".printf (label, key) : label,
             focusable = false,
             focus_on_click = false,

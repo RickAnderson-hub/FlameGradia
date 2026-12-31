@@ -19,14 +19,6 @@ public class Gd.ExportManager : Object {
     }
 
     public async Gdk.Texture render (bool include_annotations = true) throws Error {
-        var texture = yield render_selection (include_annotations);
-        if (window.capture != null && window.capture.frame.needed && include_annotations)
-            texture = yield window.capture.frame.render (texture);
-        return texture;
-    }
-
-    // Without the frame in capture mode
-    public async Gdk.Texture render_selection (bool include_annotations = true) throws Error {
         double scale;
         Graphene.Rect region;
         var scene = prepare_export (include_annotations, out scale, out region);
@@ -60,12 +52,6 @@ public class Gd.ExportManager : Object {
         var scene = window.drawing_overlay.export_scene (include_annotations);
         if (scene == null)
             throw new IOError.FAILED ("Nothing to export");
-
-        if (window.capture != null) {
-            region = window.capture.region ();
-            scale = 1.0;
-            return scene;
-        }
 
         double cx, cy, cw, ch;
         window.image_bin.crop_overlay.get_crop_rectangle (out cx, out cy, out cw, out ch);
@@ -101,27 +87,12 @@ public class Gd.ExportManager : Object {
         yield file.replace_contents_bytes_async (bytes, null, false, FileCreateFlags.REPLACE_DESTINATION, null, null);
     }
 
-    public async bool save_to_file () {
-        var format = AppConstants.find_export_format (Settings.get_default ().export_format)
-                     ?? AppConstants.find_export_format (AppConstants.DEFAULT_EXPORT_FORMAT);
-        var dialog = new Gtk.FileDialog () { title = _("Save Image As"), modal = true, initial_name = suggested_name () + format.extensions[0] };
-        var folder = Settings.get_default ().last_save_folder;
+    public async void save_to_file () {
         var image = window.image;
-        if (image.has_proper_folder () && image.host_path != "")
-            folder = Path.get_dirname (image.host_path);
-        if (folder != "")
-            dialog.initial_folder = File.new_for_path (folder);
-        File file;
-        try {
-            file = yield dialog.save (window, null);
-        } catch (Error e) {
-            return false;
-        }
-        var path = file.get_path ();
-        if (path != null) {
-            var host_path = LoadedImage.resolve_host_path (path);
-            Settings.get_default ().last_save_folder = Path.get_dirname (host_path);
-        }
+        var folder = image.has_proper_folder () && image.host_path != "" ? Path.get_dirname (image.host_path) : "";
+        var file = yield choose_file (window, suggested_name (), folder);
+        if (file == null)
+            return;
 
         try {
             yield write (yield render (), file);
@@ -129,14 +100,31 @@ public class Gd.ExportManager : Object {
             window.show_notification (_("Image Saved"), _("Show in Files"), () => {
                 new Gtk.FileLauncher (file).open_containing_folder.begin (window, null);
             });
-            return true;
         } catch (IOError.NOT_SUPPORTED e) {
             window.show_notification (_("Unsupported image file extension"));
         } catch (Error e) {
             window.show_notification (_("Export Failed"));
             warning ("Failed to save image: %s", e.message);
         }
-        return false;
+    }
+
+    public static async File? choose_file (Gtk.Window parent, string name, string preferred_folder = "") {
+        var format = AppConstants.find_export_format (Settings.get_default ().export_format)
+                     ?? AppConstants.find_export_format (AppConstants.DEFAULT_EXPORT_FORMAT);
+        var dialog = new Gtk.FileDialog () { title = _("Save Image As"), modal = true, initial_name = name + format.extensions[0] };
+        var folder = preferred_folder != "" ? preferred_folder : Settings.get_default ().last_save_folder;
+        if (folder != "")
+            dialog.initial_folder = File.new_for_path (folder);
+        File file;
+        try {
+            file = yield dialog.save (parent, null);
+        } catch (Error e) {
+            return null;
+        }
+        var path = file.get_path ();
+        if (path != null)
+            Settings.get_default ().last_save_folder = Path.get_dirname (LoadedImage.resolve_host_path (path));
+        return file;
     }
 
     public void copy_to_clipboard (bool silent = false) {
@@ -233,7 +221,8 @@ public class Gd.ExportManager : Object {
 
     public async bool copy_for_close () {
         try {
-            copy_and_hold (yield render ());
+            copy_and_hold (yield render (), window.get_renderer ());
+            window.show_close_confirmation = false;
             return true;
         } catch (Error e) {
             window.show_notification (_("Failed to copy image to clipboard"));
@@ -242,16 +231,15 @@ public class Gd.ExportManager : Object {
         }
     }
 
-    private void copy_and_hold (Gdk.Texture texture) {
+    public static void copy_and_hold (Gdk.Texture texture, Gsk.Renderer renderer) {
         Misc.copy_texture_to_clipboard (texture);
-        SystemNotifier.send_notification (_("Image Copied"), _("You can now paste it from the clipboard."), thumbnail_icon (texture));
-        window.show_close_confirmation = false;
+        SystemNotifier.send_notification (_("Image Copied"), _("You can now paste it from the clipboard."), thumbnail_icon (texture, renderer));
         keep_clipboard_alive ();
     }
 
-    private Icon thumbnail_icon (Gdk.Texture texture) {
+    private static Icon thumbnail_icon (Gdk.Texture texture, Gsk.Renderer renderer) {
         try {
-            return new BytesIcon (ImageIO.encode (ImageIO.thumbnail (texture, NOTIFICATION_ICON_SIZE, window.get_renderer ())));
+            return new BytesIcon (ImageIO.encode (ImageIO.thumbnail (texture, NOTIFICATION_ICON_SIZE, renderer)));
         } catch (Error e) {
             warning ("Failed to create notification thumbnail: %s", e.message);
             return new ThemedIcon ("edit-copy-symbolic");
@@ -271,8 +259,10 @@ public class Gd.ExportManager : Object {
                 yield write (texture, image.file);
             }
 
-            if (copy)
-                copy_and_hold (texture);
+            if (copy) {
+                copy_and_hold (texture, window.get_renderer ());
+                window.show_close_confirmation = false;
+            }
         } catch (Error e) {
             SystemNotifier.send_notification (_("Close Operation Failed"), _("Failed to export image"), new ThemedIcon ("dialog-error"));
             warning ("Error in close handler: %s", e.message);
@@ -281,7 +271,7 @@ public class Gd.ExportManager : Object {
 
     private const uint CLIPBOARD_HOLD_SECONDS = 600;
 
-    private void keep_clipboard_alive () {
+    private static void keep_clipboard_alive () {
         var app = Application.get_default ();
         var clipboard = Gdk.Display.get_default ().get_clipboard ();
         app.hold ();

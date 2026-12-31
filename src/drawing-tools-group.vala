@@ -21,20 +21,16 @@ public class Gd.DrawingToolsGroup : Gtk.Box {
     private ToolOption? temp_editing_tool_option = null;
     private ToolLayout? temp_editing_tool_layout = null;
 
-    private weak MainWindow window;
+    private weak DrawingOverlay overlay;
 
     // Must not wait for the widget to be shown, the sidebar can stay hidden during a capture
-    public void connect_to (MainWindow window, DrawingMode initial) {
-        this.window = window;
+    public void connect_to (DrawingOverlay overlay, Gtk.Widget scroll_area, DrawingMode initial) {
+        this.overlay = overlay;
         var scroll = new Gtk.EventControllerScroll (Gtk.EventControllerScrollFlags.BOTH_AXES);
         scroll.scroll.connect (on_scroll);
-        window.image_bin.add_controller (scroll);
+        scroll_area.add_controller (scroll);
         overlay.selection_changed.connect (on_overlay_selected_changed);
         drawing_tools_grid.select_initial (initial);
-    }
-
-    private DrawingOverlay overlay {
-        get { return window.drawing_overlay; }
     }
 
     private ToolOption? active_tool_option () {
@@ -110,7 +106,8 @@ public class Gd.DrawingToolsGroup : Gtk.Box {
             return Gdk.EVENT_PROPAGATE;
 
         var modifiers = controller.get_current_event_state ();
-        var is_zoomed = window.image_bin.get_zoom_level () != 1;
+        var zoom = overlay.get_ancestor (typeof (ZoomController)) as ZoomController;
+        var is_zoomed = zoom != null && zoom.zoom_level != 1;
         var should_adjust = (Gdk.ModifierType.SHIFT_MASK in modifiers && Gdk.ModifierType.CONTROL_MASK in modifiers) || !is_zoomed;
         if (!should_adjust)
             return Gdk.EVENT_PROPAGATE;
@@ -178,18 +175,10 @@ public class Gd.DrawingToolsGroup : Gtk.Box {
         if (option == null || layout == null)
             return;
 
-        if (layout.match_primary_to_secondary) {
-            var fill = fill_0.palette_color (picker.selected_index);
-            if (fill != null) {
-                option.fill_color = fill;
-                foreach (var fill_picker in fill_pickers ())
-                    fill_picker.color = fill;
-            }
-            option.border_color = { 0, 0, 0, 0 };
-            outline_2.color = option.border_color;
-        }
-
-        option.primary_color = color;
+        layout.set_primary_color (option, color, picker.selected_index);
+        foreach (var fill_picker in fill_pickers ())
+            fill_picker.color = option.fill_color;
+        outline_2.color = option.border_color;
         apply_changes ();
     }
 

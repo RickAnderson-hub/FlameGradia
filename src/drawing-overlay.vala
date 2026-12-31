@@ -3,6 +3,8 @@ public class Gd.DrawingOverlay : Gtk.Widget {
     private const float ERASER_SPACING = 4;
     private const float MIN_STROKE_WIDTH = 0.15f;
     private const double PRESSURE_CURVE = 0.7;
+    private const float SNAP_REACH = 6;
+    private const float SNAP_MAX_SPEED = 0.5f;
     private const float HANDLE_RADIUS = 7;
     private const float HANDLE_HIT = 10;
     private const float ROTATE_OFFSET = 30;
@@ -22,6 +24,7 @@ public class Gd.DrawingOverlay : Gtk.Widget {
     public ToolOption options { get; set; default = new ToolOption (DrawingMode.PEN); }
     public double font_size { get; set; default = 22; }
     public bool text_editing { get; private set; }
+    public bool lock_screenshot { get; set; default = false; }
 
     public signal void selection_changed (ToolOption? options);
 
@@ -59,6 +62,11 @@ public class Gd.DrawingOverlay : Gtk.Widget {
 
     private Selection selection = new Selection ();
     private SelectionTransform? transform;
+    private Graphene.Rect grabbed;
+    private Graphene.Rect[] snap_targets = {};
+    private Graphene.Point last_drag_point;
+    private uint32 last_drag_time;
+    private float drag_speed;
 
     private bool erasing;
     private bool eraser_held;
@@ -430,6 +438,10 @@ public class Gd.DrawingOverlay : Gtk.Widget {
         return removed;
     }
 
+    public void finish_editing () {
+        editor.finish ();
+    }
+
     public void deselect () {
         if (editor.active)
             return;
@@ -601,11 +613,16 @@ public class Gd.DrawingOverlay : Gtk.Widget {
         for (var i = actions.size - 1; i >= 0; i--)
             if (actions[i].hit (p))
                 return actions[i];
-        return options.mode == DrawingMode.SELECT && screenshot.hit (p) ? screenshot : null;
+        return options.mode == DrawingMode.SELECT && !lock_screenshot && screenshot.hit (p) ? screenshot : null;
     }
 
     private bool selection_hit (Graphene.Point p) {
         return !selection.is_empty && selection.box ().contains (p, (float) (HANDLE_HIT * ui_unit () / units_scale ()));
+    }
+
+    private bool grabs_selection (Graphene.Point p, DrawingAction? hit) {
+        return selection_hit (p) && (hit == null || selection.contains (hit)
+            || (selection.single != null && (hit == screenshot || selection.single.hit (p))));
     }
 
     private Graphene.Point rotate_knob (Graphene.Point[] corners) {
@@ -691,6 +708,37 @@ public class Gd.DrawingOverlay : Gtk.Widget {
     private void start_transform (Handle handle, Graphene.Point p) {
         history.flush ();
         transform = new SelectionTransform (selection.actions, selection.box (), handle, p);
+        last_drag_time = 0;
+        drag_speed = 0;
+        grabbed = selected_area ().offset_r (-p.x, -p.y);
+        snap_targets = handle == Handle.MOVE && selection.actions.all_match ((a) => a is PictureAction) ? picture_areas () : new Graphene.Rect[0];
+    }
+
+    private void track_speed (uint32 time, Graphene.Point p) {
+        var elapsed = time - last_drag_time;
+        if (elapsed == 0)
+            return;
+        var distance = last_drag_time > 0 ? p.distance (last_drag_point, null, null) / screen_pixel () : 0;
+        drag_speed = (drag_speed + distance / elapsed) / 2;
+        last_drag_point = p;
+        last_drag_time = time;
+    }
+
+    private Graphene.Rect selected_area () {
+        return Geometry.rect_of_points (selection.box ().corners ());
+    }
+
+    private Graphene.Rect[] picture_areas () {
+        double x0, y0, x1, y1;
+        composition.canvas_to_units (0, 0, out x0, out y0);
+        composition.canvas_to_units (composition.output_width, composition.output_height, out x1, out y1);
+        Graphene.Rect[] areas = { Graphene.Rect ().init ((float) x0, (float) y0, (float) (x1 - x0), (float) (y1 - y0)) };
+        if (!selection.contains (screenshot))
+            areas += Geometry.rect_of_points (screenshot.corners ());
+        foreach (var action in actions)
+            if (action is PictureAction && !selection.contains (action))
+                areas += Geometry.rect_of_points (action.corners ());
+        return areas;
     }
 
     private void start_marquee (Graphene.Point p, bool additive) {
@@ -780,6 +828,10 @@ public class Gd.DrawingOverlay : Gtk.Widget {
         end_point = p;
     }
 
+    public bool can_reselect (Gtk.Gesture gesture, double x, double y) {
+        return options.mode == DrawingMode.SELECT && has_modifier (gesture, Gdk.ModifierType.CONTROL_MASK) && action_at (widget_to_units (x, y)) == null;
+    }
+
     private void begin_select_drag (double x, double y, Graphene.Point p, bool additive) {
         var handle = handle_at (x, y);
         if (handle != Handle.NONE) {
@@ -799,7 +851,7 @@ public class Gd.DrawingOverlay : Gtk.Widget {
             return;
         }
 
-        if (selection_hit (p) && (hit == null || selection.single != null || selection.contains (hit))) {
+        if (grabs_selection (p, hit)) {
             start_transform (Handle.MOVE, p);
         } else if (hit != null) {
             selection.set_single (hit);
@@ -816,6 +868,13 @@ public class Gd.DrawingOverlay : Gtk.Widget {
         if (marquee_active) {
             marquee_end = p;
         } else if (transform != null) {
+            track_speed (gesture.get_current_event_time (), p);
+            if (drag_speed < SNAP_MAX_SPEED && !has_modifier (gesture, Gdk.ModifierType.CONTROL_MASK)) {
+                var area = grabbed.offset_r (p.x, p.y);
+                var reach = SNAP_REACH * screen_pixel ();
+                p.x += AlignmentGuides.snap (area, snap_targets, reach, false);
+                p.y += AlignmentGuides.snap (area, snap_targets, reach, true);
+            }
             transform.update (p, constrain, selection.locks_aspect);
         } else if (is_drawing) {
             extend_stroke (stroke_point (gesture, p));
@@ -898,9 +957,10 @@ public class Gd.DrawingOverlay : Gtk.Widget {
             return transform != null ? "grabbing" : "grab";
         if (handle.is_resize ())
             return resize_cursor (handle, selection.box ().angle);
-        if (handle == Handle.MOVE || selection_hit (p))
+        var hit = action_at (p);
+        if (handle == Handle.MOVE || grabs_selection (p, hit))
             return "move";
-        return action_at (p) != null ? "pointer" : "default";
+        return hit != null ? "pointer" : "default";
     }
 
     private int text_index_at (double x, double y) {
@@ -1082,6 +1142,10 @@ public class Gd.DrawingOverlay : Gtk.Widget {
             snapshot_handle (snapshot, bend, accent);
         if (tilt_knob_visible (box))
             snapshot_tilt_knob (snapshot, box, selection.single, accent);
+        if (transform != null && transform.modified)
+            AlignmentGuides.foreach_line (selected_area (), snap_targets, (from, to) => {
+                snapshot_segment (snapshot, units_to_widget (from), units_to_widget (to), accent);
+            });
     }
 
     private void snapshot_tilt_knob (Gtk.Snapshot snapshot, SelectionBox box, DrawingAction action, Gdk.RGBA accent) {

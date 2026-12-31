@@ -8,10 +8,13 @@ src/aspect-ratio-button.vala
 src/background-aspect-ratio-selector.vala
 src/background_selector.blp
 src/capture-buttons.vala
-src/capture-mode.vala
 src/capture-permission.vala
 src/color-wheel.vala
+src/capture-session.vala
+src/capture-style-controls.vala
+src/capture-window.vala
 src/confirm_close_dialog.blp
+src/flame-capture-window.vala
 src/custom_provider_page.blp
 src/dialogs.vala
 src/drawing-tools-grid.vala

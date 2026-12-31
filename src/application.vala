@@ -73,7 +73,15 @@ public class Gd.App : Adw.Application {
         typeof (GtkSource.Buffer).ensure ();
     }
 
+    public bool capture_early { get; set; }
+    // Has to stay open for as long as the registration is needed
+    private DBusConnection? portal_bus;
+
     public override void startup () {
+        if (capture_early) {
+            portal_bus = register_with_portal ();
+            CaptureSession.request_early ();
+        }
         base.startup ();
         ensure_types ();
 
@@ -97,20 +105,22 @@ public class Gd.App : Adw.Application {
         full_screenshot_action.activate.connect (() => take_screenshot (false));
         add_action (full_screenshot_action);
 
-        if (Settings.get_default ().gsettings.get_boolean ("run-in-background"))
-            call_daemon ("Ping");
+        update_daemon.begin ();
     }
 
+    // Opens the overlay, or else the whole screen in the editor
     public void take_screenshot (bool capture, MainWindow? origin = null) {
+        if (capture) {
+            CaptureSession.capture (this, 0, origin);
+            return;
+        }
         hold ();
         var portal = new Xdp.Portal ();
         portal.take_screenshot.begin (null, Xdp.ScreenshotFlags.NONE, null, (obj, res) => {
             try {
                 var uri = portal.take_screenshot.end (res);
                 var path = uri != null ? File.new_for_uri (uri).get_path () : null;
-                if (path != null && capture)
-                    open_capture.begin (path, origin);
-                else if (path != null)
+                if (path != null)
                     open_window (null, path);
             } catch (IOError.FAILED e) {
                 new CapturePermission (this, capture, origin).present ();
@@ -122,33 +132,60 @@ public class Gd.App : Adw.Application {
         });
     }
 
-    public static void call_daemon (string method) {
+    public static string[] daemon_command () {
+        var settings = Settings.get_default ();
+        string[] command = { "flamegradia-daemon" };
+        if (settings.run_in_background)
+            command += "--screenshot";
+        if (settings.overlay_shortcut)
+            command += "--overlay";
+        return command;
+    }
+
+    public static async void update_daemon () {
+        var settings = Settings.get_default ();
         var name = Config.APP_ID + ".Daemon";
-        var ping = method == "Ping";
         var snap = Environment.get_variable ("SNAP");
-        if (ping && snap != null) {
-            try {
-                Process.spawn_async (null, { Path.build_filename (snap, "usr", "bin", "flamegradia-daemon") }, null, 0, null, null);
-            } catch (SpawnError e) {
-                warning ("Failed to start the background service: %s", e.message);
-            }
-            return;
-        }
-        Bus.get.begin (BusType.SESSION, null, (obj, res) => {
-            try {
-                Bus.get.end (res).call.begin (name, "/be/alexandervanhee/gradia/Daemon", ping ? "org.freedesktop.DBus.Peer" : name,
-                                              method, null, null, ping ? DBusCallFlags.NONE : DBusCallFlags.NO_AUTO_START, -1, null);
-            } catch (Error e) {
+        var command = daemon_command ();
+        var start = command.length > 1;
+        try {
+            var bus = yield Bus.get (BusType.SESSION);
+            yield bus.call (name, "/be/alexandervanhee/gradia/Daemon", name, "SetShortcuts",
+                            new Variant ("(bb)", settings.run_in_background, settings.overlay_shortcut), null,
+                            start && snap == null ? DBusCallFlags.NONE : DBusCallFlags.NO_AUTO_START, -1, null);
+        } catch (Error e) {
+            if (start && snap != null)
+                spawn_daemon (Path.build_filename (snap, "usr", "bin", command[0]), command);
+            else if (start)
                 warning ("Failed to reach the background service: %s", e.message);
-            }
-        });
+        }
+    }
+
+    private static void spawn_daemon (string path, string[] command) {
+        command[0] = path;
+        try {
+            Process.spawn_async (null, command, null, 0, null, null);
+        } catch (SpawnError e) {
+            warning ("Failed to start the background service: %s", e.message);
+        }
+    }
+
+    public static string screenshot_mode (string arg) {
+        var parts = arg.split ("=", 2);
+        return parts.length == 2 ? parts[1].strip ().up () : "INTERACTIVE";
+    }
+
+    // Gradia's name for the overlay is accepted as well
+    public static bool opens_overlay (string? mode) {
+        return mode == "INTERACTIVE" || mode == "OVERLAY";
     }
 
     public override int command_line (ApplicationCommandLine command_line) {
         var args = command_line.get_arguments ();
         string[] files_to_open = {};
         string? screenshot_file = null;
-        string? capture_file = null;
+        var overlay = false;
+        var delay = 0;
         string? ocr_file = null;
         var pin = false;
 
@@ -161,10 +198,12 @@ public class Gd.App : Adw.Application {
             if (arg.has_prefix ("--screenshot-file=")) {
                 screenshot_file = arg.substring ("--screenshot-file=".length);
             } else if (arg.has_prefix ("--ask-permission=")) {
-                new CapturePermission (this, arg.has_suffix ("INTERACTIVE")).present ();
+                new CapturePermission (this, false).present ();
                 return 0;
-            } else if (arg.has_prefix ("--capture-file=")) {
-                capture_file = arg.substring ("--capture-file=".length);
+            } else if (arg == "--screenshot" || arg.has_prefix ("--screenshot=")) {
+                overlay = opens_overlay (screenshot_mode (arg));
+            } else if (arg.has_prefix ("--delay=")) {
+                int.try_parse (arg.substring ("--delay=".length), out delay);
             } else if (arg.has_prefix ("--ocr-file=")) {
                 ocr_file = arg.substring ("--ocr-file=".length);
             } else if (arg == "--pin") {
@@ -178,7 +217,9 @@ public class Gd.App : Adw.Application {
             }
         }
 
-        if (ocr_file != null) {
+        if (overlay) {
+            CaptureSession.capture (this, delay);
+        } else if (ocr_file != null) {
             open_ocr_standalone (ocr_file);
         } else if (pin) {
             foreach (var path in files_to_open)
@@ -188,8 +229,6 @@ public class Gd.App : Adw.Application {
         } else if (files_to_open.length > 0) {
             foreach (var path in files_to_open)
                 open_window (path);
-        } else if (capture_file != null) {
-            open_capture.begin (capture_file);
         } else if (screenshot_file != null) {
             open_window (null, screenshot_file);
         } else {
@@ -221,20 +260,6 @@ public class Gd.App : Adw.Application {
 
     public void open_window (string? file_path = null, string? start_screenshot = null) {
         new MainWindow (this, file_path, start_screenshot).present ();
-    }
-
-    // Loads the image first, so that the frozen desktop appears at once
-    public async void open_capture (string path, MainWindow? origin = null) {
-        hold ();
-        try {
-            var file = File.new_for_path (path);
-            var image = yield LoadedImage.load_capture (file);
-            new MainWindow.for_capture (this, image, origin).present ();
-        } catch (Error e) {
-            warning ("Failed to open the captured screen: %s", e.message);
-            origin?.reveal ();
-        }
-        release ();
     }
 
     public void open_pin_window (string? file_path) {
