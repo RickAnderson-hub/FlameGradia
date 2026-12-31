@@ -47,6 +47,7 @@
 					<li>In the overlay, Ctrl+Backspace clears the selection, and a notification confirms that the image was copied.</li>
 					<li>When cropping, drag outside the current area to draw a new one.</li>
 					<li>Pictures that you add snap to guides, so they are easier to line up.</li>
+					<li>FlameGradia's own text is now translated. These translations are machine-drafted, so corrections are welcome.</li>
 				</ul>
 				<p>Changed:</p>
 				<ul>

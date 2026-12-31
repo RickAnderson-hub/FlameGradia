@@ -35,7 +35,7 @@ You drag to select an area of the frozen screen, annotate it in place, and chang
 This is a new project. It has only been tested on GNOME 51 with Wayland and a single real monitor.
 
 - Flameshot's magnifier, color grabber and invert tool are not included.
-- Text that was added since the fork is only in English so far.
+- The translations of text that was added since the fork are machine-drafted, and still need a review by native speakers.
 
 ## Install
 
