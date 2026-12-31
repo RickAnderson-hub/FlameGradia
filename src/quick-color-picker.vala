@@ -133,8 +133,7 @@ public class Gd.QuickColorPicker : Gtk.Box {
 
         foreach (var entry in palette) {
             var button = new ColorSwatchButton (entry.color, entry.name);
-            var picked = entry.color;
-            button.clicked.connect (() => pick_color (picked));
+            button.clicked.connect ((source) => pick_color (((ColorSwatchButton) source).color));
             append (button);
             buttons += button;
         }

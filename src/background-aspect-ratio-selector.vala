@@ -75,17 +75,10 @@ public class Gd.AspectRatioSelector : Adw.ActionRow {
 
         for (var i = 0; i < PRESET_RATIOS.length[0]; i++) {
             var label = PRESET_RATIOS[i, 0];
-            var value = PRESET_RATIOS[i, 1];
             var button = new Gtk.Button.with_label (label);
             button.add_css_class ("flat");
             button.set_size_request (80, 36);
-            button.clicked.connect (() => {
-                current_ratio = value;
-                value_label.label = label;
-                ratio_changed (value);
-                notify_property ("aspect-ratio");
-                popover.popdown ();
-            });
+            button.clicked.connect (on_preset_clicked);
             grid.attach (button, i % 2, i / 2, 1, 1);
         }
         main_box.append (grid);
@@ -107,6 +100,17 @@ public class Gd.AspectRatioSelector : Adw.ActionRow {
         main_box.append (set_button);
 
         popover.child = main_box;
+    }
+
+    private void on_preset_clicked (Gtk.Button button) {
+        var i = 0;
+        while (PRESET_RATIOS[i, 0] != button.label)
+            i++;
+        current_ratio = PRESET_RATIOS[i, 1];
+        value_label.label = button.label;
+        ratio_changed (current_ratio);
+        notify_property ("aspect-ratio");
+        popover.popdown ();
     }
 
     private static bool is_digits (string text) {

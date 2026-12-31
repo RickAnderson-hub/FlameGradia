@@ -95,16 +95,21 @@ public class Gd.ImagePresetButton : BasePresetButton {
                 vexpand = true
             };
             bin.child = picture;
-            ulong handler = 0;
-            handler = preset_popover.map.connect (() => {
-                preset_popover.disconnect (handler);
-                load_preset.begin (path, bin, picture);
-            });
+            load_when_shown (preset_popover, path, bin, picture);
             append_labeled (bin, image_label (path));
         }
     }
 
-    private async void load_preset (string path, Adw.Bin bin, Gtk.Picture picture) {
+    // Static, as a handler with captured variables would keep this widget alive
+    private static void load_when_shown (Gtk.Popover popover, string path, Adw.Bin bin, Gtk.Picture picture) {
+        ulong handler = 0;
+        handler = popover.map.connect ((source) => {
+            source.disconnect (handler);
+            load_preset.begin (path, bin, picture);
+        });
+    }
+
+    private static async void load_preset (string path, Adw.Bin bin, Gtk.Picture picture) {
         Gdk.Texture? texture = null;
         try {
             var size = 80 * picture.scale_factor;
