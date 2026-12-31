@@ -9,22 +9,26 @@
   <img src="screenshots/overlay.png" alt="The capture overlay: a selected area of a dimmed desktop with an arrow and a rectangle drawn on it, and round purple tool buttons below" width="900">
 </p>
 
-FlameGradia is a fork of [Gradia](https://github.com/AlexanderVanhee/Gradia) with a capture overlay modelled on [Flameshot](https://flameshot.org/).
+FlameGradia is a fork of [Gradia](https://github.com/AlexanderVanhee/Gradia) that makes its capture overlay look and work like [Flameshot](https://flameshot.org/).
 
 > [!NOTE]
-> If you don't need the overlay, get the original Gradia from [Flathub](https://flathub.org/apps/be.alexandervanhee.gradia) or the [Snap Store](https://snapcraft.io/gradia). Those packages do not include the changes in this fork.
+> Gradia now has a capture overlay of its own, which is not in version 1.14.0 but should come in a later release. If you don't need Flameshot's look and controls, get the original Gradia from [Flathub](https://flathub.org/apps/be.alexandervanhee.gradia) or the [Snap Store](https://snapcraft.io/gradia). Those packages do not include the changes in this fork.
 
 ## Why this exists
 
 I love Flameshot, but it has only worked flawlessly for me on KDE, and I don't see fixes for GNOME on the way. Gradia is great and fits GNOME well, but I like Flameshot's UI. So this project puts the two together: the way Flameshot looks and works, on top of the app Gradia already is.
 
+Gradia had no overlay in its releases when I started. It has since added one, and FlameGradia's is now built on top of it.
+
 ## What it adds to Gradia
 
-- **Capture overlay:** taking a screenshot freezes and dims the desktop. Drag to select an area and annotate it in place.
-- **Buttons around the selection:** the tools sit in round buttons next to the area you selected.
-- **Flameshot's controls:** the mouse wheel changes thickness, right-click opens a color wheel, and the tool shortcuts follow Flameshot's.
-- **Gradia's extras in a side panel:** press <kbd>Space</kbd> for backgrounds, padding, rounded corners and shadows.
-- **Continue in the editor:** press <kbd>Ctrl</kbd>+<kbd>O</kbd> to open the selection in Gradia's normal editor, with your annotations still editable.
+In both overlays, you drag to select an area of the frozen screen, annotate it in place, and change the thickness with the mouse wheel. FlameGradia adds:
+
+- **Buttons around the selection:** the tools sit in round buttons next to the area you selected, instead of in toolbars.
+- **Flameshot's controls:** right-click opens a color wheel, the arrow keys move or resize the selection, and the tool shortcuts follow Flameshot's.
+- **Gradia's extras in a side panel:** press <kbd>Space</kbd> for backgrounds, padding, rounded corners and shadows, without leaving the overlay.
+- **Saving from the overlay:** press <kbd>Ctrl</kbd>+<kbd>S</kbd> to save the selection to a file.
+- **Annotations you can still edit:** press <kbd>Ctrl</kbd>+<kbd>O</kbd> to open the selection in the normal editor. Gradia's overlay can open the editor too, but your annotations become part of the image.
 
 ## Status
 
