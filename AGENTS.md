@@ -79,8 +79,9 @@ Do not run the `flamegradia-update-po` target as part of a feature: it rewrites 
   with I/O and settings at the edges.
 - **No deprecated GTK or libadwaita APIs**. Find the recommended replacement.
 - **Write user-facing text in plain English**, including the README and release notes.
-- **Logical commits**: one self-contained change per commit, so each can be reviewed or reverted alone.
-  Stage files by name so other work in the tree isn't swept in.
+- **Make all commits logical commits**: one self-contained change each, so each can be reviewed or reverted
+  alone. Split unrelated changes into separate commits, even when they were made together, and make sure
+  every commit builds. Stage files by name so other work in the tree isn't swept in.
 - **Commit subjects are plain imperative sentences**, such as "Free the capture windows after each
   screenshot". Do not use `feat:` or `fix:` prefixes. Explain the reason in the body when it isn't obvious.
 - **No `Co-Authored-By` trailers** in commit messages, even if your tool adds them by default.
