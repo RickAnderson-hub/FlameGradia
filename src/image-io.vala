@@ -26,8 +26,8 @@ namespace Gd.ImageIO {
         return yield decode (new Gly.Loader (file), max_width, max_height, scaler);
     }
 
-    public static async Gdk.Texture load_bytes_async (Bytes bytes, int max_width = 0, int max_height = 0, Gtk.Widget? scaler = null) throws Error {
-        return yield decode (new Gly.Loader.for_bytes (bytes), max_width, max_height, scaler);
+    public static async Gdk.Texture load_bytes_async (Bytes bytes) throws Error {
+        return yield decode (new Gly.Loader.for_bytes (bytes), 0, 0);
     }
 
     public static Gdk.Texture load_bytes (Bytes bytes) throws Error {

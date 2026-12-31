@@ -16,9 +16,11 @@ Gradia is no longer merged in. The last merge was its commit `72aeff0` of 31 Dec
 - **Copy a fix or feature from Gradia only when it is wanted**, in a commit of its own that names Gradia's
   commit and its author.
 - **Keep the credit** to Gradia and its contributors in the README and the About dialog, and the license.
-- **Old names are fine**: the `Gd` namespace, `gradia-*` files and the `/be/alexandervanhee/gradia` resource and
-  D-Bus paths come from Gradia, and users do not see them. What users see is FlameGradia, with app ID
-  `io.github.rickanderson_hub.FlameGradia`.
+- **Do not add new `gradia` names.** The remaining ones, such as `gradia-*` files and the
+  `/be/alexandervanhee/gradia` resource path, are leftovers. The `Gd` namespace stays.
+- **Keep what installed copies rely on**: the app ID `io.github.rickanderson_hub.FlameGradia`, the settings path and
+  the meaning of its keys, the command-line options, and the D-Bus name and path of the daemon. An older daemon can
+  still be running after an update. When one of these has to change, handle the old form too.
 
 ## Commands
 
@@ -41,9 +43,9 @@ XDG_DATA_DIRS="$PWD/_devenv/share:${XDG_DATA_DIRS:-/usr/local/share:/usr/share}"
 
 - `main.vala` handles startup options, then `application.vala` (`Gd.App`) opens windows and overlays.
 - **Overlay**: `CaptureSession` takes the screenshot through the desktop portal and opens one
-  `FlameCaptureWindow` per monitor. That class extends `CaptureWindow`, and its `CaptureArea`
-  extends `CropOverlay`. `CaptureLayout` places the round buttons, and `CaptureFrame` adds the background
-  and padding.
+  `FlameCaptureWindow` per monitor. Its base class `CaptureWindow` shows the screenshot, and the subclass adds the
+  interface and keys. `CaptureArea` extends the editor's `CropOverlay`. `CaptureLayout` places the round buttons,
+  and `CaptureFrame` adds the background and padding.
 - **Editor**: `MainWindow` in `window.vala`. The overlay hands its selection and annotations to it
   through `open_capture`.
 - **Drawing**, shared by both: `DrawingOverlay` handles input, `drawing-actions.vala` holds the
@@ -64,7 +66,8 @@ XDG_DATA_DIRS="$PWD/_devenv/share:${XDG_DATA_DIRS:-/usr/local/share:/usr/share}"
   `README.md`. Editor keys are also listed in `src/shortcuts-dialog.blp`.
 - **Command-line option** → `data/help.txt`
 - **Dependency** → `src/meson.build`, `README.md`, `PKGBUILD` and `.SRCINFO` in `build-aux/arch`, both
-  Flatpak manifests, and `build-aux/snap/snapcraft.yaml`
+  Flatpak manifests, and `build-aux/snap/snapcraft.yaml`. In the manifests, use a git `url` with a `tag`, because
+  Renovate only updates those.
 
 Do not run the `flamegradia-update-po` target as part of a feature: it rewrites every translation file.
 
@@ -73,8 +76,8 @@ Do not run the `flamegradia-update-po` target as part of a feature: it rewrites 
 - **Match the surrounding code**: 4 spaces, a space before `(`, and `var` when the type is obvious. Indent
   `.blp`, JSON, XML, YAML and `meson.build` by 2 (`.editorconfig`).
 - **Comments explain why**, in a short plain sentence. Skip comments that repeat the code.
-- **Prefer a functional style**: pure functions, early returns and expressions,
-  with I/O and settings at the edges.
+- **Prefer a functional style**: pure functions, early returns and expressions, with I/O and settings at the
+  edges.
 - **No deprecated GTK or libadwaita APIs**. Find the recommended replacement.
 - **Write user-facing text in plain English**, including the README and release notes.
 - **Make all commits logical commits**: one self-contained change each, so each can be reviewed or reverted
@@ -88,8 +91,12 @@ Do not run the `flamegradia-update-po` target as part of a feature: it rewrites 
 
 `meson test` checks the metadata and runs the tests in `tests/`:
 
-- **`Logic`** (`tests/logic/`) needs no display. It is the only one that runs in CI.
-- **The `desktop` suite** (`tests/gui/`, and `tests/programs.py` for the finished app and daemon) uses real
+- **`Logic`** (`tests/logic/`) needs no display. Only this and `Resources` run in CI.
+- **`Resources`** (`tests/resources.py`) compares the icons and paths in the code with the bundled files. It needs
+  no display either.
+- **`Journeys`** (`tests/e2e.py`) are end-to-end tests: whole tasks in the finished app, such as selecting, drawing
+  and saving. They only look at what comes out, so add one for each new way to get a picture in or out.
+- **The `desktop` suite** (`Journeys`, `tests/gui/`, and `tests/programs.py` for the options and the daemon) uses real
   pointer and keyboard input in a headless Mutter with its own bus, home folder and fake portal.
   `tests/run-headless.py` sets that up. It is skipped where Mutter or PyGObject is missing.
 
@@ -104,8 +111,8 @@ GSETTINGS_SCHEMA_DIR=build/tests python3 tests/run-headless.py --monitor 1280x80
 
 Naming a group with `-p` does not include the groups inside it, so give each one: `-p /gui/editor -p /gui/export`.
 
-`meson test` skips the test in which the daemon starts the app, because that needs an installed build. After
-`meson install -C build`, run it with:
+`meson test` skips the tests in which the daemon starts the app, because that needs an installed build. After
+`meson install -C build`, run them with this, and again with `tests/e2e.py` and `Shortcut` at the end:
 
 ```bash
 XDG_DATA_DIRS="$PWD/_devenv/share:/usr/share" python3 tests/run-headless.py --monitor 1280x800 -- \
@@ -150,8 +157,6 @@ not test.
   `PKGBUILD` and `.SRCINFO` in `build-aux/arch`, and `build-aux/snap/snapcraft.yaml`.
 - The `PKGBUILD` checksum covers the release tag, so it can only be updated after tagging. Regenerate
   `.SRCINFO` with `makepkg --printsrcinfo > .SRCINFO` whenever `PKGBUILD` changes.
-- `GRADIA_VERSION` in `meson.build` is the Gradia release that this project started from, and selects the list of
-  upload providers on Gradia's site. Do not change it along with the app version.
 - **Published GitHub releases are immutable.** Create a draft, attach and check every file, then publish.
 
 ## Ask first

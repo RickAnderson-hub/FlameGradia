@@ -55,9 +55,11 @@ test('Logic', flamegradia_tests,
   protocol: 'tap',
 )
 
+test_python = import('python').find_installation('python3')
+test('Resources', test_python, args: [files('resources.py'), meson.project_source_root()])
+
 # The others run in a desktop of their own, and are skipped where Mutter or PyGObject is missing
 headless = files('run-headless.py')
-test_python = import('python').find_installation('python3')
 one_monitor = ['--monitor', '1280x800']
 # GTest does not look inside nested groups, so each one is named
 editor_groups = ['-p', '/gui/editor', '-p', '/gui/export', '-p', '/gui/background', '-p', '/gui/dialogs']
@@ -85,3 +87,18 @@ test('Programs', test_python,
   timeout: 200,
   suite: 'desktop',
 )
+
+# Whole tasks in the finished app, from the first key to the saved or copied picture
+journeys = {
+  'Journeys': [one_monitor, ['Overlay', 'Editor', 'Shortcut']],
+  'Journeys on two monitors': [one_monitor + one_monitor, ['SecondMonitor']],
+}
+foreach name, options : journeys
+  test(name, test_python,
+    args: [headless, options[0], '--', test_python, files('e2e.py'), flamegradia, flamegradia_daemon, APPLICATION_ID, options[1]],
+    depends: test_schemas,
+    env: {'GSETTINGS_SCHEMA_DIR': meson.current_build_dir()},
+    timeout: 200,
+    suite: 'desktop',
+  )
+endforeach

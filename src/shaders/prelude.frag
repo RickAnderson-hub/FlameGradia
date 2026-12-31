@@ -17,10 +17,21 @@ float sd_round_box(vec2 p, vec2 half_size, float r) {
     return length(max(q, 0.0)) + min(max(q.x, q.y), 0.0) - r;
 }
 
+// The size of a pixel comes from the position, measured across the nearest edge. The distance bends at the
+// corners of the box, so its fwidth() is too large there and made the last corner of a picture see-through.
+float box_mask(vec2 p, vec4 box, float radius) {
+    vec2 c = p - (box.xy + box.zw * 0.5);
+    vec2 q = abs(c) - box.zw * 0.5 + radius;
+    vec2 normal = q.x > 0.0 && q.y > 0.0 ? normalize(q) : q.x > q.y ? vec2(1.0, 0.0) : vec2(0.0, 1.0);
+    normal *= vec2(c.x < 0.0 ? -1.0 : 1.0, c.y < 0.0 ? -1.0 : 1.0);
+    float pixel = abs(dot(normal, dFdx(p))) + abs(dot(normal, dFdy(p)));
+    return clamp(0.5 - sd_round_box(c, box.zw * 0.5, radius) / max(pixel, 1e-4), 0.0, 1.0);
+}
+
 float clip_mask() {
     vec2 world = v_world_h.xy / v_world_h.z;
-    float m = aa(sd_round_box(world - (u_clip.xy + u_clip.zw * 0.5), u_clip.zw * 0.5, u_clip_radius));
+    float m = box_mask(world, u_clip, u_clip_radius);
     if (u_local_clip.z > 0.0)
-        m *= aa(sd_round_box(v_canvas - (u_local_clip.xy + u_local_clip.zw * 0.5), u_local_clip.zw * 0.5, u_local_radius));
+        m *= box_mask(v_canvas, u_local_clip, u_local_radius);
     return m;
 }

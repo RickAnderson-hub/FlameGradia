@@ -1,4 +1,4 @@
-// Gradia's capture window with the interface of Flameshot: round buttons around the area,
+// The capture window with the interface of Flameshot: round buttons around the area,
 // a color wheel, its keys, and the editor's sidebar as a side panel
 public class Gd.FlameCaptureWindow : CaptureWindow {
     private const uint PREVIEW_DELAY = 150;

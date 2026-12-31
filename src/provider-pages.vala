@@ -1,34 +1,40 @@
-namespace Gd.Http {
-    private Soup.Session? session;
+public class Gd.UploadProvider {
+    public string name;
+    public string description;
+    public string details;
+    public string picture;
+    public string homepage;
+    public string terms;
+    public string[] advantages;
+    public string[] drawbacks;
+    // Run by bash with the image as $1, and prints the link
+    public string command;
 
-    public async Bytes fetch (string url) throws Error {
-        session = session ?? new Soup.Session ();
-        var message = new Soup.Message ("GET", url);
-        var bytes = yield session.send_and_read_async (message, Priority.DEFAULT, null);
-        if (message.status_code != Soup.Status.OK)
-            throw new IOError.FAILED ("HTTP error status %u", message.status_code);
-        return bytes;
-    }
-
-    public async void load_icon (Gtk.Picture picture, string url, int size) {
-        try {
-            if (url == "")
-                throw new IOError.INVALID_ARGUMENT ("No icon");
-            picture.paintable = yield ImageIO.load_bytes_async (yield fetch (url), size, size, picture);
-        } catch (Error e) {
-            warning ("Failed to load image from %s: %s", url, e.message);
-            picture.paintable = Gtk.IconTheme.get_for_display (picture.get_display ())
-                .lookup_icon ("image-missing-symbolic", null, size, 1, Gtk.TextDirection.NONE, 0);
-        }
+    public static UploadProvider gofile () {
+        return new UploadProvider () {
+            name = "GoFile",
+            description = _("Free file sharing without an account"),
+            details = _("GoFile is a file sharing service. Anyone with the link can see an uploaded image."),
+            picture = "/be/alexandervanhee/gradia/images/gofile.png",
+            homepage = "https://gofile.io",
+            terms = "https://gofile.io/terms",
+            advantages = {
+                _("No registration or account required"),
+                _("Supports large files"),
+            },
+            drawbacks = {
+                _("Files are kept for a limited time"),
+                _("The number of uploads is limited"),
+                _("May not be available in some countries"),
+            },
+            command = """curl -s -F "file=@$1" https://upload.gofile.io/uploadfile | sed -n 's/.*"downloadPage": *"\([^"]*\)".*/\1/p'"""
+        };
     }
 }
 
 [GtkTemplate (ui = "/be/alexandervanhee/gradia/ui/provider_list_page.ui")]
 public class Gd.ProviderListPage : Adw.NavigationPage {
-    [GtkChild] private unowned Adw.ViewStack view_stack;
     [GtkChild] private unowned Adw.PreferencesGroup providers_group;
-    [GtkChild] private unowned Adw.PreferencesGroup error_group;
-    [GtkChild] private unowned Adw.StatusPage error_status;
 
     private weak Adw.PreferencesDialog preferences_dialog;
 
@@ -37,26 +43,8 @@ public class Gd.ProviderListPage : Adw.NavigationPage {
     public ProviderListPage (Adw.PreferencesDialog preferences_dialog, bool can_pop = true) {
         this.preferences_dialog = preferences_dialog;
         this.can_pop = can_pop;
-        view_stack.visible_child_name = "loading";
-        load_providers.begin ();
-    }
-
-    private async void load_providers () {
-        var url = "https://gradia.alexandervanhee.be/upload-providers/%s.json".printf (Config.GRADIA_VERSION);
-        try {
-            var providers = Misc.parse_json_object ((string) (yield Http.fetch (url)).get_data ());
-            if (providers == null)
-                throw new IOError.INVALID_DATA ("Invalid providers data");
-            foreach (var id in providers.get_members ())
-                providers_group.add (create_provider_row (id, providers.get_object_member (id)));
-        } catch (Error e) {
-            warning ("Failed to load providers data from %s: %s", url, e.message);
-            error_status.description = e.message;
-            error_group.visible = true;
-            providers_group.description = null;
-        }
+        providers_group.add (create_provider_row (UploadProvider.gofile ()));
         providers_group.add (create_custom_provider_row ());
-        view_stack.visible_child_name = "content";
     }
 
     private void open (ProviderPage page) {
@@ -70,17 +58,11 @@ public class Gd.ProviderListPage : Adw.NavigationPage {
         preferences_dialog.push_subpage (page);
     }
 
-    private Adw.ActionRow create_provider_row (string id, Json.Object data) {
-        var row = new Adw.ActionRow () {
-            title = data.get_string_member_with_default ("name", id),
-            subtitle = data.get_string_member_with_default ("description", ""),
-            activatable = true
-        };
-        var picture = new Gtk.Picture () { content_fit = Gtk.ContentFit.SCALE_DOWN, width_request = 32, height_request = 32 };
-        Http.load_icon.begin (picture, data.get_string_member_with_default ("icon_url", ""), 32);
-        row.add_prefix (picture);
+    private Adw.ActionRow create_provider_row (UploadProvider provider) {
+        var row = new Adw.ActionRow () { title = provider.name, subtitle = provider.description, activatable = true };
+        row.add_prefix (new Gtk.Image.from_resource (provider.picture) { pixel_size = 32 });
         row.add_suffix (new Gtk.Image.from_icon_name ("go-next-symbolic"));
-        row.activated.connect (() => open (new ProviderDetailPage (data)));
+        row.activated.connect (() => open (new ProviderDetailPage (provider)));
         return row;
     }
 
@@ -113,59 +95,39 @@ public class Gd.ProviderDetailPage : ProviderPage {
     [GtkChild] private unowned Adw.ActionRow homepage_row;
     [GtkChild] private unowned Adw.ActionRow tos_row;
     [GtkChild] private unowned Adw.PreferencesGroup features_group;
-    [GtkChild] private unowned Adw.PreferencesGroup command_group;
     [GtkChild] private unowned Gtk.Label command_label;
 
-    private string provider_name;
-    private string command;
+    private UploadProvider provider;
 
-    public ProviderDetailPage (Json.Object data) {
-        provider_name = title = title_label.label = data.get_string_member_with_default ("name", "");
-        command = command_label.label = data.get_string_member_with_default ("upload_command", "");
-        command_group.visible = command != "";
-        subtitle_label.label = data.get_string_member_with_default ("description", "");
-        details_group.description = data.get_string_member_with_default ("details", "");
-        Http.load_icon.begin (provider_picture, data.get_string_member_with_default ("icon_url", ""), 64);
-        show_link (homepage_row, data.get_string_member_with_default ("homepage_url", ""));
-        show_link (tos_row, data.get_string_member_with_default ("tos_url", ""));
-
-        var features = data.get_member ("features");
-        if (features == null || features.get_node_type () != Json.NodeType.ARRAY)
-            return;
-        foreach (var node in features.get_array ().get_elements ()) {
-            var feature = node.get_object ();
-            var row = new Adw.ActionRow () { title = feature.get_string_member_with_default ("text", "") };
-            row.add_prefix (feature_icon (feature.get_string_member_with_default ("type", "")));
-            features_group.add (row);
-        }
+    public ProviderDetailPage (UploadProvider provider) {
+        this.provider = provider;
+        title = title_label.label = provider.name;
+        subtitle_label.label = provider.description;
+        details_group.description = provider.details;
+        provider_picture.set_resource (provider.picture);
+        homepage_row.subtitle = provider.homepage;
+        tos_row.subtitle = provider.terms;
+        command_label.label = provider.command;
+        foreach (var text in provider.advantages)
+            add_feature (text, "object-select-symbolic", "success");
+        foreach (var text in provider.drawbacks)
+            add_feature (text, "dialog-error-symbolic", "error");
     }
 
-    private static Gtk.Image feature_icon (string type) {
-        switch (type) {
-        case "positive":
-            return new Gtk.Image.from_icon_name ("object-select-symbolic") { css_classes = { "success" } };
-        case "negative":
-            return new Gtk.Image.from_icon_name ("dialog-error-symbolic") { css_classes = { "error" } };
-        default:
-            return new Gtk.Image.from_icon_name ("dialog-information-symbolic") { css_classes = { "info" } };
-        }
-    }
-
-    private static void show_link (Adw.ActionRow row, string url) {
-        row.subtitle = url;
-        row.visible = url != "";
+    private void add_feature (string text, string icon_name, string style) {
+        var row = new Adw.ActionRow () { title = text };
+        row.add_prefix (new Gtk.Image.from_icon_name (icon_name) { css_classes = { style } });
+        features_group.add (row);
     }
 
     [GtkCallback]
     private void _on_select_provider () {
-        chosen (provider_name, command);
+        chosen (provider.name, provider.command);
     }
 
     [GtkCallback]
     private void _on_link_activated (Adw.ActionRow row) {
-        var url = row.subtitle;
-        if (url != null && url != "")
-            new Gtk.UriLauncher (url).launch.begin (get_root () as Gtk.Window, null);
+        new Gtk.UriLauncher (row.subtitle).launch.begin (get_root () as Gtk.Window, null);
     }
 }
 

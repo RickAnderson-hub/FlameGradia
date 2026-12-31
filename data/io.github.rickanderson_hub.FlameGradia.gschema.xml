@@ -43,10 +43,6 @@
       <default>"{\"mode\": \"linear\", \"steps\": [[0.0, \"rgb(87,227,137)\"], [1.0, \"rgb(53,132,228)\"]], \"angle\": 135}"</default>
       <summary>Serialized state of the gradient background</summary>
     </key>
-    <key name="image-state" type="s">
-      <default>''</default>
-      <summary>Serialized state of the image background</summary>
-    </key>
 
    <key name="screenshot-folder" type="s">
       <default>''</default>
@@ -65,10 +61,6 @@
       <summary>Whether to compress the exported file (if supported)</summary>
     </key>
     <key name="trash-screenshots-on-close" type="b">
-      <default>false</default>
-      <summary>Whether to trash all taken screenshots from the current session on close.</summary>
-    </key>
-    <key name="image-options-lock" type="b">
       <default>false</default>
       <summary>Whether to trash all taken screenshots from the current session on close.</summary>
     </key>

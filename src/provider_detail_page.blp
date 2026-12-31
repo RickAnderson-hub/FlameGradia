@@ -65,7 +65,6 @@ template $GdProviderDetailPage : $GdProviderPage {
             Adw.ActionRow homepage_row {
               title: _("Homepage");
               activatable: true;
-              visible: false;
               activated => $_on_link_activated();
 
               [prefix]
@@ -82,7 +81,6 @@ template $GdProviderDetailPage : $GdProviderPage {
             Adw.ActionRow tos_row {
               title: _("Terms of Service");
               activatable: true;
-              visible: false;
               activated => $_on_link_activated();
 
               [prefix]
@@ -101,9 +99,8 @@ template $GdProviderDetailPage : $GdProviderPage {
             title: _("Features");
           }
 
-          Adw.PreferencesGroup command_group {
+          Adw.PreferencesGroup {
             title: _("Upload Command");
-            visible: false;
 
             Adw.ActionRow command_row {
               activatable: false;

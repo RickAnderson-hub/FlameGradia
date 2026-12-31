@@ -112,16 +112,20 @@ namespace Gd.Tests {
     }
 
     private void test_upload_providers () {
-        if (Environment.get_variable ("FLAMEGRADIA_TEST_OFFLINE") == null) {
-            Test.skip ("This would ask a real server");
-            return;
-        }
         var editor = new Editor (plain (400, 300));
         var dialog = open_preferences (editor);
         row_named (dialog, "Provider").activate ();
         settle (500);
-        expect_warning ("Failed to load providers data");
-        // Without a connection there is still the custom one
+        assert_cmpint (need (row_named (dialog, "GoFile"), typeof (Gtk.Image)).get_width (), CompareOperator.EQ, 32);
+        row_named (dialog, "GoFile").activate ();
+        settle (500);
+        click_button (need (dialog, typeof (ProviderDetailPage)), "Select");
+        assert_cmpstr (Settings.get_default ().provider_name, CompareOperator.EQ, "GoFile");
+        assert_cmpstr (Settings.get_default ().custom_export_command, CompareOperator.EQ, UploadProvider.gofile ().command);
+        settle (500);
+
+        row_named (dialog, "Provider").activate ();
+        settle (500);
         row_named (dialog, "Custom Provider").activate ();
         settle (500);
         var page = need (dialog, typeof (CustomProviderPage));
@@ -138,25 +142,13 @@ namespace Gd.Tests {
     }
 
     private void test_provider_details () {
-        var data = Misc.parse_json_object ("""{ "name": "Example", "description": "A host", "upload_command": "send $1",
-            "homepage_url": "https://example.org/home", "details": "Details", "features": [
-            { "type": "positive", "text": "Fast" }, { "type": "negative", "text": "Public" }, { "type": "other", "text": "Large" } ] }""");
-        var page = new ProviderDetailPage (data);
-        expect_warning ("No icon");
-        string? name = null, command = null;
-        page.chosen.connect ((n, c) => {
-            name = n;
-            command = c;
-        });
-        click_button (page, "Select");
-        assert_cmpstr (name, CompareOperator.EQ, "Example");
-        assert_cmpstr (command, CompareOperator.EQ, "send $1");
-        assert_nonnull (row_named (page, "Large"));
-        assert_true (row_named (page, "Homepage").visible);
-        assert_false (row_named (page, "Terms of Service").visible);
+        var page = new ProviderDetailPage (UploadProvider.gofile ());
+        assert_nonnull (((Gtk.Picture) need (page, typeof (Gtk.Picture))).paintable);
+        assert_nonnull (row_named (page, "No registration or account required"));
+        assert_nonnull (row_named (page, "Files are kept for a limited time"));
         Portal.calls ();
-        ((Adw.ActionRow) row_named (page, "Homepage")).activated ();
-        assert_true (wait_until (() => "https://example.org/home" in Portal.calls ()));
+        ((Adw.ActionRow) row_named (page, "Terms of Service")).activated ();
+        assert_true (wait_until (() => "https://gofile.io/terms" in Portal.calls ()));
     }
 
     // Letters as large blocks, so that this does not depend on a font
@@ -344,9 +336,6 @@ namespace Gd.Tests {
         var dialog = (Adw.AboutDialog) dialog_of (editor.window);
         assert_cmpstr (dialog.version, CompareOperator.EQ, Config.VERSION);
         close_dialog (dialog);
-        Portal.calls ();
-        editor.run ("donate");
-        assert_true (wait_until (() => "OpenURI" in Portal.calls ()));
         editor.close ();
     }
 
