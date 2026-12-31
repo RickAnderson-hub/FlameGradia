@@ -41,7 +41,7 @@
 				<p>FlameGradia is now developed on its own instead of following Gradia. This release still includes Gradia's changes up to 31 December 2026.</p>
 				<p>New:</p>
 				<ul>
-					<li>The capture overlay opens on every monitor, and opens faster.</li>
+					<li>The capture overlay opens on every monitor, and opens faster. One selection can also cover several monitors.</li>
 					<li>Scanning for text also reads QR codes, and can open the links in them.</li>
 					<li>Preferences has separate global shortcuts for a screenshot and for the overlay.</li>
 					<li>In the overlay, Ctrl+Backspace clears the selection, and a notification confirms that the image was copied.</li>

@@ -225,7 +225,7 @@ public class Gd.LoadedImage : Object {
         return path;
     }
 
-    private static double compute_unit_scale (int width, int height) {
+    public static double compute_unit_scale (int width, int height) {
         var count = (double) width * height;
         if (count <= MAX_PREVIEW_PIXELS)
             return 1.0;

@@ -42,10 +42,11 @@ XDG_DATA_DIRS="$PWD/_devenv/share:${XDG_DATA_DIRS:-/usr/local/share:/usr/share}"
 ## Architecture
 
 - `main.vala` handles startup options, then `application.vala` (`Gd.App`) opens windows and overlays.
-- **Overlay**: `CaptureSession` takes the screenshot through the desktop portal and opens one
-  `FlameCaptureWindow` per monitor. Its base class `CaptureWindow` shows the screenshot, and the subclass adds the
-  interface and keys. `CaptureArea` extends the editor's `CropOverlay`. `CaptureLayout` places the round buttons,
-  and `CaptureFrame` adds the background and padding.
+- **Overlay**: `CaptureSession` takes the screenshot through the desktop portal and opens one `CaptureWindow`
+  per monitor. They share one `CaptureCanvas`, as large as all monitors together, with the screenshot, the area and
+  the annotations. It is inside the window under the pointer, and the others paint a copy. `CaptureTools` is the
+  shared interface and its keys, on the monitor with most of the area. `CaptureArea` extends the editor's
+  `CropOverlay`. `CaptureLayout` places the round buttons, and `CaptureFrame` adds the background and padding.
 - **Editor**: `MainWindow` in `window.vala`. The overlay hands its selection and annotations to it
   through `open_capture`.
 - **Drawing**, shared by both: `DrawingOverlay` handles input, `drawing-actions.vala` holds the
@@ -62,7 +63,7 @@ XDG_DATA_DIRS="$PWD/_devenv/share:${XDG_DATA_DIRS:-/usr/local/share:/usr/share}"
 - **File with translatable strings** → `po/POTFILES.in`. Wrap text that users see in `_()`.
 - **Setting** → `data/io.github.rickanderson_hub.FlameGradia.gschema.xml` only. `build-aux/gen-settings.py`
   generates the Vala property.
-- **Overlay key or tool** → `flame-capture-window.vala` or `capture-buttons.vala`, plus the key tables in
+- **Overlay key or tool** → `capture-tools.vala` or `capture-buttons.vala`, plus the key tables in
   `README.md`. Editor keys are also listed in `src/shortcuts-dialog.blp`.
 - **Command-line option** → `data/help.txt`
 - **Dependency** → `src/meson.build`, `README.md`, `PKGBUILD` and `.SRCINFO` in `build-aux/arch`, both

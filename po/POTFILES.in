@@ -13,7 +13,7 @@ src/color-wheel.vala
 src/capture-session.vala
 src/capture-window.vala
 src/confirm_close_dialog.blp
-src/flame-capture-window.vala
+src/capture-tools.vala
 src/custom_provider_page.blp
 src/dialogs.vala
 src/drawing-tools-grid.vala

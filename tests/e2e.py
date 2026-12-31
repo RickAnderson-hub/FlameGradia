@@ -274,6 +274,15 @@ class SecondMonitor(Journey):
         self.assertEqual(picture.size, (100, 100))
         self.assertIsNone(picture.changed(lambda x, y: quarters(x + 600, y + 350)))
 
+    def test_save_across_both(self):
+        process = self.open('--screenshot', windows=2)
+        self.select(WIDTH - 200, 350, WIDTH + 300, 450)
+        self.desktop.key('Ctrl+s')
+        self.finish(process)
+        picture = self.saved_picture()
+        self.assertEqual(picture.size, (500, 100))
+        self.assertIsNone(picture.changed(lambda x, y: quarters(x - 200, y + 350) if x >= 200 else (90, 90, 90)))
+
 
 class Editor(Journey):
     def setUp(self):
