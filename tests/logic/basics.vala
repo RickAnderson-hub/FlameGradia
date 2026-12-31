@@ -73,8 +73,6 @@ namespace Gd.Tests {
         assert_cmpstr (Colors.rgba_to_hex (color), CompareOperator.EQ, "#ff8000ff");
         assert_cmpstr (Colors.rgba_to_rgb_string (color), CompareOperator.EQ, "rgb(255,128,0)");
         assert_cmpfloat_with_epsilon (Colors.hex_to_rgba ("#ff8000", 0.5).alpha, 0.5, NEAR);
-        assert_true (Colors.has_visible_color ({ 0, 0, 0, 1 }));
-        assert_false (Colors.has_visible_color ({ 0, 0, 0, 0 }));
         assert_true (Colors.is_light_color_rgba ({ 1, 1, 0, 1 }));
         assert_false (Colors.is_light_color_rgba ({ 0, 0, 1, 1 }));
         // Transparent areas show a light checkerboard

@@ -14,10 +14,6 @@ public class Gd.Colors {
             (int) (rgba.blue * 255), (int) (rgba.alpha * 255));
     }
 
-    public static bool has_visible_color (Gdk.RGBA c) {
-        return c.red > 0 || c.green > 0 || c.blue > 0 || c.alpha > 0;
-    }
-
     private static double luminance (double r, double g, double b, double a) {
         if (a == 0)
             return 255;
