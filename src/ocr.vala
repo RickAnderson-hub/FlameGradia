@@ -39,7 +39,7 @@ public class Gd.OCR : Object {
         if (prefix != null && prefix != "")
             return prefix;
         var fallback = Path.build_filename (Config.OCR_DATADIR, "tessdata");
-        foreach (var path in new string[] { fallback, "/usr/share/tesseract/tessdata", "/usr/share/tesseract-ocr/5/tessdata" })
+        foreach (var path in new string[] { fallback, "/usr/share/tessdata", "/usr/share/tesseract/tessdata", "/usr/share/tesseract-ocr/5/tessdata" })
             if (FileUtils.test (path, FileTest.IS_DIR))
                 return path;
         return fallback;
@@ -87,10 +87,15 @@ public class Gd.OCR : Object {
     }
 
     public bool has_models () {
+        return installed_models ().length > 0;
+    }
+
+    public GenericArray<OCRModel> installed_models () {
+        var installed = new GenericArray<OCRModel> ();
         foreach (var model in models)
             if (model.folder != null)
-                return true;
-        return false;
+                installed.add (model);
+        return installed;
     }
 
     public async string recognize (Gdk.Texture image, OCRModel model) throws Error {

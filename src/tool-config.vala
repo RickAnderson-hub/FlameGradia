@@ -175,6 +175,7 @@ public class Gd.ToolOption : Object {
         fill_color = other.fill_color;
         border_color = other.border_color;
         font = other.font;
+        pen_style = other.pen_style;
         line_style = other.line_style;
         corner_radius = other.corner_radius;
         shadow_strength = other.shadow_strength;

@@ -76,6 +76,7 @@ conf.set('HELP_URL', HELP_URL)
 subdir('data')
 subdir('src')
 subdir('po')
+subdir('tests')
 
 # Execute post-installation GTK/GNOME scripts
 gnome.post_install(

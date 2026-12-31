@@ -13,7 +13,7 @@
   <launchable type="desktop-id">@APP_ID@.desktop</launchable>
 	<description>
     <p>FlameGradia helps you get your screenshots ready for sharing, whether quickly with friends or colleagues, or professionally with the entire world.</p>
-    <p>It is a fork of Gradia with a capture overlay modelled on Flameshot. It is not affiliated with either project.</p>
+    <p>It started as a fork of Gradia and has a capture overlay modelled on Flameshot. It is not affiliated with either project.</p>
     <p>Key features:</p>
     <ul>
       <li>Ten annotation modes, including text, arrow, and censor</li>
@@ -37,6 +37,35 @@
 		<color type="primary" scheme_preference="dark">#119458</color>
 	</branding>
 	<releases>
+		<release version="0.3.0" date="2027-01-01">
+			<description translate="no">
+				<p>FlameGradia is now developed on its own instead of following Gradia. This release still includes Gradia's changes up to 31 December 2026.</p>
+				<p>New:</p>
+				<ul>
+					<li>The capture overlay opens on every monitor, and opens faster.</li>
+					<li>Scanning for text also reads QR codes, and can open the links in them.</li>
+					<li>Preferences has separate global shortcuts for a screenshot and for the overlay.</li>
+					<li>In the overlay, Ctrl+Backspace clears the selection, and a notification confirms that the image was copied.</li>
+					<li>When cropping, drag outside the current area to draw a new one.</li>
+					<li>Pictures that you add snap to guides, so they are easier to line up.</li>
+				</ul>
+				<p>Changed:</p>
+				<ul>
+					<li>Ovals and rectangles are hollow by default, and are selected by their outline.</li>
+					<li>Closing only asks for confirmation when there are annotations.</li>
+					<li>Screenshots and code snippets get names with the date and time.</li>
+				</ul>
+				<p>Fixed:</p>
+				<ul>
+					<li>The Delete key removed the selected annotation instead of the chosen color of a gradient.</li>
+					<li>Undo did not bring back the previous pen style.</li>
+					<li>An image pasted while the editor was still opening could end up in the wrong place, or close the app.</li>
+					<li>Closed Preferences windows stayed in memory and could ask for permission again.</li>
+					<li>Text recognition did not find the languages installed on Arch Linux when the app was installed for one user.</li>
+					<li>The preview could stay blank with the OpenGL renderer.</li>
+				</ul>
+			</description>
+		</release>
 		<release version="0.2.1" date="2026-12-29">
 			<description translate="no">
 				<p>Fixes the first screenshot being reported as not allowed when the Pictures folder has no trash.</p>

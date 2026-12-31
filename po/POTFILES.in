@@ -11,7 +11,6 @@ src/capture-buttons.vala
 src/capture-permission.vala
 src/color-wheel.vala
 src/capture-session.vala
-src/capture-style-controls.vala
 src/capture-window.vala
 src/confirm_close_dialog.blp
 src/flame-capture-window.vala
@@ -28,6 +27,7 @@ src/image_generator_window.blp
 src/image-loaders.vala
 src/image_selector.blp
 src/image_sidebar.blp
+src/image-stack.vala
 src/image_stack.blp
 src/loaded-image.vala
 src/mesh-gradient-dialog.vala

@@ -168,9 +168,11 @@ public class Gd.DrawingOverlay : Gtk.Widget {
 
     private double canvas_scale () {
         var c = composition;
-        if (c == null || c.output_width <= 0)
+        var width = image_bounds ().get_width ();
+        // Before the first layout the picture has no size, and dividing by that gives invalid positions
+        if (c == null || c.output_width <= 0 || width <= 0)
             return 1.0;
-        return image_bounds ().get_width () / c.output_width;
+        return width / c.output_width;
     }
 
     private double units_scale () {
@@ -538,9 +540,11 @@ public class Gd.DrawingOverlay : Gtk.Widget {
         if (c == null)
             return;
         editor.finish ();
-        var b = image_bounds ();
-        var top_left = widget_to_units (b.get_x (), b.get_y ());
-        var bottom_right = widget_to_units (b.get_x () + b.get_width (), b.get_y () + b.get_height ());
+        double left, top, right, bottom;
+        c.canvas_to_units (0, 0, out left, out top);
+        c.canvas_to_units (c.output_width, c.output_height, out right, out bottom);
+        Graphene.Point top_left = { (float) left, (float) top };
+        Graphene.Point bottom_right = { (float) right, (float) bottom };
         var width = texture.width / c.unit_scale;
         var height = texture.height / c.unit_scale;
         var fit = double.min (1, 0.8 * double.min ((bottom_right.x - top_left.x) / width, (bottom_right.y - top_left.y) / height));
@@ -1050,7 +1054,7 @@ public class Gd.DrawingOverlay : Gtk.Widget {
         var s = canvas_scale ();
         var dirty = scene.update (c, visible_actions (), sync_screenshot (c));
         schedule_fade_frame ();
-        if (!scene.ready || s <= 0)
+        if (!scene.ready || bounds.get_width () <= 0)
             return;
         var region = visible_canvas_region (c, bounds, s);
         if (region == null)

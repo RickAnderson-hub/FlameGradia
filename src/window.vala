@@ -194,7 +194,7 @@ public class Gd.MainWindow : Adw.ApplicationWindow {
         create_action ("screenshot", () => import_manager.take_screenshot (), { "<Primary>a" });
         create_action ("open-path", (p) => import_manager.open (File.new_for_path (p.get_string ())), null, true, "s");
 
-        create_action ("del-selected", () => drawing_overlay.remove_selected_action (), { "Delete" }, true, null, true);
+        create_action ("del-selected", () => delete_selected (), { "Delete" }, true, null, true);
         create_action ("cut-selection", () => drawing_overlay.cut_selection (), { "<Primary>x" }, true, null, true);
         create_action ("copy-selection", () => {
             if (!drawing_overlay.copy_selection () && ((SimpleAction) lookup_action ("copy")).get_enabled ())
@@ -262,7 +262,19 @@ public class Gd.MainWindow : Adw.ApplicationWindow {
         drawing_overlay.notify["text-editing"].connect (update_entry_accels);
     }
 
+    // The key reaches the window first, also when it is meant for a color in the gradient editor
+    private void delete_selected () {
+        var stop = get_focus () as GradientStop;
+        if (stop != null)
+            stop.activate_action ("stop.remove", null);
+        else
+            drawing_overlay.remove_selected_action ();
+    }
+
     private void update_entry_accels () {
+        // The focus still changes while the window is being destroyed
+        if (application == null)
+            return;
         var widget = get_focus ();
         var editable = widget is Gtk.Editable && ((Gtk.Editable) widget).editable || widget is Gtk.TextView
                        || drawing_overlay.text_editing;
@@ -308,7 +320,7 @@ public class Gd.MainWindow : Adw.ApplicationWindow {
         var settings = Settings.get_default ();
         switch (settings.exit_method) {
         case "confirm":
-            if (show_close_confirmation) {
+            if (show_close_confirmation && drawing_overlay.can_clear) {
                 confirm_close.begin ();
                 break;
             }
@@ -384,7 +396,9 @@ public class Gd.MainWindow : Adw.ApplicationWindow {
         image_bin.reset_crop_selection (true);
         sidebar.filename_row.subtitle = image.get_proper_name ();
         sidebar.location_row.subtitle = image.get_proper_folder ();
-        welcome_content?.recent_picker.set_visible (false);
+        // Missing when the window was opened for a screenshot
+        if (welcome_content != null)
+            welcome_content.recent_picker.visible = false;
 
         composition.load (image);
         image_bin.on_image_loaded ();

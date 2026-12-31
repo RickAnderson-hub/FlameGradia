@@ -1,4 +1,5 @@
 build
+build-coverage
 builddir
 .cache
 .flatpak-builder

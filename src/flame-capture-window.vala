@@ -65,7 +65,6 @@ public class Gd.FlameCaptureWindow : CaptureWindow {
     }
 
     protected override void build_toolbar () {
-        bars.visible = false;
         hint_revealer.child = new Gtk.Label (_("Drag to select an area\nEnter copies the whole screen, Esc cancels")) {
             justify = Gtk.Justification.CENTER, css_classes = { "capture-hint", "title-2" }
         };
@@ -189,14 +188,6 @@ public class Gd.FlameCaptureWindow : CaptureWindow {
         area.handles_only = drawing.options.mode != DrawingMode.SELECT;
     }
 
-    protected override void show_style (ToolLayout? layout) {
-    }
-
-    // The sidebar handles the wheel
-    protected override bool on_scroll (double dx, double dy) {
-        return Gdk.EVENT_PROPAGATE;
-    }
-
     protected override void show_bars (bool shown) {
         buttons.visible = shown;
         panel_button.visible = !area.dragging;
@@ -276,6 +267,9 @@ public class Gd.FlameCaptureWindow : CaptureWindow {
                 open_panel ();
             return Gdk.EVENT_STOP;
         case Gdk.Key.Delete:
+            // Colors in the gradient editor of the panel can be deleted too
+            if (focus_widget is GradientStop)
+                return Gdk.EVENT_PROPAGATE;
             drawing.remove_selected_action ();
             return Gdk.EVENT_STOP;
         case Gdk.Key.F5:
