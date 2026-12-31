@@ -122,7 +122,7 @@ The first time, GNOME needs your permission: click **Continue**, then **Allow**.
 
 This project stands on the work of two others:
 
-- **[Gradia](https://github.com/AlexanderVanhee/Gradia)** by Alexander Vanhee and its contributors and translators. FlameGradia is built on their app: the editor, annotation tools, backgrounds, rendering and export all come from Gradia. If you find it useful, please [support Gradia's author](https://ko-fi.com/alexandervanhee).
+- **[Gradia](https://github.com/AlexanderVanhee/Gradia)** by Alexander Vanhee and its contributors and translators. FlameGradia is built on their app: the editor, annotation tools, backgrounds, rendering and export all come from Gradia.
 - **[Flameshot](https://github.com/flameshot-org/flameshot)** by its contributors. The overlay's design comes from Flameshot: the selection, the button layout, the colors and the controls. It is reimplemented here in Vala, following the values and button placement rules in Flameshot's source.
 
 FlameGradia is not affiliated with or endorsed by either project. Please report problems with FlameGradia here, not to them.

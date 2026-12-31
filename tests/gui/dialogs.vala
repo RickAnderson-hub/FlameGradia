@@ -344,9 +344,6 @@ namespace Gd.Tests {
         var dialog = (Adw.AboutDialog) dialog_of (editor.window);
         assert_cmpstr (dialog.version, CompareOperator.EQ, Config.VERSION);
         close_dialog (dialog);
-        Portal.calls ();
-        editor.run ("donate");
-        assert_true (wait_until (() => "OpenURI" in Portal.calls ()));
         editor.close ();
     }
 

@@ -177,7 +177,6 @@ public class Gd.MainWindow : Adw.ApplicationWindow {
 
     private void setup_actions () {
         create_action ("about", () => Dialogs.present_about_dialog (this));
-        create_action ("donate", () => new Gtk.UriLauncher ("https://ko-fi.com/alexandervanhee").launch.begin (this, null));
         create_action ("quit", () => close (), { "<primary>q", "<primary>w" });
 
         create_action ("open", () => import_manager.open_file_dialog.begin (), { "<Primary>o" });
