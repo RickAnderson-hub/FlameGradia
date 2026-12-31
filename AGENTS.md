@@ -4,26 +4,21 @@ Shared instructions for every coding agent (Claude Code imports this file from `
 config and code over prose when they disagree: versions and dependencies live in `meson.build` and
 `src/meson.build`.
 
-FlameGradia is a GNOME screenshot tool in Vala, GTK 4 and libadwaita. It is a fork of
-[Gradia](https://github.com/AlexanderVanhee/Gradia) that adds a capture overlay in the style of Flameshot.
+FlameGradia is a GNOME screenshot tool in Vala, GTK 4 and libadwaita, with a capture overlay in the style of
+Flameshot. It started as a fork of [Gradia](https://github.com/AlexanderVanhee/Gradia).
 
-## This is a fork: keep upstream merges easy
+## An independent project
 
-Gradia's changes are merged in regularly, so every needless difference becomes a conflict later.
+Gradia is no longer merged in. The last merge was its commit `72aeff0` of 31 December 2026.
 
-- **Keep edits to Gradia's files small.** Prefer a subclass, a `virtual` method or a new file. Do not
-  reformat, rename or tidy code there.
-- **Fix Gradia's code when it is wrong.** Do that where the problem is, even if it makes a merge harder,
-  instead of working around it or making tests accept it.
-- **Keep Gradia's internal names**: the `Gd` namespace, `gradia-*` files and the `/be/alexandervanhee/gradia`
-  resource and D-Bus paths. What users see is FlameGradia, with app ID `io.github.rickanderson_hub.FlameGradia`.
-- **Land upstream merges with a merge commit, never a squash or rebase.** Losing the ancestry brings the
-  same conflicts back at the next merge.
-
-This fork's own source files, all in `src/`: `flame-capture-window`, `capture-area`, `capture-buttons`,
-`capture-frame`, `capture-layout`, `capture-permission`, `color-wheel` and `print-shortcut` (`.vala`).
-Other `capture-*` files, such as `capture-window` and `capture-session`, come from Gradia. To see what
-the fork changed in a file, diff it against the last merged upstream commit.
+- **All code here is ours to change.** Rename, simplify and delete it when that makes it better, and fix it where
+  the problem is. Do not work around it or make tests accept it.
+- **Copy a fix or feature from Gradia only when it is wanted**, in a commit of its own that names Gradia's
+  commit and its author.
+- **Keep the credit** to Gradia and its contributors in the README and the About dialog, and the license.
+- **Old names are fine**: the `Gd` namespace, `gradia-*` files and the `/be/alexandervanhee/gradia` resource and
+  D-Bus paths come from Gradia, and users do not see them. What users see is FlameGradia, with app ID
+  `io.github.rickanderson_hub.FlameGradia`.
 
 ## Commands
 
@@ -46,7 +41,7 @@ XDG_DATA_DIRS="$PWD/_devenv/share:${XDG_DATA_DIRS:-/usr/local/share:/usr/share}"
 
 - `main.vala` handles startup options, then `application.vala` (`Gd.App`) opens windows and overlays.
 - **Overlay**: `CaptureSession` takes the screenshot through the desktop portal and opens one
-  `FlameCaptureWindow` per monitor. That class extends Gradia's `CaptureWindow`, and its `CaptureArea`
+  `FlameCaptureWindow` per monitor. That class extends `CaptureWindow`, and its `CaptureArea`
   extends `CropOverlay`. `CaptureLayout` places the round buttons, and `CaptureFrame` adds the background
   and padding.
 - **Editor**: `MainWindow` in `window.vala`. The overlay hands its selection and annotations to it
@@ -78,7 +73,7 @@ Do not run the `flamegradia-update-po` target as part of a feature: it rewrites 
 - **Match the surrounding code**: 4 spaces, a space before `(`, and `var` when the type is obvious. Indent
   `.blp`, JSON, XML, YAML and `meson.build` by 2 (`.editorconfig`).
 - **Comments explain why**, in a short plain sentence. Skip comments that repeat the code.
-- **Prefer a functional style in this fork's own files**: pure functions, early returns and expressions,
+- **Prefer a functional style**: pure functions, early returns and expressions,
   with I/O and settings at the edges.
 - **No deprecated GTK or libadwaita APIs**. Find the recommended replacement.
 - **Write user-facing text in plain English**, including the README and release notes.
@@ -155,7 +150,7 @@ not test.
   `PKGBUILD` and `.SRCINFO` in `build-aux/arch`, and `build-aux/snap/snapcraft.yaml`.
 - The `PKGBUILD` checksum covers the release tag, so it can only be updated after tagging. Regenerate
   `.SRCINFO` with `makepkg --printsrcinfo > .SRCINFO` whenever `PKGBUILD` changes.
-- `GRADIA_VERSION` in `meson.build` is the upstream release this fork is based on, and selects the list of
+- `GRADIA_VERSION` in `meson.build` is the Gradia release that this project started from, and selects the list of
   upload providers on Gradia's site. Do not change it along with the app version.
 - **Published GitHub releases are immutable.** Create a draft, attach and check every file, then publish.
 

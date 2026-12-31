@@ -9,10 +9,10 @@
   <img src="screenshots/overlay.png" alt="The capture overlay: a selected area of a dimmed desktop with an arrow and a rectangle drawn on it, and round purple tool buttons below" width="900">
 </p>
 
-FlameGradia is a fork of [Gradia](https://github.com/AlexanderVanhee/Gradia) that makes its capture overlay look and work like [Flameshot](https://flameshot.org/).
+FlameGradia is a screenshot tool with a capture overlay that looks and works like [Flameshot](https://flameshot.org/). It started as a fork of [Gradia](https://github.com/AlexanderVanhee/Gradia) and is now developed on its own.
 
 > [!NOTE]
-> Gradia now has a capture overlay of its own, which is not in version 1.14.0 but should come in a later release. If you don't need Flameshot's look and controls, get the original Gradia from [Flathub](https://flathub.org/apps/be.alexandervanhee.gradia) or the [Snap Store](https://snapcraft.io/gradia). Those packages do not include the changes in this fork.
+> Gradia now has a capture overlay of its own, which is not in version 1.14.0 but should come in a later release. If you don't need Flameshot's look and controls, get the original Gradia from [Flathub](https://flathub.org/apps/be.alexandervanhee.gradia) or the [Snap Store](https://snapcraft.io/gradia). Those packages do not include the changes made here.
 
 ## Why this exists
 
@@ -35,7 +35,7 @@ In both overlays, you drag to select an area of the frozen screen, annotate it i
 This is a new project. It has only been tested on GNOME 51 with Wayland and a single real monitor.
 
 - Flameshot's magnifier, color grabber and invert tool are not included.
-- Text added by this fork is only in English so far.
+- Text that is not from Gradia is only in English so far.
 
 ## Install
 
@@ -122,10 +122,10 @@ The first time, GNOME needs your permission: click **Continue**, then **Allow**.
 
 This project stands on the work of two others:
 
-- **[Gradia](https://github.com/AlexanderVanhee/Gradia)** by Alexander Vanhee and its contributors and translators. FlameGradia is their app with changes on top: the editor, annotation tools, backgrounds, rendering and export all come from Gradia. If you find it useful, please [support Gradia's author](https://ko-fi.com/alexandervanhee).
+- **[Gradia](https://github.com/AlexanderVanhee/Gradia)** by Alexander Vanhee and its contributors and translators. FlameGradia is built on their app: the editor, annotation tools, backgrounds, rendering and export all come from Gradia. If you find it useful, please [support Gradia's author](https://ko-fi.com/alexandervanhee).
 - **[Flameshot](https://github.com/flameshot-org/flameshot)** by its contributors. The overlay's design comes from Flameshot: the selection, the button layout, the colors and the controls. It is reimplemented here in Vala, following the values and button placement rules in Flameshot's source.
 
-FlameGradia is not affiliated with or endorsed by either project. Please report problems with this fork here, not to them.
+FlameGradia is not affiliated with or endorsed by either project. Please report problems with FlameGradia here, not to them.
 
 ## The editor
 
@@ -139,7 +139,7 @@ These pictures of the normal editor are from the original Gradia.
 
 ## Building with GNOME Builder
 
-These steps come from Gradia and have not been tested with this fork.
+These steps come from Gradia and have not been tested with FlameGradia.
 
 1. Install Builder from [Flathub](https://flathub.org/apps/org.gnome.Builder).
 2. Click the **Clone Repository** button at the bottom right and enter the repository URL.

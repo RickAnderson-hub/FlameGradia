@@ -13,7 +13,7 @@
   <launchable type="desktop-id">@APP_ID@.desktop</launchable>
 	<description>
     <p>FlameGradia helps you get your screenshots ready for sharing, whether quickly with friends or colleagues, or professionally with the entire world.</p>
-    <p>It is a fork of Gradia with a capture overlay modelled on Flameshot. It is not affiliated with either project.</p>
+    <p>It started as a fork of Gradia and has a capture overlay modelled on Flameshot. It is not affiliated with either project.</p>
     <p>Key features:</p>
     <ul>
       <li>Ten annotation modes, including text, arrow, and censor</li>
