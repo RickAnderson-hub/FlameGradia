@@ -22,51 +22,17 @@ public class Gd.PreferencesWindow : Adw.PreferencesDialog {
     construct {
         var settings = Settings.get_default ();
 
-        var formats = AppConstants.supported_export_formats ();
         string[] format_names = {};
-        foreach (var format in formats)
+        foreach (var format in AppConstants.supported_export_formats ())
             format_names += format.shortname;
         save_format_combo.model = new Gtk.StringList (format_names);
-        settings.bind_property ("export-format", save_format_combo, "selected", BindingFlags.SYNC_CREATE | BindingFlags.BIDIRECTIONAL,
-            (b, from, ref to) => {
-                for (var i = 0; i < formats.length; i++)
-                    if (formats[i].id == from.get_string ())
-                        to.set_uint (i);
-                return true;
-            },
-            (b, from, ref to) => {
-                var index = from.get_uint ();
-                if (index >= formats.length)
-                    return false;
-                to.set_string (formats[index].id);
-                return true;
-            });
 
-        settings.bind_property ("exit-method", exiting_combo, "selected", BindingFlags.SYNC_CREATE | BindingFlags.BIDIRECTIONAL,
-            (b, from, ref to) => {
-                for (var i = 0; i < EXIT_METHODS.length; i++)
-                    if (EXIT_METHODS[i] == from.get_string ())
-                        to.set_uint (i);
-                return true;
-            },
-            (b, from, ref to) => {
-                var index = from.get_uint ();
-                if (index >= EXIT_METHODS.length)
-                    return false;
-                to.set_string (EXIT_METHODS[index]);
-                return true;
-            });
-
-        settings.bind_property ("provider-name", provider_name, "label", BindingFlags.SYNC_CREATE, (b, from, ref to) => {
-            var name = from.get_string ();
-            to.set_string (name != "" ? name : _("None Selected"));
-            return true;
-        });
-        settings.bind_property ("screenshot-folder", folder_label, "label", BindingFlags.SYNC_CREATE, (b, from, ref to) => {
-            var folder = from.get_string ();
-            to.set_string (Path.get_basename (folder != "" ? folder : "Screenshots"));
-            return true;
-        });
+        // The settings live as long as the app, so a handler that refers back to this dialog would keep it alive
+        var both_ways = BindingFlags.SYNC_CREATE | BindingFlags.BIDIRECTIONAL;
+        settings.bind_property ("export-format", save_format_combo, "selected", both_ways, format_to_index, index_to_format);
+        settings.bind_property ("exit-method", exiting_combo, "selected", both_ways, exit_method_to_index, index_to_exit_method);
+        settings.bind_property ("provider-name", provider_name, "label", BindingFlags.SYNC_CREATE, provider_to_label);
+        settings.bind_property ("screenshot-folder", folder_label, "label", BindingFlags.SYNC_CREATE, folder_to_label);
 
         settings.bind ("trash-screenshots-on-close", delete_screenshot_switch, "active");
         settings.bind ("show-export-confirm-dialog", confirm_upload_switch, "active");
@@ -83,6 +49,50 @@ public class Gd.PreferencesWindow : Adw.PreferencesDialog {
             print_switch.active = print_shortcut.active;
             print_handler = print_switch.notify["active"].connect (() => change_print_shortcut.begin (print_switch.active));
         }
+    }
+
+    private static bool format_to_index (Binding binding, Value from, ref Value to) {
+        var formats = AppConstants.supported_export_formats ();
+        for (var i = 0; i < formats.length; i++)
+            if (formats[i].id == from.get_string ())
+                to.set_uint (i);
+        return true;
+    }
+
+    private static bool index_to_format (Binding binding, Value from, ref Value to) {
+        var formats = AppConstants.supported_export_formats ();
+        var index = from.get_uint ();
+        if (index >= formats.length)
+            return false;
+        to.set_string (formats[index].id);
+        return true;
+    }
+
+    private static bool exit_method_to_index (Binding binding, Value from, ref Value to) {
+        for (var i = 0; i < EXIT_METHODS.length; i++)
+            if (EXIT_METHODS[i] == from.get_string ())
+                to.set_uint (i);
+        return true;
+    }
+
+    private static bool index_to_exit_method (Binding binding, Value from, ref Value to) {
+        var index = from.get_uint ();
+        if (index >= EXIT_METHODS.length)
+            return false;
+        to.set_string (EXIT_METHODS[index]);
+        return true;
+    }
+
+    private static bool provider_to_label (Binding binding, Value from, ref Value to) {
+        var name = from.get_string ();
+        to.set_string (name != "" ? name : _("None Selected"));
+        return true;
+    }
+
+    private static bool folder_to_label (Binding binding, Value from, ref Value to) {
+        var folder = from.get_string ();
+        to.set_string (Path.get_basename (folder != "" ? folder : "Screenshots"));
+        return true;
     }
 
     private async void change_print_shortcut (bool enabled) {
