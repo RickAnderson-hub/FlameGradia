@@ -8,8 +8,8 @@ public class Gd.TransparencyBackground : Gtk.Widget {
     public void set_picture_reference (Gtk.Picture picture) {
         picture_widget = picture;
         picture.notify["paintable"].connect (() => {
-            if (picture.paintable != null)
-                picture.paintable.invalidate_size.connect (queue_draw);
+            if (picture_widget.paintable != null)
+                picture_widget.paintable.invalidate_size.connect (queue_draw);
             queue_draw ();
         });
     }
