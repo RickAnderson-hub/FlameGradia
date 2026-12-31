@@ -8,28 +8,34 @@ namespace Gd.Tests {
     // The capture overlay, opened with a screenshot of all monitors
     private class Capture {
         public Input input = Input.get_default ();
-        public GenericArray<FlameCaptureWindow> windows = new GenericArray<FlameCaptureWindow> ();
+        public GenericArray<CaptureWindow> windows = new GenericArray<CaptureWindow> ();
         public string file;
         public double scale;
 
-        public FlameCaptureWindow window {
+        public CaptureWindow window {
             get { return windows[0]; }
         }
 
         public DrawingOverlay drawing {
-            owned get { return drawing_of (window); }
+            owned get { return (DrawingOverlay) shared (typeof (DrawingOverlay)); }
         }
 
         public CaptureArea area {
-            owned get { return (CaptureArea) need (window, typeof (CaptureArea)); }
+            owned get { return (CaptureArea) shared (typeof (CaptureArea)); }
         }
 
         public bool is_open {
             get { return the_app ().get_windows ().index (window) >= 0; }
         }
 
-        public static DrawingOverlay drawing_of (Gtk.Widget window) {
-            return (DrawingOverlay) need (window, typeof (DrawingOverlay));
+        // There is one for all monitors, inside the window that had the pointer last
+        private Gtk.Widget shared (Type type) {
+            for (var i = 0; i < windows.length; i++) {
+                var found = find (windows[i], type);
+                if (found != null)
+                    return found;
+            }
+            return need (window, type);
         }
 
         public Capture (MainWindow? origin = null) {
@@ -46,11 +52,11 @@ namespace Gd.Tests {
         }
 
         // The monitor at the left comes first
-        private GenericArray<FlameCaptureWindow> find_windows () {
-            var found = new GenericArray<FlameCaptureWindow> ();
+        private GenericArray<CaptureWindow> find_windows () {
+            var found = new GenericArray<CaptureWindow> ();
             foreach (var window in the_app ().get_windows ())
-                if (window is FlameCaptureWindow && window.get_width () > 100)
-                    found.add ((FlameCaptureWindow) window);
+                if (window is CaptureWindow && window.get_width () > 100)
+                    found.add ((CaptureWindow) window);
             found.sort ((a, b) => left_of (a) - left_of (b));
             return found;
         }
@@ -64,11 +70,12 @@ namespace Gd.Tests {
             settle (100);
         }
 
-        public Gdk.Rectangle selected (CropOverlay? other = null) {
+        public Gdk.Rectangle selected () {
             double x, y, w, h;
-            (other ?? area).get_crop_rectangle (out x, out y, out w, out h);
-            return { (int) Math.round (x * SCREEN_WIDTH), (int) Math.round (y * SCREEN_HEIGHT),
-                     (int) Math.round (w * SCREEN_WIDTH), (int) Math.round (h * SCREEN_HEIGHT) };
+            area.get_crop_rectangle (out x, out y, out w, out h);
+            var width = SCREEN_WIDTH * windows.length;
+            return { (int) Math.round (x * width), (int) Math.round (y * SCREEN_HEIGHT),
+                     (int) Math.round (w * width), (int) Math.round (h * SCREEN_HEIGHT) };
         }
 
         public bool closes () {
@@ -333,8 +340,8 @@ namespace Gd.Tests {
         settle (600);
         assert_false (editor.window.visible);
         foreach (var window in the_app ().get_windows ())
-            if (window is FlameCaptureWindow)
-                ((FlameCaptureWindow) window).on_key (Gdk.Key.Escape, 0, 0);
+            if (window is CaptureWindow)
+                ((CaptureWindow) window).on_key (Gdk.Key.Escape, 0, 0);
         assert_true (capture.closes ());
         assert_true (wait_until (() => editor.window.visible && editor.window.is_active));
 
@@ -517,11 +524,11 @@ namespace Gd.Tests {
         Portal.set ("screenshot", "wait");
         var before = newest_screenshot ();
         the_app ().take_screenshot (true);
-        FlameCaptureWindow? window = null;
+        CaptureWindow? window = null;
         wait_until (() => {
             foreach (var other in the_app ().get_windows ())
-                if (other is FlameCaptureWindow)
-                    window = (FlameCaptureWindow) other;
+                if (other is CaptureWindow)
+                    window = (CaptureWindow) other;
             return window != null;
         });
         settle (300);
@@ -560,11 +567,11 @@ namespace Gd.Tests {
         // Once it is allowed the overlay opens by itself
         Portal.set ("screenshot", "ok");
         click_button (window, "Continue");
-        FlameCaptureWindow? overlay = null;
+        CaptureWindow? overlay = null;
         assert_true (wait_until (() => {
             foreach (var other in the_app ().get_windows ())
-                if (other is FlameCaptureWindow && other.get_width () > 100)
-                    overlay = (FlameCaptureWindow) other;
+                if (other is CaptureWindow && other.get_width () > 100)
+                    overlay = (CaptureWindow) other;
             return overlay != null;
         }));
         settle (300);
@@ -612,24 +619,136 @@ namespace Gd.Tests {
         var capture = new Capture ();
         assert_cmpint (capture.windows.length, CompareOperator.EQ, 2);
         capture.input.drag (200, 150, 600, 450);
-        assert_true (capture.area.has_crop ());
-        // A new area on the other monitor replaces the first one
+        same_area (capture.selected (), 200, 150, 400, 300);
+        assert_nonnull (find (capture.windows[0], typeof (CaptureButtons)));
+        // A new area on the other monitor replaces the first one, and the buttons go with it
+        capture.key (Gdk.Key.BackSpace, Gdk.ModifierType.CONTROL_MASK);
         capture.input.drag (SCREEN_WIDTH + 100, 100, SCREEN_WIDTH + 500, 400);
         settle (200);
-        var second = (CaptureArea) need (capture.windows[1], typeof (CaptureArea));
-        assert_false (capture.area.has_crop ());
-        same_area (capture.selected (second), 100, 100, 400, 300);
-        // Keys go to the monitor with the area
+        same_area (capture.selected (), SCREEN_WIDTH + 100, 100, 400, 300);
+        assert_nonnull (find (capture.windows[1], typeof (CaptureButtons)));
+        // Keys work from either window
         capture.key (Gdk.Key.r);
-        assert_true (Capture.drawing_of (capture.windows[1]).options.mode == DrawingMode.SQUARE);
+        assert_true (capture.drawing.options.mode == DrawingMode.SQUARE);
         capture.key (Gdk.Key.c, Gdk.ModifierType.CONTROL_MASK);
         assert_true (capture.closes ());
         assert_true (similar (pixel (clipboard_image (), 5, 5), screen_color (SCREEN_WIDTH + 105, 105), 6));
     }
 
+    private void same_pixels (Gdk.Texture image, int left, int top) {
+        for (var x = 5; x < image.width; x += 45)
+            assert_true (similar (pixel (image, x, 25), screen_color (left + x, top + 25), 6));
+    }
+
+    private void test_across_monitors () {
+        var capture = new Capture ();
+        capture.input.drag (980, 150, 1680, 450);
+        same_area (capture.selected (), 980, 150, 700, 300);
+        // The buttons are on the monitor with the larger part
+        assert_nonnull (find (capture.windows[1], typeof (CaptureButtons)));
+        // An edge on one monitor can be pulled onto the other, and the whole area can move between them
+        capture.input.drag (1680, 300, 1200, 300);
+        same_area (capture.selected (), 980, 150, 220, 300, 2);
+        assert_nonnull (find (capture.windows[0], typeof (CaptureButtons)));
+        capture.input.drag (1090, 220, 1890, 220);
+        same_area (capture.selected (), 1780, 150, 220, 300, 2);
+        assert_nonnull (find (capture.windows[1], typeof (CaptureButtons)));
+        capture.key (Gdk.Key.c, Gdk.ModifierType.CONTROL_MASK);
+        assert_true (capture.closes ());
+
+        // Started on the other monitor
+        capture = new Capture ();
+        capture.input.drag (1680, 450, 980, 150);
+        same_area (capture.selected (), 980, 150, 700, 300);
+        capture.key (Gdk.Key.c, Gdk.ModifierType.CONTROL_MASK);
+        assert_true (capture.closes ());
+        var copied = clipboard_image ();
+        assert_cmpint (copied.width, CompareOperator.EQ, 700);
+        assert_cmpint (copied.height, CompareOperator.EQ, 300);
+        same_pixels (copied, 980, 150);
+    }
+
+    private void test_drawing_across_monitors () {
+        var capture = new Capture ();
+        capture.input.drag (680, 100, 1880, 600);
+        settle (200);
+        capture.key (Gdk.Key.r);
+        capture.input.drag (1180, 200, 1380, 300);
+        assert_cmpint (capture.drawing.actions.size, CompareOperator.EQ, 1);
+        var unit = LoadedImage.compute_unit_scale (SCREEN_WIDTH, SCREEN_HEIGHT);
+        var box = capture.drawing.actions[0].bounds ();
+        assert_cmpfloat_with_epsilon (box.get_x () * unit, 1180, 4);
+        assert_cmpfloat_with_epsilon (box.get_width () * unit, 200, 8);
+
+        // Typing works on both monitors, and pointing at the other one does not end it
+        var texts = 0;
+        foreach (var x in new int[] { 900, 1500 }) {
+            capture.input.tap ('t');
+            capture.input.click (x, 450);
+            capture.input.type ("sq");
+            assert_true (capture.drawing.text_editing);
+            capture.input.move (x == 900 ? 1500 : 900, 550);
+            settle (100);
+            capture.input.type ("r");
+            assert_true (capture.drawing.text_editing);
+            capture.input.tap (Gdk.Key.Escape);
+            texts++;
+            assert_cmpint (capture.drawing.actions.size, CompareOperator.EQ, 1 + texts);
+            assert_cmpstr (((TextAction) capture.drawing.actions.last ()).text, CompareOperator.EQ, "sqr");
+        }
+        // A click on the other monitor also ends it
+        capture.input.tap ('t');
+        capture.input.click (900, 520);
+        capture.input.type ("sq");
+        capture.input.click (1500, 550);
+        assert_false (capture.drawing.text_editing);
+        assert_cmpint (capture.drawing.actions.size, CompareOperator.EQ, 4);
+
+        // The edges are drawn inside the rectangle, on both monitors
+        capture.key (Gdk.Key.c, Gdk.ModifierType.CONTROL_MASK);
+        assert_true (capture.closes ());
+        var copied = clipboard_image ();
+        assert_cmpint (copied.width, CompareOperator.EQ, 1200);
+        foreach (var x in new int[] { 1182, 1377 })
+            assert_false (similar (pixel (copied, x - 680, 150), screen_color (x, 250), 40));
+    }
+
+    private void test_one_of_two_monitors () {
+        for (var i = 0; i < 2; i++) {
+            var left = i * SCREEN_WIDTH;
+            var capture = new Capture ();
+            capture.input.move (left + 300, 300);
+            settle (100);
+            capture.windows[i].on_key (Gdk.Key.Return, 0, 0);
+            assert_true (capture.closes ());
+            assert_cmpint (clipboard_image ().width, CompareOperator.EQ, SCREEN_WIDTH);
+            same_pixels (clipboard_image (), left, 0);
+
+            capture = new Capture ();
+            capture.input.move (left + 300, 300);
+            settle (100);
+            capture.windows[i].on_key (Gdk.Key.a, 0, Gdk.ModifierType.CONTROL_MASK);
+            same_area (capture.selected (), left, 0, SCREEN_WIDTH, SCREEN_HEIGHT);
+            // An added picture goes to the middle of that monitor
+            Portal.set ("open", save_image ("red.png", plain (80, 80, RED)));
+            ((Gtk.Widget) capture.windows[i]).activate_action ("win.add-image", null);
+            assert_true (wait_until (() => capture.drawing.actions.size == 1));
+            var box = capture.drawing.actions[0].bounds ();
+            var unit = LoadedImage.compute_unit_scale (SCREEN_WIDTH, SCREEN_HEIGHT);
+            assert_cmpfloat_with_epsilon ((box.get_x () + box.get_width () / 2) * unit, left + SCREEN_WIDTH / 2, 3);
+            capture.drawing.deselect ();
+            capture.key (Gdk.Key.Escape);
+            assert_true (capture.closes ());
+        }
+    }
+
     private void add_capture_tests () {
         if (Gdk.Display.get_default ().get_monitors ().get_n_items () > 1) {
             add ("/capture/two-monitors", test_two_monitors);
+            add ("/capture/across-monitors", test_across_monitors);
+            add ("/capture/drawing-across-monitors", test_drawing_across_monitors);
+            add ("/capture/one-of-two-monitors", test_one_of_two_monitors);
+            add ("/capture/animations", test_with_animations);
             add ("/capture/cancelled", test_cancelled);
             add ("/capture/freed", test_windows_are_freed);
             return;

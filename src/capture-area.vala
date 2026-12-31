@@ -12,6 +12,9 @@ public class Gd.CaptureArea : CropOverlay {
     // The selection in image pixels, as shown next to it
     public string size_text { get; set; default = ""; }
 
+    // The monitor that shows the size
+    public Graphene.Rect label_bounds { get; set; default = Graphene.Rect.zero (); }
+
     private weak DrawingOverlay drawing;
 
     public CaptureArea (DrawingOverlay drawing) {
@@ -25,6 +28,7 @@ public class Gd.CaptureArea : CropOverlay {
         add_controller (press);
         notify["label-inside"].connect (queue_draw);
         notify["size-text"].connect (queue_draw);
+        notify["label-bounds"].connect (queue_draw);
     }
 
     // Clicks that this returns false for reach the drawing below
@@ -103,10 +107,12 @@ public class Gd.CaptureArea : CropOverlay {
     private Graphene.Rect label_box (Pango.Layout layout, bool inside) {
         int w, h;
         layout.get_pixel_size (out w, out h);
+        var view = label_bounds;
         var c = bounds ();
+        c.intersection (view, out c);
         var width = w + 2 * LABEL_PAD;
         var height = h + LABEL_PAD;
-        return Graphene.Rect ().init ((c.get_x () + LABEL_GAP).clamp (0, float.max (0, get_width () - width)),
+        return Graphene.Rect ().init ((c.get_x () + LABEL_GAP).clamp (view.get_x (), view.get_x () + float.max (0, view.get_width () - width)),
                                       inside ? c.get_y () + LABEL_GAP : c.get_y () - height - LABEL_GAP, width, height);
     }
 
@@ -118,7 +124,7 @@ public class Gd.CaptureArea : CropOverlay {
     private void snapshot_size (Gtk.Snapshot snapshot) {
         var layout = create_pango_layout (size_text);
         var box = label_box (layout, label_inside);
-        if (box.get_y () < 0)
+        if (box.get_y () < label_bounds.get_y ())
             box = label_box (layout, true);
         var rounded = Gsk.RoundedRect ();
         rounded.init_from_rect (box, 6);

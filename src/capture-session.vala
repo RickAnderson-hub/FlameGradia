@@ -31,6 +31,9 @@ public class Gd.CaptureSession : Object {
     public File? file { get; private set; }
     public Gdk.Texture? screenshot { get; private set; }
     public Gtk.Window anchor { get; private set; }
+    public CaptureCanvas canvas { get; private set; }
+    public CaptureTools tools { get; private set; }
+    // The window with the tools, once there is an area
     public CaptureWindow? selected { get; private set; }
     public bool busy { get; set; default = false; }
     // Hidden while the screenshot is taken, and shown again afterwards
@@ -38,6 +41,7 @@ public class Gd.CaptureSession : Object {
 
     private GenericArray<CaptureWindow> windows = new GenericArray<CaptureWindow> ();
     private Gdk.Rectangle bounds;
+    private CaptureWindow? pointed;
     private bool dismissed = false;
     private bool presented = false;
 
@@ -94,6 +98,7 @@ public class Gd.CaptureSession : Object {
     private bool load (File file) {
         try {
             screenshot = Gdk.Texture.from_file (file);
+            canvas.show_screenshot (screenshot);
             this.file = file;
             ready ();
             return true;
@@ -129,8 +134,17 @@ public class Gd.CaptureSession : Object {
                 bounds = monitor.geometry;
             else
                 bounds.union (monitor.geometry, out bounds);
-            windows.add (new FlameCaptureWindow (app, this, monitor));
         }
+        canvas = new CaptureCanvas (bounds.width, bounds.height);
+        tools = new CaptureTools (this);
+        for (var i = 0; i < monitors.get_n_items (); i++) {
+            var monitor = (Gdk.Monitor) monitors.get_item (i);
+            var g = monitor.geometry;
+            var window = new CaptureWindow (app, this, monitor, { g.x - bounds.x, g.y - bounds.y, g.width, g.height });
+            tools.add_actions_to (window);
+            windows.add (window);
+        }
+        point_at (windows[0]);
     }
 
     private void present () {
@@ -141,28 +155,57 @@ public class Gd.CaptureSession : Object {
         windows.foreach ((window) => window.present ());
     }
 
-    public Gdk.Texture picture_of (Gdk.Monitor monitor) {
-        var g = monitor.geometry;
-        if (g.equal (bounds))
-            return screenshot;
+    // The pixels of the screenshot that are on the monitor of a window
+    public Gdk.Rectangle pixels_of (CaptureWindow window) {
+        var p = window.place;
         var sx = (double) screenshot.width / bounds.width;
         var sy = (double) screenshot.height / bounds.height;
         // Rounding can put the end of a monitor just outside the screenshot
-        var x = ((int) Math.round ((g.x - bounds.x) * sx)).clamp (0, screenshot.width - 1);
-        var y = ((int) Math.round ((g.y - bounds.y) * sy)).clamp (0, screenshot.height - 1);
-        return ImageIO.crop (screenshot, x, y, ((int) Math.round (g.width * sx)).clamp (1, screenshot.width - x),
-                             ((int) Math.round (g.height * sy)).clamp (1, screenshot.height - y));
+        var x = ((int) Math.round (p.x * sx)).clamp (0, screenshot.width - 1);
+        var y = ((int) Math.round (p.y * sy)).clamp (0, screenshot.height - 1);
+        return { x, y, ((int) Math.round (p.width * sx)).clamp (1, screenshot.width - x),
+                 ((int) Math.round (p.height * sy)).clamp (1, screenshot.height - y) };
+    }
+
+    // The window with the largest part of an area, or the current one when none has more
+    public CaptureWindow window_of (Gdk.Rectangle area) {
+        var best = tools.window;
+        windows.foreach ((window) => {
+            if (shared_size (window.place, area) > shared_size (best.place, area))
+                best = window;
+        });
+        return best;
+    }
+
+    private static int64 shared_size (Gdk.Rectangle a, Gdk.Rectangle b) {
+        Gdk.Rectangle shared;
+        return a.intersect (b, out shared) ? (int64) shared.width * shared.height : 0;
+    }
+
+    // Puts the canvas under the pointer, and the tools too until there is an area to put them next to
+    public void point_at (CaptureWindow window) {
+        pointed = window;
+        if (!window.view.has_canvas && !tools.needs_canvas_in_place)
+            window.view.take_canvas ();
+        if (selected == null)
+            tools.move_to (window);
+    }
+
+    // Catches up with the pointer when it went to another monitor in the meantime
+    public void follow_pointer () {
+        Idle.add (() => {
+            if (pointed != null)
+                point_at (pointed);
+            return Source.REMOVE;
+        });
     }
 
     public void select (CaptureWindow window) {
         if (selected == window)
             return;
         selected = window;
-        window.load_canvas.begin ();
-        windows.foreach ((other) => {
-            if (other != window)
-                other.clear_selection ();
-        });
+        tools.move_to (window);
+        windows.foreach ((other) => other.hide_hint ());
     }
 
     public void cancel () {
@@ -194,13 +237,17 @@ public class Gd.CaptureSession : Object {
     private void hide () {
         anchor.minimize ();
         Timeout.add (HIDE_DELAY, () => {
+            tools.close ();
             windows.foreach ((window) => {
                 window.destroy ();
                 // The handlers inside refer back to the window, which would keep its image in memory
                 ((Object) window).dispose ();
             });
             windows.length = 0;
-            selected = null;
+            selected = pointed = null;
+            if (canvas.get_parent () != null)
+                canvas.unparent ();
+            ((Object) canvas).dispose ();
             anchor.destroy ();
             active = false;
             hidden_origin = null;

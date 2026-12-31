@@ -26,11 +26,16 @@ public class Gd.DrawingToolsGroup : Gtk.Box {
     // Must not wait for the widget to be shown, the sidebar can stay hidden during a capture
     public void connect_to (DrawingOverlay overlay, Gtk.Widget scroll_area, DrawingMode initial) {
         this.overlay = overlay;
-        var scroll = new Gtk.EventControllerScroll (Gtk.EventControllerScrollFlags.BOTH_AXES);
-        scroll.scroll.connect (on_scroll);
-        scroll_area.add_controller (scroll);
+        resize_from (scroll_area);
         overlay.selection_changed.connect (on_overlay_selected_changed);
         drawing_tools_grid.select_initial (initial);
+    }
+
+    // Scrolling on the widget changes the thickness
+    public void resize_from (Gtk.Widget widget) {
+        var scroll = new Gtk.EventControllerScroll (Gtk.EventControllerScrollFlags.BOTH_AXES);
+        scroll.scroll.connect (on_scroll);
+        widget.add_controller (scroll);
     }
 
     private ToolOption? active_tool_option () {

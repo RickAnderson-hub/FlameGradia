@@ -25,6 +25,8 @@ public class Gd.DrawingOverlay : Gtk.Widget {
     public double font_size { get; set; default = 22; }
     public bool text_editing { get; private set; }
     public bool lock_screenshot { get; set; default = false; }
+    // The part of this widget where new pictures go, or all of it when empty
+    public Graphene.Rect insert_bounds { get; set; default = Graphene.Rect.zero (); }
 
     public signal void selection_changed (ToolOption? options);
 
@@ -545,6 +547,11 @@ public class Gd.DrawingOverlay : Gtk.Widget {
         c.canvas_to_units (c.output_width, c.output_height, out right, out bottom);
         Graphene.Point top_left = { (float) left, (float) top };
         Graphene.Point bottom_right = { (float) right, (float) bottom };
+        var bounds = insert_bounds;
+        if (bounds.get_width () > 0) {
+            top_left = widget_to_units (bounds.get_x (), bounds.get_y ());
+            bottom_right = widget_to_units (bounds.get_x () + bounds.get_width (), bounds.get_y () + bounds.get_height ());
+        }
         var width = texture.width / c.unit_scale;
         var height = texture.height / c.unit_scale;
         var fit = double.min (1, 0.8 * double.min ((bottom_right.x - top_left.x) / width, (bottom_right.y - top_left.y) / height));

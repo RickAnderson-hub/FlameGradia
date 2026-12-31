@@ -22,7 +22,7 @@ Gradia had no overlay in its releases when I started. It has since added one, an
 
 ## What the overlay does
 
-You drag to select an area of the frozen screen, annotate it in place, and change the thickness with the mouse wheel. It also has:
+You drag to select an area of the frozen screen, also across several monitors, annotate it in place, and change the thickness with the mouse wheel. It also has:
 
 - **Buttons around the selection:** the tools sit in round buttons next to the area you selected, instead of in toolbars.
 - **Flameshot's controls:** right-click opens a color wheel, the arrow keys move or resize the selection, and the tool shortcuts follow Flameshot's.
@@ -105,7 +105,7 @@ The first time, GNOME needs your permission: click **Continue**, then **Allow**.
 | <kbd>Space</kbd> | Open or close the side panel |
 | <kbd>Ctrl</kbd>+<kbd>O</kbd> | Continue in the editor |
 | Arrow keys | Move the selection, or resize it with <kbd>Shift</kbd> |
-| <kbd>Ctrl</kbd>+<kbd>A</kbd> | Select the whole screen |
+| <kbd>Ctrl</kbd>+<kbd>A</kbd> | Select the whole monitor |
 | <kbd>Ctrl</kbd>+<kbd>Backspace</kbd> | Clear the selection |
 | <kbd>Esc</kbd> | Close the panel, then cancel |
 
