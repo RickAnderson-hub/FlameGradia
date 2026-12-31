@@ -7,8 +7,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: gradia\n"
-"Report-Msgid-Bugs-To: https://github.com/AlexanderVanhee/Gradia/issues\n"
-"POT-Creation-Date: 2026-12-30 19:24+0000\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2027-01-01 10:51+1300\n"
 "PO-Revision-Date: 2026-12-31 14:42-0300\n"
 "Last-Translator: Juliano de Souza Camargo <julianosc@pm.me>\n"
 "Language-Team: Brazilian Portuguese <https://br.gnome.org/traducao/>\n"
@@ -19,92 +19,81 @@ msgstr ""
 "X-Generator: Gtranslator 51.0\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: data/be.alexandervanhee.gradia.desktop.in.in:2
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:11
+#: data/io.github.rickanderson_hub.FlameGradia.desktop.in.in:2
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:11
 msgid "FlameGradia"
 msgstr "FlameGradia"
 
-#: data/be.alexandervanhee.gradia.desktop.in.in:3
+#: data/io.github.rickanderson_hub.FlameGradia.desktop.in.in:3
 msgid "Make your images ready for the world"
 msgstr "Prepare suas imagens para o mundo"
 
-#: data/be.alexandervanhee.gradia.desktop.in.in:11
+#: data/io.github.rickanderson_hub.FlameGradia.desktop.in.in:11
 msgid "Image;Gradient;Background;Screenshot;Edit;"
 msgstr "Imagem;Gradiente;Fundo;Captura de Tela; Editar;"
 
-#: data/be.alexandervanhee.gradia.desktop.in.in:17
+#: data/io.github.rickanderson_hub.FlameGradia.desktop.in.in:17
 msgid "New Window"
 msgstr "Nova janela"
 
-#: data/be.alexandervanhee.gradia.desktop.in.in:22
+#: data/io.github.rickanderson_hub.FlameGradia.desktop.in.in:22
 msgid "Take Screenshot"
 msgstr "Capturar a tela"
 
-#: data/be.alexandervanhee.gradia.desktop.in.in:27
+#: data/io.github.rickanderson_hub.FlameGradia.desktop.in.in:27
 msgid "Take Fullscreen Screenshot"
 msgstr "Capturar a Tela por inteiro"
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:12
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:12
 msgid "Annotate your screenshots"
 msgstr "Anote suas capturas de tela"
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:15
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:15
 msgid ""
-"FlameGradia helps you get your screenshots ready for sharing, whether quickly "
-"with friends or colleagues, or professionally with the entire world."
+"FlameGradia helps you get your screenshots ready for sharing, whether "
+"quickly with friends or colleagues, or professionally with the entire world."
 msgstr ""
-"FlameGradia ajuda você a preparar suas capturas de tela para compartilhar, seja "
-"rapidamente com amigos ou colegas, ou profissionalmente com o mundo inteiro."
+"FlameGradia ajuda você a preparar suas capturas de tela para compartilhar, "
+"seja rapidamente com amigos ou colegas, ou profissionalmente com o mundo "
+"inteiro."
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:16
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:16
+msgid ""
+"It started as a fork of Gradia and has a capture overlay modelled on "
+"Flameshot. It is not affiliated with either project."
+msgstr ""
+
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:17
 msgid "Key features:"
 msgstr "Principais características:"
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:18
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:19
 msgid "Ten annotation modes, including text, arrow, and censor"
 msgstr "10 modos de anotação, incluindo texto, seta e censura"
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:19
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:20
 msgid "Optional image and gradient backgrounds"
 msgstr "Imagens opcionais e fundos gradientes"
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:20
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:21
 msgid "Image settings like shadow, padding, and auto-balance"
 msgstr ""
 "Configurações de imagem como sombra, preenchimento e equilíbrio automático"
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:21
-msgid "Quick upload flow to easily share images via services like Imgur"
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:22
+#, fuzzy
+msgid "Quick upload flow to easily share images via services like GoFile"
 msgstr ""
 "Fluxo de upload rápido para compartilhar imagens facilmente por meio de "
 "serviços como o Imgur"
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:22
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:23
 msgid "Convert code snippets into clean high-resolution images"
 msgstr "Converta trechos de código em imagens nítidas de alta resolução"
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:26
-msgid "Alexander Vanhee"
-msgstr "Alexander Vanhee"
-
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:327
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:331
-msgid "Edited screenshot"
-msgstr "Captura de tela editada"
-
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:335
-msgid "Startup view"
-msgstr "Visão inicial"
-
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:339
-msgid "UI element showcase"
-msgstr "Demonstração de elementos da interface do usuário"
-
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:343
-#: src/image_generator_window.blp:5 src/source-image-generator.vala:113
-#: src/welcome_page.blp:42
-msgid "Source Snippets"
-msgstr "Trechos de código-fonte"
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:27
+msgid "Rick Anderson"
+msgstr ""
 
 #: src/app-constants.vala:26
 msgid "Red Flame"
@@ -186,19 +175,19 @@ msgstr "Quadrado"
 msgid "_Aspect Ratio"
 msgstr "_Proporção da tela"
 
-#: src/background-aspect-ratio-selector.vala:94
+#: src/background-aspect-ratio-selector.vala:87
 msgid "Custom Resolution"
 msgstr "Resolução personalizada"
 
-#: src/background-aspect-ratio-selector.vala:99
+#: src/background-aspect-ratio-selector.vala:92
 msgid "Width"
 msgstr "Largura"
 
-#: src/background-aspect-ratio-selector.vala:101
+#: src/background-aspect-ratio-selector.vala:94
 msgid "Height"
 msgstr "Altura"
 
-#: src/background-aspect-ratio-selector.vala:104
+#: src/background-aspect-ratio-selector.vala:97
 msgid "Set"
 msgstr "Definir"
 
@@ -218,65 +207,176 @@ msgstr "_Gradiente"
 msgid "_Image"
 msgstr "_Imagem"
 
-#: src/capture-session.vala:103 src/capture-window.vala:250
-#: src/image_sidebar.blp:24 src/shortcuts-dialog.blp:14
-msgid "Take a Screenshot"
-msgstr "Tire uma captura tela"
+#: src/capture-buttons.vala:11 src/provider_detail_page.blp:56
+#: src/shortcuts-dialog.blp:58 src/tool-config.vala:44
+msgid "Select"
+msgstr "Selecionar"
 
-#: src/capture-style-controls.vala:71
-msgid "Font"
-msgstr "Fonte"
+#: src/capture-buttons.vala:12 src/shortcuts-dialog.blp:63
+#: src/tool-config.vala:39
+msgid "Pen"
+msgstr "Caneta"
 
-#: src/capture-style-controls.vala:86
-msgid "Search Fonts"
-msgstr "Pesquisar fontes"
-
-#: src/capture-style-controls.vala:149 src/drawing_tools_group.blp:83
+#: src/capture-buttons.vala:13 src/drawing_tools_group.blp:83
+#: src/shortcuts-dialog.blp:78
 msgid "Line"
 msgstr "Linha"
 
-#: src/capture-style-controls.vala:149 src/drawing_tools_group.blp:84
+#: src/capture-buttons.vala:14 src/drawing_tools_group.blp:84
 #: src/shortcuts-dialog.blp:73 src/tool-config.vala:40
 msgid "Arrow"
 msgstr "Seta"
 
-#: src/capture-style-controls.vala:149 src/drawing_tools_group.blp:85
-msgid "Double Arrow"
-msgstr "Seta dupla"
+#: src/capture-buttons.vala:15 src/shortcuts-dialog.blp:83
+#: src/tool-config.vala:41
+msgid "Rectangle"
+msgstr "Retângulo"
 
-#: src/capture-window.vala:178
-msgid "Fill Color"
-msgstr "Cor de preenchimento"
+#: src/capture-buttons.vala:16 src/shortcuts-dialog.blp:88
+#: src/tool-config.vala:42
+msgid "Oval"
+msgstr "Oval"
 
-#: src/capture-window.vala:181
-msgid "Background Color"
-msgstr "Cor de fundo"
+#: src/capture-buttons.vala:17 src/shortcuts-dialog.blp:93
+#: src/tool-config.vala:45
+msgid "Smart Highlighter"
+msgstr "Marcador de texto inteligente"
 
-#: src/capture-window.vala:182
-msgid "Outline Color"
-msgstr "Cor do entorno"
+#: src/capture-buttons.vala:18 src/shortcuts-dialog.blp:68
+#: src/tool-config.vala:43
+msgid "Text"
+msgstr "Texto"
 
-#: src/capture-window.vala:241 src/image_stack.blp:299
-msgid "Clear All"
-msgstr "Limpar tudo"
+#: src/capture-buttons.vala:19 src/shortcuts-dialog.blp:103
+#: src/tool-config.vala:48
+msgid "Number"
+msgstr "Número"
 
-#: src/capture-window.vala:293
-msgid "Drag to select an area"
-msgstr "Arraste para selecionar uma área"
+#: src/capture-buttons.vala:20 src/shortcuts-dialog.blp:98
+#: src/tool-config.vala:46
+msgid "Censor"
+msgstr "Censurar"
 
-#: src/capture-window.vala:302 src/confirm_close_dialog.blp:12
-#: src/ocr_dialog.blp:100 src/ocr_dialog.blp:161 src/ocr-dialog.vala:209
-msgid "Copy"
-msgstr "Copiar"
+#: src/capture-buttons.vala:21 src/shortcuts-dialog.blp:108
+#: src/tool-config.vala:47
+msgid "Spotlight"
+msgstr "Holofote"
 
-#: src/capture-window.vala:310 src/confirm_close_dialog.blp:13
-msgid "Close"
-msgstr "Fechar"
-
-#: src/capture-window.vala:326 src/image_stack.blp:279
+#: src/capture-buttons.vala:22 src/image_stack.blp:279
 #: src/shortcuts-dialog.blp:43
 msgid "Undo"
 msgstr "Desfazer"
+
+#: src/capture-buttons.vala:23 src/image_stack.blp:289
+#: src/shortcuts-dialog.blp:48
+msgid "Redo"
+msgstr "Refazer"
+
+#: src/capture-buttons.vala:25 src/image_stack.blp:124 src/ocr_dialog.blp:5
+#: src/ocr_dialog.blp:12 src/ocr_dialog.blp:18 src/preferences_window.blp:151
+msgid "Text Extraction"
+msgstr "Extração de Texto"
+
+#: src/capture-buttons.vala:26 src/image_sidebar.blp:286
+#: src/shortcuts-dialog.blp:34
+msgid "Share Image"
+msgstr "Compartilhar imagem"
+
+#: src/capture-buttons.vala:27 src/image_sidebar.blp:265
+msgid "Save File"
+msgstr "Salvar arquivo"
+
+#: src/capture-buttons.vala:28 src/image_sidebar.blp:276
+msgid "Copy to Clipboard"
+msgstr "Copiar para a área de transferência"
+
+#: src/capture-buttons.vala:29 src/shortcuts-dialog.blp:132
+msgid "Continue in the Editor"
+msgstr ""
+
+#: src/capture-buttons.vala:30 src/confirm_close_dialog.blp:11
+#: src/dialogs.vala:77 src/preferences-window.vala:119
+#: src/shortcuts-dialog.blp:122 src/window.vala:494
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: src/capture-permission.vala:14 src/capture-permission.vala:26
+#, fuzzy
+msgid "Allow Screenshots"
+msgstr "Capturas de Tela"
+
+#: src/capture-permission.vala:20
+msgid "Continue"
+msgstr ""
+
+#: src/capture-permission.vala:27
+msgid ""
+"FlameGradia needs your permission to capture the screen. You only have to "
+"allow this once."
+msgstr ""
+
+#: src/capture-permission.vala:56
+msgid ""
+"The screenshot was not allowed. You can try again, or allow it for "
+"FlameGradia in the system settings."
+msgstr ""
+
+#: src/color-wheel.vala:14 src/quick-color-picker.vala:9 src/selectors.vala:19
+#: src/tool-layout.vala:17 src/tool-layout.vala:28 src/tool-layout.vala:77
+msgid "Red"
+msgstr "Vermelho"
+
+#: src/color-wheel.vala:15 src/selectors.vala:20
+msgid "Orange"
+msgstr "Laranja"
+
+#: src/color-wheel.vala:16 src/quick-color-picker.vala:12 src/selectors.vala:21
+#: src/tool-layout.vala:20 src/tool-layout.vala:31 src/tool-layout.vala:80
+msgid "Yellow"
+msgstr "Amarelo"
+
+#: src/color-wheel.vala:17 src/quick-color-picker.vala:10 src/selectors.vala:22
+#: src/tool-layout.vala:18 src/tool-layout.vala:29 src/tool-layout.vala:78
+msgid "Green"
+msgstr "Verde"
+
+#: src/color-wheel.vala:18
+msgid "Cyan"
+msgstr ""
+
+#: src/color-wheel.vala:19 src/quick-color-picker.vala:11 src/selectors.vala:23
+#: src/tool-layout.vala:19 src/tool-layout.vala:30 src/tool-layout.vala:79
+msgid "Blue"
+msgstr "Azul"
+
+#: src/color-wheel.vala:20 src/selectors.vala:24 src/tool-layout.vala:81
+msgid "Purple"
+msgstr "Roxo"
+
+#: src/color-wheel.vala:21
+msgid "Pink"
+msgstr ""
+
+#: src/color-wheel.vala:22 src/quick-color-picker.vala:13 src/selectors.vala:30
+#: src/tool-layout.vala:21 src/tool-layout.vala:33
+msgid "Black"
+msgstr "Preto"
+
+#: src/color-wheel.vala:23 src/quick-color-picker.vala:14 src/selectors.vala:29
+#: src/tool-layout.vala:22 src/tool-layout.vala:32 src/tool-layout.vala:82
+msgid "White"
+msgstr "Branco"
+
+#. A tooltip here would cover the colors around it
+#: src/color-wheel.vala:41 src/quick-color-picker.vala:141
+#: src/selectors.vala:44
+msgid "More Colors…"
+msgstr "Mais cores…"
+
+#: src/capture-session.vala:113 src/capture-window.vala:24
+#: src/image_sidebar.blp:24 src/shortcuts-dialog.blp:14
+msgid "Take a Screenshot"
+msgstr "Tire uma captura tela"
 
 #: src/confirm_close_dialog.blp:5
 msgid "Close FlameGradia?"
@@ -288,13 +388,63 @@ msgstr ""
 "Tem a certeza de que deseja sair? Todas as alterações não salvas serão "
 "perdidas."
 
-#: src/confirm_close_dialog.blp:11 src/dialogs.vala:72 src/window.vala:452
-msgid "Cancel"
-msgstr "Cancelar"
+#: src/confirm_close_dialog.blp:12 src/ocr_dialog.blp:100
+#: src/ocr_dialog.blp:161 src/ocr-dialog.vala:209
+msgid "Copy"
+msgstr "Copiar"
+
+#: src/confirm_close_dialog.blp:13
+msgid "Close"
+msgstr "Fechar"
 
 #: src/confirm_close_dialog.blp:20
 msgid "Don't Ask Again"
 msgstr "Não perguntar novamente"
+
+#: src/flame-capture-window.vala:68
+msgid ""
+"Drag to select an area\n"
+"Enter copies the whole screen, Esc cancels"
+msgstr ""
+
+#: src/flame-capture-window.vala:79
+msgid "Open Tool Settings"
+msgstr ""
+
+#: src/flame-capture-window.vala:79
+msgid "Space"
+msgstr ""
+
+#: src/flame-capture-window.vala:427 src/image-exporters.vala:138
+#: src/image-exporters.vala:228
+msgid "Failed to copy image to clipboard"
+msgstr "Falha ao copiar a imagem para a área de transferência"
+
+#: src/flame-capture-window.vala:437 src/loaded-image.vala:257
+msgid "Screenshot"
+msgstr "Captura de tela"
+
+#: src/flame-capture-window.vala:445 src/image-exporters.vala:104
+msgid "Unsupported image file extension"
+msgstr "Extensão de arquivo de imagem não suportada"
+
+#: src/flame-capture-window.vala:448 src/image-exporters.vala:106
+msgid "Export Failed"
+msgstr "Exportação falhou"
+
+#: src/flame-capture-window.vala:478 src/image-loaders.vala:67
+#: src/image_sidebar.blp:72
+msgid "Add Image"
+msgstr "Adicionar imagem"
+
+#: src/flame-capture-window.vala:481 src/image-loaders.vala:70
+msgid "Failed to add image"
+msgstr "Falha ao adicionar a imagem"
+
+#: src/flame-capture-window.vala:509 src/image-loaders.vala:35
+#, c-format
+msgid "Failed to load image: %s"
+msgstr "Falhou ao carregar a imagem: %s"
 
 #: src/custom_provider_page.blp:6
 msgid "Custom Provider"
@@ -304,7 +454,7 @@ msgstr "Provedor Personalizado"
 msgid "Save"
 msgstr "Salvar"
 
-#: src/custom_provider_page.blp:37 src/provider_detail_page.blp:105
+#: src/custom_provider_page.blp:37 src/provider_detail_page.blp:103
 msgid "Upload Command"
 msgstr "Comando para enviar"
 
@@ -317,52 +467,56 @@ msgstr ""
 "marcador para o caminho do arquivo."
 
 #: src/dialogs.vala:20
-msgid "Make your images ready for all"
-msgstr "Prepare suas imagens para todos"
+msgid "A Flameshot-style capture overlay, built on Gradia"
+msgstr ""
 
-#: src/dialogs.vala:30
+#: src/dialogs.vala:31
 msgid "translator-credits"
 msgstr ""
 "daniel rocha <rochadaniel@acad.ifma.edu.br>\n"
 "Juliano de Souza Camargo <julianosc@pm.me>"
 
-#: src/dialogs.vala:34
+#: src/dialogs.vala:35
+msgid "Based on"
+msgstr ""
+
+#: src/dialogs.vala:39
 msgid "Code and Design Borrowed from"
 msgstr "Código e design emprestados de"
 
-#: src/dialogs.vala:41
+#: src/dialogs.vala:46
 msgid "Image Sources"
 msgstr "Fontes de imagens"
 
-#: src/dialogs.vala:51
+#: src/dialogs.vala:56
 msgid "No screenshots to delete"
 msgstr "Não há capturas de tela para excluir"
 
-#: src/dialogs.vala:67
+#: src/dialogs.vala:72
 msgid "Trash Screenshot?"
 msgstr "Enviar captura de tela para a lixeira?"
 
-#: src/dialogs.vala:67
+#: src/dialogs.vala:72
 msgid "Trash Screenshots?"
 msgstr "Enviar capturas de tela para a lixeira?"
 
-#: src/dialogs.vala:68
+#: src/dialogs.vala:73
 msgid "Are you sure you want to trash the following file?"
 msgstr "Tem a certeza de que deseja excluir o seguinte arquivo?"
 
-#: src/dialogs.vala:68
+#: src/dialogs.vala:73
 msgid "Are you sure you want to trash the following files?"
 msgstr "Tem a certeza de que deseja excluir os seguintes arquivos?"
 
-#: src/dialogs.vala:73
+#: src/dialogs.vala:78
 msgid "Trash"
 msgstr "Lixeira"
 
-#: src/dialogs.vala:78
+#: src/dialogs.vala:83
 msgid "Screenshot moved to trash"
 msgstr "Captura de tela movida para a lixeira"
 
-#: src/dialogs.vala:78
+#: src/dialogs.vala:83
 msgid "Screenshots moved to trash"
 msgstr "Capturas de tela movidas para a lixeira"
 
@@ -373,6 +527,10 @@ msgstr "Ferramentas de anotação"
 #: src/drawing_tools_group.blp:67
 msgid "Fill"
 msgstr "Preencher"
+
+#: src/drawing_tools_group.blp:85
+msgid "Double Arrow"
+msgstr "Seta dupla"
 
 #: src/drawing_tools_group.blp:114
 msgid "Fill Color Picker"
@@ -459,81 +617,74 @@ msgstr "Você pode adicionar até cinco etapas"
 msgid "Add Step"
 msgstr "Adicionar etapa"
 
-#: src/image-exporters.vala:68
+#: src/image-exporters.vala:74
 msgid "Edit"
 msgstr "Editar"
 
-#: src/image-exporters.vala:87
-msgid "Save Image As"
-msgstr "Salvar imagem como"
-
-#: src/image-exporters.vala:109
+#: src/image-exporters.vala:100
 msgid "Image Saved"
 msgstr "Imagem salva"
 
-#: src/image-exporters.vala:109
+#: src/image-exporters.vala:100
 msgid "Show in Files"
 msgstr "Mostrar em Arquivos"
 
-#: src/image-exporters.vala:113
-msgid "Unsupported image file extension"
-msgstr "Extensão de arquivo de imagem não suportada"
+#: src/image-exporters.vala:114
+msgid "Save Image As"
+msgstr "Salvar imagem como"
 
-#: src/image-exporters.vala:115
-msgid "Export Failed"
-msgstr "Exportação falhou"
-
-#: src/image-exporters.vala:125 src/image-exporters.vala:226
+#: src/image-exporters.vala:135 src/image-exporters.vala:236
 msgid "Image Copied"
 msgstr "Imagem copiada"
 
-#: src/image-exporters.vala:128 src/image-exporters.vala:218
-msgid "Failed to copy image to clipboard"
-msgstr "Falha ao copiar a imagem para a área de transferência"
-
-#: src/image-exporters.vala:171
+#: src/image-exporters.vala:181
 msgid "Uploading…"
 msgstr "Enviando…"
 
-#: src/image-exporters.vala:184
+#: src/image-exporters.vala:194
 msgid "Custom command failed: "
 msgstr "O comando personalizado falhou: "
 
-#: src/image-exporters.vala:188
+#: src/image-exporters.vala:198
 msgid "Warning: "
 msgstr "Aviso: "
 
-#: src/image-exporters.vala:191
+#: src/image-exporters.vala:201
 msgid "No output from command"
 msgstr "Nenhuma saída do comando"
 
-#: src/image-exporters.vala:198
+#: src/image-exporters.vala:208
 msgid "Link generated successfully"
 msgstr "Link gerado com sucesso"
 
-#: src/image-exporters.vala:198 src/ocr_dialog.blp:151 src/ocr-dialog.vala:211
+#: src/image-exporters.vala:208 src/ocr_dialog.blp:151 src/ocr-dialog.vala:211
 msgid "Open Link"
 msgstr "Abrir link"
 
-#: src/image-exporters.vala:202
+#: src/image-exporters.vala:212
 msgid "Result copied to clipboard"
 msgstr "Resultado copiado para a área de transferência"
 
-#: src/image-exporters.vala:205
+#: src/image-exporters.vala:215
 msgid "Failed to run custom export command"
 msgstr "Falha ao executar o comando de exportação personalizado"
 
-#: src/image-exporters.vala:226
+#: src/image-exporters.vala:236
 msgid "You can now paste it from the clipboard."
 msgstr "Agora você pode colar o conteúdo da área de transferência."
 
-#: src/image-exporters.vala:257
+#: src/image-exporters.vala:267
 msgid "Close Operation Failed"
 msgstr "Falha na operação de fechamento"
 
-#: src/image-exporters.vala:257
+#: src/image-exporters.vala:267
 msgid "Failed to export image"
 msgstr "Falha ao exportar a imagem"
+
+#: src/image_generator_window.blp:5 src/source-image-generator.vala:113
+#: src/welcome_page.blp:42
+msgid "Source Snippets"
+msgstr "Trechos de código-fonte"
 
 #: src/image_generator_window.blp:35
 msgid "Language"
@@ -567,43 +718,26 @@ msgstr "Adicionar um número antes de cada nova linha de código"
 msgid "Export"
 msgstr "Exportar"
 
-#: src/image-loaders.vala:30
+#: src/image-loaders.vala:29
 msgid "Screenshot captured!"
 msgstr "Captura de tela feita!"
 
-#: src/image-loaders.vala:32
+#: src/image-loaders.vala:31
 msgid "Source snippet Generated!"
 msgstr "Trecho de código-fonte gerado!"
 
-#: src/image-loaders.vala:36
-#, c-format
-msgid "Failed to load image: %s"
-msgstr "Falhou ao carregar a imagem: %s"
-
-#: src/image-loaders.vala:49
+#: src/image-loaders.vala:48
 msgid "Image Files"
 msgstr "Arquivos de imagem"
 
-#: src/image-loaders.vala:59 src/image_sidebar.blp:17
+#: src/image-loaders.vala:58 src/image_sidebar.blp:17
 #: src/shortcuts-dialog.blp:9
 msgid "Open Image"
 msgstr "Abrir imagem"
 
-#: src/image-loaders.vala:68 src/image_sidebar.blp:60
-msgid "Add Image"
-msgstr "Adicionar imagem"
-
-#: src/image-loaders.vala:71
-msgid "Failed to add image"
-msgstr "Falha ao adicionar a imagem"
-
-#: src/image-loaders.vala:94
+#: src/image-loaders.vala:95
 msgid "Dropped Image"
 msgstr "Imagem arrastada"
-
-#: src/image-loaders.vala:146
-msgid "Screenshot cancelled"
-msgstr "Captura de tela cancelada"
 
 #: src/image_selector.blp:5
 msgid "Image Background"
@@ -630,89 +764,82 @@ msgid "Main Menu"
 msgstr "Menu principal"
 
 #: src/image_sidebar.blp:54
+msgid "Preview of the finished image"
+msgstr ""
+
+#: src/image_sidebar.blp:66
 msgid "Image Options"
 msgstr "Opções de imagem"
 
-#: src/image_sidebar.blp:69
+#: src/image_sidebar.blp:81
 msgid "_Corner Radius"
 msgstr "_Arredondamento de canto"
 
-#: src/image_sidebar.blp:107
+#: src/image_sidebar.blp:119
 msgid "_Shadow"
 msgstr "_Sombra"
 
-#: src/image_sidebar.blp:142
+#: src/image_sidebar.blp:154
 msgid "_Auto Balance"
 msgstr "_Balanceamento automático"
 
-#: src/image_sidebar.blp:149
+#: src/image_sidebar.blp:161
 msgid "Canvas Options"
 msgstr "Opções de tela"
 
-#: src/image_sidebar.blp:152
+#: src/image_sidebar.blp:164
 msgid "_Padding"
 msgstr "_Preenchimento"
 
-#: src/image_sidebar.blp:196
+#: src/image_sidebar.blp:208
 msgid "Current File"
 msgstr "Arquivo atual"
 
-#: src/image_sidebar.blp:199
+#: src/image_sidebar.blp:211
 msgid "Name"
 msgstr "Nome"
 
-#: src/image_sidebar.blp:200 src/image_sidebar.blp:210
-#: src/image_sidebar.blp:233
+#: src/image_sidebar.blp:212 src/image_sidebar.blp:222
+#: src/image_sidebar.blp:245
 msgid "N/A"
 msgstr "N/D"
 
-#: src/image_sidebar.blp:208
+#: src/image_sidebar.blp:220
 msgid "_Location"
 msgstr "_Localização"
 
-#: src/image_sidebar.blp:223
+#: src/image_sidebar.blp:235
 msgid "Open Folder"
 msgstr "Abrir pasta"
 
-#: src/image_sidebar.blp:232
+#: src/image_sidebar.blp:244
 msgid "Modified image size"
 msgstr "Tamanho da imagem modificado"
 
-#: src/image_sidebar.blp:253
-msgid "Save File"
-msgstr "Salvar arquivo"
-
-#: src/image_sidebar.blp:264
-msgid "Copy to Clipboard"
-msgstr "Copiar para a área de transferência"
-
-#: src/image_sidebar.blp:274 src/shortcuts-dialog.blp:34
-msgid "Share Image"
-msgstr "Compartilhar imagem"
-
-#: src/image_sidebar.blp:317
+#: src/image_sidebar.blp:329
 msgid "_Source Snippets"
 msgstr "_Trechos de código-fonte"
 
-#: src/image_sidebar.blp:322
+#: src/image_sidebar.blp:334
 msgid "_Delete Taken Screenshot(s)"
 msgstr "_Excluir capturas de tela tiradas"
 
-#: src/image_sidebar.blp:329 src/welcome_page.blp:115
+#: src/image_sidebar.blp:341 src/welcome_page.blp:115
 msgid "_Preferences"
 msgstr "_Preferências"
 
-#: src/image_sidebar.blp:334 src/welcome_page.blp:120
+#: src/image_sidebar.blp:346 src/welcome_page.blp:120
 msgid "_Keyboard Shortcuts"
 msgstr "A_talhos de teclado"
 
-#: src/image_sidebar.blp:339 src/welcome_page.blp:125
-msgid "D_onate to Gradia"
-msgstr "D_oar ao Gradia"
-
-#: src/image_sidebar.blp:344 src/welcome_page.blp:130
+#: src/image_sidebar.blp:351 src/welcome_page.blp:125
 msgid "_About FlameGradia"
 msgstr "_Sobre o FlameGradia"
+
+#: src/image-stack.vala:60
+#, fuzzy
+msgid "Scan Text and QR Codes"
+msgstr "Nenhum texto ou código QR encontrado"
 
 #: src/image_stack.blp:24
 msgid "Back"
@@ -725,11 +852,6 @@ msgstr "Abrir barra lateral"
 #: src/image_stack.blp:108
 msgid "Crop Image"
 msgstr "Cortar imagem"
-
-#: src/image_stack.blp:124 src/ocr_dialog.blp:5 src/ocr_dialog.blp:12
-#: src/ocr_dialog.blp:18 src/preferences_window.blp:143
-msgid "Text Extraction"
-msgstr "Extração de Texto"
 
 #: src/image_stack.blp:140 src/shortcuts-dialog.blp:53
 msgid "Erase Selected"
@@ -747,43 +869,39 @@ msgstr "Confirmar"
 msgid "Confirm Crop Selection"
 msgstr "Confirme a seleção do corte"
 
-#: src/image_stack.blp:229 src/shortcuts-dialog.blp:136
+#: src/image_stack.blp:229 src/shortcuts-dialog.blp:190
 msgid "Reset Zoom"
 msgstr "Redefinir ampliação"
 
-#: src/image_stack.blp:253 src/shortcuts-dialog.blp:131
+#: src/image_stack.blp:253 src/shortcuts-dialog.blp:185
 msgid "Zoom Out"
 msgstr "Reduzir"
 
-#: src/image_stack.blp:263 src/shortcuts-dialog.blp:126
+#: src/image_stack.blp:263 src/shortcuts-dialog.blp:180
 msgid "Zoom In"
 msgstr "Ampliar"
 
-#: src/image_stack.blp:289 src/shortcuts-dialog.blp:48
-msgid "Redo"
-msgstr "Refazer"
+#: src/image_stack.blp:299
+msgid "Clear All"
+msgstr "Limpar tudo"
 
-#: src/loaded-image.vala:234
+#: src/loaded-image.vala:241
 msgid "Clipboard Image"
 msgstr "Imagem da área de transferência"
 
-#: src/loaded-image.vala:236
+#: src/loaded-image.vala:243
 msgid "Screenshot From %Y-%m-%d %H-%M-%S"
 msgstr "Captura de tela de %d-%m-%Y %H-%M-%S"
 
-#: src/loaded-image.vala:238
+#: src/loaded-image.vala:245
 msgid "Snippet From %Y-%m-%d %H-%M-%S"
 msgstr "Trecho de %d-%m-%Y %H-%M-%S"
 
-#: src/loaded-image.vala:248
+#: src/loaded-image.vala:255
 msgid "From clipboard"
 msgstr "Da área de Transferência"
 
-#: src/loaded-image.vala:250
-msgid "Screenshot"
-msgstr "Captura de tela"
-
-#: src/loaded-image.vala:252
+#: src/loaded-image.vala:259
 msgid "Source"
 msgstr "Fonte"
 
@@ -895,11 +1013,11 @@ msgstr "Nenhum resultado encontrado"
 msgid "Try a different search term"
 msgstr "Tente um termo de pesquisa diferente"
 
-#: src/preferences_window.blp:7 src/shortcuts-dialog.blp:175
+#: src/preferences_window.blp:7 src/shortcuts-dialog.blp:229
 msgid "Preferences"
 msgstr "Preferências"
 
-#: src/preferences_window.blp:11 src/shortcuts-dialog.blp:162
+#: src/preferences_window.blp:11 src/shortcuts-dialog.blp:216
 msgid "General"
 msgstr "Geral"
 
@@ -913,138 +1031,162 @@ msgstr ""
 "Defina a combinação de teclas nas configurações do sistema, sob “Aplicativos”"
 
 #: src/preferences_window.blp:18
+msgid "_Print Screen Key"
+msgstr ""
+
+#: src/preferences_window.blp:19
+msgid "Open the capture overlay with Print Screen"
+msgstr ""
+
+#: src/preferences_window.blp:24
 msgid "Screens_hot"
 msgstr "Captura de _tela"
 
-#: src/preferences_window.blp:19
-msgid "Take a screenshot and open it in FlameGradia"
-msgstr "Tire uma captura de tela e abra-a no FlameGradia"
+#: src/preferences_window.blp:25
+msgid "Open the capture overlay with a global shortcut"
+msgstr ""
 
-#: src/preferences_window.blp:24
+#: src/preferences_window.blp:32
 msgid "Overla_y"
 msgstr "Sobrep_osição"
 
-#: src/preferences_window.blp:25
+#: src/preferences_window.blp:33
 msgid "Select and annotate an area directly on the screen"
 msgstr "Selecionar e anotar uma área diretamente na tela"
 
-#: src/preferences_window.blp:31
+#: src/preferences_window.blp:39
 msgid "Screenshots"
 msgstr "Capturas de Tela"
 
-#: src/preferences_window.blp:34
+#: src/preferences_window.blp:42
 msgid "_Recent Directory"
 msgstr "_Diretório recente"
 
-#: src/preferences_window.blp:36
+#: src/preferences_window.blp:44
 msgid "Used for home screen"
 msgstr "Usado pela tela inicial"
 
-#: src/preferences_window.blp:59
+#: src/preferences_window.blp:67
 msgid "_Save Format"
 msgstr "_Formato ao salvar"
 
-#: src/preferences_window.blp:61
+#: src/preferences_window.blp:69
 msgid "Default format for saved screenshots"
 msgstr "Formato padrão para capturas de tela salvas"
 
-#: src/preferences_window.blp:66
+#: src/preferences_window.blp:74
 msgid "Closing"
 msgstr "Fechando"
 
-#: src/preferences_window.blp:69
+#: src/preferences_window.blp:77
 msgid "_When Exiting"
 msgstr "_Ao sair"
 
-#: src/preferences_window.blp:74
+#: src/preferences_window.blp:82
 msgid "Ask for Confirmation"
 msgstr "Solicite por confirmação"
 
-#: src/preferences_window.blp:75
+#: src/preferences_window.blp:83 src/shortcuts-dialog.blp:117
 msgid "Copy and Close"
 msgstr "Copie e feche"
 
-#: src/preferences_window.blp:76
+#: src/preferences_window.blp:84
 msgid "Close Instantly"
 msgstr "Fecha instantaneamente"
 
-#: src/preferences_window.blp:82
+#: src/preferences_window.blp:90
 msgid "Close _After Copying"
 msgstr "Fechar após _copiar"
 
-#: src/preferences_window.blp:84
+#: src/preferences_window.blp:92
 msgid "Close the window once the image is copied"
 msgstr "Fechar a janela após a imagem ser copiada"
 
-#: src/preferences_window.blp:88
+#: src/preferences_window.blp:96
 msgid "_Overwrite Last Screenshot on Close"
 msgstr "_Sobrescrever a última captura de tela ao fechar"
 
-#: src/preferences_window.blp:90
+#: src/preferences_window.blp:98
 msgid "Replace it with the annotated version"
 msgstr "Substitua pela versão anotada"
 
-#: src/preferences_window.blp:91
+#: src/preferences_window.blp:99
 msgid "Replace last screenshot file with annotated version on close"
 msgstr ""
 "Substitua o último arquivo de captura de tela pela versão anotada ao fechar"
 
-#: src/preferences_window.blp:96
+#: src/preferences_window.blp:104
 msgid "_Trash Screenshots on Close"
 msgstr "_Mover para a lixeira a captura de tela ao fechar"
 
-#: src/preferences_window.blp:98
+#: src/preferences_window.blp:106
 msgid "Automatically move screenshots taken from within the app to trash"
 msgstr ""
 "Move automaticamente as capturas de tela feitas dentro do aplicativo para a "
 "lixeira"
 
-#: src/preferences_window.blp:99
+#: src/preferences_window.blp:107
 msgid "Trash screenshots on app close"
 msgstr "Enviar para a lixeira capturas de tela ao fechar o aplicativo"
 
-#: src/preferences_window.blp:105
+#: src/preferences_window.blp:113
 msgid "Image Upload Providers"
 msgstr "Provedores para enviar imagens"
 
-#: src/preferences_window.blp:106
+#: src/preferences_window.blp:114
 msgid "Connect to your favorite upload providers, or create a link yourself"
 msgstr ""
 "Conecte-se aos seus provedores de envio de imagens favoritos ou crie um link "
 "você mesmo"
 
-#: src/preferences_window.blp:109
+#: src/preferences_window.blp:117
 msgid "_Provider"
 msgstr "_Provedor"
 
-#: src/preferences_window.blp:120 src/preferences-window.vala:58
+#: src/preferences_window.blp:128 src/preferences-window.vala:88
 msgid "None Selected"
 msgstr "Nenhum selecionado"
 
-#: src/preferences_window.blp:134
+#: src/preferences_window.blp:142
 msgid "_Confirm on Upload"
 msgstr "_Confirmar o envio"
 
-#: src/preferences_window.blp:136 src/preferences_window.blp:137
+#: src/preferences_window.blp:144 src/preferences_window.blp:145
 msgid "Ask for confirmation before running the upload command"
 msgstr "Solicite confirmação antes de executar o comando de envio"
 
-#: src/preferences_window.blp:147
+#: src/preferences_window.blp:155
 msgid "_Language Models"
 msgstr "_Modelos de idioma"
 
-#: src/preferences_window.blp:149
+#: src/preferences_window.blp:157
 msgid "Download Models to improve per-language accuracy"
 msgstr "Baixe os modelos para melhorar a precisão por idioma"
 
-#: src/preferences-window.vala:109
+#: src/preferences-window.vala:114
+#, fuzzy
+msgid "Replace Print Screen Shortcut?"
+msgstr "_Atalho global para capturar a tela"
+
+#: src/preferences-window.vala:115
+#, c-format
+msgid ""
+"Print Screen is currently used by “%s”. Turning this switch off again brings "
+"that back."
+msgstr ""
+
+#: src/preferences-window.vala:120
+msgid "Replace"
+msgstr ""
+
+#: src/preferences-window.vala:157
 msgid "Take screenshots with a keyboard shortcut"
 msgstr "Tire uma captura de tela com um atalho de teclado"
 
-#: src/provider_detail_page.blp:56 src/shortcuts-dialog.blp:58
-#: src/tool-config.vala:44
-msgid "Select"
-msgstr "Selecionar"
+#: src/print-shortcut.vala:37
+#, fuzzy
+msgid "GNOME’s screenshot tool"
+msgstr "Não há capturas de tela para excluir"
 
 #: src/provider_detail_page.blp:63
 msgid "About"
@@ -1054,11 +1196,11 @@ msgstr "Sobre"
 msgid "Homepage"
 msgstr "Página inicial"
 
-#: src/provider_detail_page.blp:83
+#: src/provider_detail_page.blp:82
 msgid "Terms of Service"
 msgstr "Termos de serviço"
 
-#: src/provider_detail_page.blp:101
+#: src/provider_detail_page.blp:99
 msgid "Features"
 msgstr "Funcionalidades"
 
@@ -1066,19 +1208,7 @@ msgstr "Funcionalidades"
 msgid "Choose a Provider"
 msgstr "Escolha um provedor"
 
-#: src/provider_list_page.blp:12
-msgid "Loading"
-msgstr "Carregando"
-
-#: src/provider_list_page.blp:26
-msgid "Providers"
-msgstr "Provedores"
-
-#: src/provider_list_page.blp:38
-msgid "Failed to Load Providers"
-msgstr "Falhou ao carregar provedores"
-
-#: src/provider_list_page.blp:46
+#: src/provider_list_page.blp:14
 msgid ""
 "Select a third party image upload provider. These have their own terms and "
 "conditions."
@@ -1086,47 +1216,48 @@ msgstr ""
 "Selecione um serviço de envio de imagens de terceiro. Esses serviços possuem "
 "seus próprios termos e condições."
 
-#: src/provider-pages.vala:89
+#: src/provider-pages.vala:16
+msgid "Free file sharing without an account"
+msgstr ""
+
+#: src/provider-pages.vala:17
+msgid ""
+"GoFile is a file sharing service. Anyone with the link can see an uploaded "
+"image."
+msgstr ""
+
+#: src/provider-pages.vala:22
+msgid "No registration or account required"
+msgstr ""
+
+#: src/provider-pages.vala:23
+#, fuzzy
+msgid "Supports large files"
+msgstr "Extensão de arquivo de imagem não suportada"
+
+#: src/provider-pages.vala:26
+msgid "Files are kept for a limited time"
+msgstr ""
+
+#: src/provider-pages.vala:27
+msgid "The number of uploads is limited"
+msgstr ""
+
+#: src/provider-pages.vala:28
+msgid "May not be available in some countries"
+msgstr ""
+
+#: src/provider-pages.vala:71
 msgid "_Custom Provider"
 msgstr "_Provedor personalizado"
 
-#: src/provider-pages.vala:90
+#: src/provider-pages.vala:72
 msgid "Create your own custom upload command"
 msgstr "Crie seu próprio comando de envio personalizado"
 
-#: src/provider-pages.vala:197
+#: src/provider-pages.vala:159
 msgid "Custom"
 msgstr "Personalizar"
-
-#: src/quick-color-picker.vala:9 src/selectors.vala:19 src/tool-layout.vala:17
-#: src/tool-layout.vala:28 src/tool-layout.vala:77
-msgid "Red"
-msgstr "Vermelho"
-
-#: src/quick-color-picker.vala:10 src/selectors.vala:22 src/tool-layout.vala:18
-#: src/tool-layout.vala:29 src/tool-layout.vala:78
-msgid "Green"
-msgstr "Verde"
-
-#: src/quick-color-picker.vala:11 src/selectors.vala:23 src/tool-layout.vala:19
-#: src/tool-layout.vala:30 src/tool-layout.vala:79
-msgid "Blue"
-msgstr "Azul"
-
-#: src/quick-color-picker.vala:12 src/selectors.vala:21 src/tool-layout.vala:20
-#: src/tool-layout.vala:31 src/tool-layout.vala:80
-msgid "Yellow"
-msgstr "Amarelo"
-
-#: src/quick-color-picker.vala:13 src/selectors.vala:30 src/tool-layout.vala:21
-#: src/tool-layout.vala:33
-msgid "Black"
-msgstr "Preto"
-
-#: src/quick-color-picker.vala:14 src/selectors.vala:29 src/tool-layout.vala:22
-#: src/tool-layout.vala:32 src/tool-layout.vala:82
-msgid "White"
-msgstr "Branco"
 
 #: src/quick-color-picker.vala:17 src/selectors.vala:32 src/tool-layout.vala:34
 msgid "Transparent"
@@ -1135,10 +1266,6 @@ msgstr "Transparente"
 #: src/quick-color-picker.vala:22
 msgid "Choose Color"
 msgstr "Escolha a cor"
-
-#: src/quick-color-picker.vala:142 src/selectors.vala:44
-msgid "More Colors…"
-msgstr "Mais cores…"
 
 #: src/recent_picker.blp:27
 msgid "Screenshot Folder Not Found"
@@ -1151,14 +1278,6 @@ msgstr "Por favor, configure isso no menu Preferências"
 #: src/recent_picker.blp:40
 msgid "Open Preferences"
 msgstr "Abrir preferências"
-
-#: src/selectors.vala:20
-msgid "Orange"
-msgstr "Laranja"
-
-#: src/selectors.vala:24 src/tool-layout.vala:81
-msgid "Purple"
-msgstr "Roxo"
 
 #: src/selectors.vala:25
 msgid "Pastel Pink"
@@ -1200,83 +1319,84 @@ msgstr "Colar da area de transferência"
 msgid "Annotations"
 msgstr "Anotações"
 
-#: src/shortcuts-dialog.blp:63 src/tool-config.vala:39
-msgid "Pen"
-msgstr "Caneta"
+#: src/shortcuts-dialog.blp:114
+#, fuzzy
+msgid "Screen Capture"
+msgstr "Captura de tela feita!"
 
-#: src/shortcuts-dialog.blp:68 src/tool-config.vala:43
-msgid "Text"
-msgstr "Texto"
+#: src/shortcuts-dialog.blp:127
+msgid "Toggle Tool Settings"
+msgstr ""
 
-#: src/shortcuts-dialog.blp:78 src/tool-config.vala:41
-msgid "Rectangle"
-msgstr "Retângulo"
+#: src/shortcuts-dialog.blp:137
+#, fuzzy
+msgid "Select Whole Screen"
+msgstr "Excluir capturas de tela tiradas"
 
-#: src/shortcuts-dialog.blp:83 src/tool-config.vala:42
-msgid "Oval"
-msgstr "Oval"
+#: src/shortcuts-dialog.blp:142
+#, fuzzy
+msgid "Clear Selection"
+msgstr "Redefinir Seleção de Corte"
 
-#: src/shortcuts-dialog.blp:88 src/tool-config.vala:45
-msgid "Smart Highlighter"
-msgstr "Marcador de texto inteligente"
+#: src/shortcuts-dialog.blp:147
+#, fuzzy
+msgid "Move Selection"
+msgstr "Nenhum selecionado"
 
-#: src/shortcuts-dialog.blp:93 src/tool-config.vala:46
-msgid "Censor"
-msgstr "Censurar"
+#: src/shortcuts-dialog.blp:152
+#, fuzzy
+msgid "Resize Selection"
+msgstr "Redefinir Seleção de Corte"
 
-#: src/shortcuts-dialog.blp:98 src/tool-config.vala:48
-msgid "Number"
-msgstr "Número"
+#: src/shortcuts-dialog.blp:157
+msgid "Resize Selection Symmetrically"
+msgstr ""
 
-#: src/shortcuts-dialog.blp:103 src/tool-config.vala:47
-msgid "Spotlight"
-msgstr "Holofote"
-
-#: src/shortcuts-dialog.blp:109
+#: src/shortcuts-dialog.blp:163
 msgid "Cropping"
 msgstr "Corte"
 
-#: src/shortcuts-dialog.blp:112
+#: src/shortcuts-dialog.blp:166
 msgid "Toggle Crop Mode"
 msgstr "Alternar modo de corte"
 
-#: src/shortcuts-dialog.blp:117
+#: src/shortcuts-dialog.blp:171
 msgid "Reset Crop"
 msgstr "Redefinir corte"
 
-#: src/shortcuts-dialog.blp:123
+#: src/shortcuts-dialog.blp:177
 msgid "Zooming"
 msgstr "Ampliação"
 
-#: src/shortcuts-dialog.blp:141
+#: src/shortcuts-dialog.blp:195
 msgid "Pan Left"
 msgstr "Panorâmica para esquerda"
 
-#: src/shortcuts-dialog.blp:146
+#: src/shortcuts-dialog.blp:200
 msgid "Pan Right"
 msgstr "Panorâmica para direita"
 
-#: src/shortcuts-dialog.blp:151
+#: src/shortcuts-dialog.blp:205
 msgid "Pan Up"
 msgstr "Panorâmica para cima"
 
-#: src/shortcuts-dialog.blp:156
+#: src/shortcuts-dialog.blp:210
 msgid "Pan Down"
 msgstr "Panorâmica para baixo"
 
-#: src/shortcuts-dialog.blp:165
+#: src/shortcuts-dialog.blp:219
 msgid "Toggle Sidebar"
 msgstr "Alterna a barra lateral"
 
-#: src/shortcuts-dialog.blp:170
+#: src/shortcuts-dialog.blp:224
 msgid "Keyboard Shortcuts"
 msgstr "Atalhos de Teclado"
 
-#: src/shortcuts-dialog.blp:180
+#: src/shortcuts-dialog.blp:234
 msgid "Open Source Snippets"
 msgstr "Trechos de código aberto"
 
-#: src/shortcuts-dialog.blp:185
+#: src/shortcuts-dialog.blp:239
 msgid "Delete Taken Screenshots"
 msgstr "Excluir capturas de tela tiradas"
 
@@ -1332,28 +1452,76 @@ msgstr "Abrir imagem…"
 msgid "Drop Image Here"
 msgstr "Arraste uma imagem aqui"
 
-#: src/window.vala:435
+#: src/window.vala:477
 msgid "Select Provider"
 msgstr "Selecione provedor"
 
-#: src/window.vala:450
+#: src/window.vala:492
 msgid "Confirm Upload"
 msgstr "Confirmar envio"
 
-#: src/window.vala:451
+#: src/window.vala:493
 #, c-format
 msgid "Are you sure you want to upload this image to %s?"
 msgstr "Tem a certeza de que deseja enviar esta imagem para %s?"
 
-#: src/window.vala:453
+#: src/window.vala:495
 msgid "Upload"
 msgstr "Enviar"
 
+#~ msgid "Alexander Vanhee"
+#~ msgstr "Alexander Vanhee"
+
+#~ msgid "Edited screenshot"
+#~ msgstr "Captura de tela editada"
+
+#~ msgid "Startup view"
+#~ msgstr "Visão inicial"
+
+#~ msgid "UI element showcase"
+#~ msgstr "Demonstração de elementos da interface do usuário"
+
+#~ msgid "Font"
+#~ msgstr "Fonte"
+
+#~ msgid "Search Fonts"
+#~ msgstr "Pesquisar fontes"
+
+#~ msgid "Fill Color"
+#~ msgstr "Cor de preenchimento"
+
+#~ msgid "Background Color"
+#~ msgstr "Cor de fundo"
+
+#~ msgid "Outline Color"
+#~ msgstr "Cor do entorno"
+
+#~ msgid "Drag to select an area"
+#~ msgstr "Arraste para selecionar uma área"
+
+#~ msgid "Make your images ready for all"
+#~ msgstr "Prepare suas imagens para todos"
+
+#~ msgid "Screenshot cancelled"
+#~ msgstr "Captura de tela cancelada"
+
+#~ msgid "D_onate to Gradia"
+#~ msgstr "D_oar ao Gradia"
+
+#~ msgid "Take a screenshot and open it in FlameGradia"
+#~ msgstr "Tire uma captura de tela e abra-a no FlameGradia"
+
+#~ msgid "Loading"
+#~ msgstr "Carregando"
+
+#~ msgid "Providers"
+#~ msgstr "Provedores"
+
+#~ msgid "Failed to Load Providers"
+#~ msgstr "Falhou ao carregar provedores"
+
 #~ msgid "Generated Image"
 #~ msgstr "Imagem gerada"
-
-#~ msgid "_Global Screenshot Shortcut"
-#~ msgstr "_Atalho global para capturar a tela"
 
 #~ msgid "Border"
 #~ msgstr "Borda"
@@ -1372,9 +1540,6 @@ msgstr "Enviar"
 
 #~ msgid "Crop…"
 #~ msgstr "Cortar…"
-
-#~ msgid "Reset Crop Selection"
-#~ msgstr "Redefinir Seleção de Corte"
 
 #~ msgid "Error"
 #~ msgstr "Erro"

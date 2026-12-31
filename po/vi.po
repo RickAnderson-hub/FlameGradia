@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gradia\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-09-28 15:35+0200\n"
+"POT-Creation-Date: 2027-01-01 10:51+1300\n"
 "PO-Revision-Date: 2025-11-24 04:58+0700\n"
 "Last-Translator: Loc Huynh <huynhloc.contact@gmail.com>\n"
 "Language-Team: \n"
@@ -18,1173 +18,1693 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: Poedit 3.4.2\n"
 
-#: data/be.alexandervanhee.gradia.desktop.in.in:2
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:11
+#: data/io.github.rickanderson_hub.FlameGradia.desktop.in.in:2
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:11
 msgid "FlameGradia"
 msgstr "FlameGradia"
 
-#: data/be.alexandervanhee.gradia.desktop.in.in:3
+#: data/io.github.rickanderson_hub.FlameGradia.desktop.in.in:3
 msgid "Make your images ready for the world"
 msgstr "Chuẩn bị hình ảnh của bạn cho thế giới"
 
-#: data/be.alexandervanhee.gradia.desktop.in.in:10
+#: data/io.github.rickanderson_hub.FlameGradia.desktop.in.in:11
 msgid "Image;Gradient;Background;Screenshot;Edit;"
 msgstr "Image;Gradient;Background;Screenshot;Edit;"
 
-#: data/be.alexandervanhee.gradia.desktop.in.in:15
+#: data/io.github.rickanderson_hub.FlameGradia.desktop.in.in:17
 msgid "New Window"
 msgstr "Cửa Sổ Mới"
 
-#: data/be.alexandervanhee.gradia.desktop.in.in:20
+#: data/io.github.rickanderson_hub.FlameGradia.desktop.in.in:22
 msgid "Take Screenshot"
 msgstr "Chụp Ảnh Màn Hình"
 
-#: data/be.alexandervanhee.gradia.desktop.in.in:25
+#: data/io.github.rickanderson_hub.FlameGradia.desktop.in.in:27
 msgid "Take Fullscreen Screenshot"
 msgstr "Chụp Toàn Màn Hình"
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:12
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:12
 msgid "Annotate your screenshots"
 msgstr "Chú thích ảnh chụp màn hình của bạn"
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:15
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:15
 msgid ""
-"FlameGradia helps you get your screenshots ready for sharing, whether quickly with "
-"friends or colleagues, or professionally with the entire world."
+"FlameGradia helps you get your screenshots ready for sharing, whether "
+"quickly with friends or colleagues, or professionally with the entire world."
 msgstr ""
-"FlameGradia giúp bạn chuẩn bị ảnh chụp màn hình để chia sẻ, dù là nhanh chóng với bạn bè "
-"hoặc đồng nghiệp, hay chuyên nghiệp với cả thế giới."
+"FlameGradia giúp bạn chuẩn bị ảnh chụp màn hình để chia sẻ, dù là nhanh "
+"chóng với bạn bè hoặc đồng nghiệp, hay chuyên nghiệp với cả thế giới."
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:16
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:16
+msgid ""
+"It started as a fork of Gradia and has a capture overlay modelled on "
+"Flameshot. It is not affiliated with either project."
+msgstr ""
+
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:17
 msgid "Key features:"
 msgstr "Tính năng chính:"
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:18
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:19
 msgid "Ten annotation modes, including text, arrow, and censor"
 msgstr "Mười chế độ chú thích, bao gồm văn bản, mũi tên và che"
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:19
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:20
 msgid "Optional image and gradient backgrounds"
 msgstr "Nền hình ảnh và gradient tùy chọn"
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:20
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:21
 msgid "Image settings like shadow, padding, and auto-balance"
 msgstr "Cài đặt hình ảnh như bóng đổ, đệm và tự động cân bằng"
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:21
-msgid "Quick upload flow to easily share images via services like Imgur"
-msgstr "Quy trình tải lên nhanh để dễ dàng chia sẻ hình ảnh qua các dịch vụ như Imgur"
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:22
+#, fuzzy
+msgid "Quick upload flow to easily share images via services like GoFile"
+msgstr ""
+"Quy trình tải lên nhanh để dễ dàng chia sẻ hình ảnh qua các dịch vụ như Imgur"
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:22
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:23
 msgid "Convert code snippets into clean high-resolution images"
 msgstr "Chuyển đổi đoạn mã thành hình ảnh độ phân giải cao sạch đẹp"
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:26
-msgid "Alexander Vanhee"
-msgstr "Alexander Vanhee"
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:27
+msgid "Rick Anderson"
+msgstr ""
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:266
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:270
-msgid "Edited screenshot"
-msgstr "Ảnh chụp màn hình đã chỉnh sửa"
+#: src/app-constants.vala:26
+msgid "Red Flame"
+msgstr ""
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:274
-msgid "Startup view"
-msgstr "Giao diện khởi động"
+#: src/app-constants.vala:27
+#, fuzzy
+msgid "Sunset Orange"
+msgstr "Cam"
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:278
-msgid "UI element showcase"
-msgstr "Giới thiệu các thành phần giao diện"
+#: src/app-constants.vala:28
+msgid "Golden Hour"
+msgstr ""
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:282
-#: data/ui/image_generator_window.blp:5 data/ui/image_sidebar.blp:224
-#: data/ui/welcome_page.blp:79 gradia/ui/image_creation/source_image_generator.py:397
-msgid "Source Snippets"
-msgstr "Source Snippets"
+#: src/app-constants.vala:29
+msgid "Mint Fresh"
+msgstr ""
 
-#: data/ui/background_selector.blp:15
-msgid "None"
-msgstr "Không"
+#: src/app-constants.vala:30
+msgid "Ocean Breeze"
+msgstr ""
 
-#: data/ui/background_selector.blp:20
-msgid "Solid"
-msgstr "Đặc"
+#: src/app-constants.vala:31
+#, fuzzy
+msgid "Purple Dream"
+msgstr "Tím"
 
-#: data/ui/background_selector.blp:25
-msgid "Gradient"
-msgstr "Gradient"
-
-#: data/ui/background_selector.blp:30
-msgid "Image"
-msgstr "Hình Ảnh"
-
-#: data/ui/confirm_close_dialog.blp:5
-msgid "Close FlameGradia?"
-msgstr "Đóng FlameGradia?"
-
-#: data/ui/confirm_close_dialog.blp:6
-msgid "Are you sure you want to exit? All unsaved changes will be lost."
-msgstr "Bạn có chắc chắn muốn thoát? Tất cả các thay đổi chưa lưu sẽ bị mất."
-
-#: data/ui/confirm_close_dialog.blp:11
-#: gradia/ui/dialog/delete_screenshots_dialog.py:54 gradia/ui/image_exporters.py:149
-#: gradia/ui/window.py:479
-msgid "Cancel"
-msgstr "Hủy"
-
-#: data/ui/confirm_close_dialog.blp:12 data/ui/ocr_dialog.blp:83
-msgid "Copy"
-msgstr "Sao Chép"
-
-#: data/ui/confirm_close_dialog.blp:13
-msgid "Close"
-msgstr "Đóng"
-
-#: data/ui/confirm_close_dialog.blp:20
-msgid "Don't Ask Again"
-msgstr "Không Hỏi Lại"
-
-#: data/ui/drawing_tools_group.blp:7
-msgid "Annotation Tools"
-msgstr "Công Cụ Chú Thích"
-
-#: data/ui/drawing_tools_group.blp:60 data/ui/drawing_tools_group.blp:75
-msgid "Fill"
-msgstr "Tô"
-
-#: data/ui/drawing_tools_group.blp:82
-msgid "Border"
-msgstr "Viền"
-
-#: data/ui/drawing_tools_group.blp:98
-msgid "Fill Color Picker"
-msgstr "Chọn Màu Tô"
-
-#: data/ui/drawing_tools_group.blp:105
-msgid "Outline Color Picker"
-msgstr "Chọn Màu Viền"
-
-#: data/ui/gradient_step_dialog.blp:7
-msgid "Edit Gradient Steps"
-msgstr "Chỉnh Sửa Bước Gradient"
-
-#: data/ui/gradient_step_dialog.blp:35
-msgid "Gradient Steps"
-msgstr "Bước Gradient"
-
-#: data/ui/gradient_step_dialog.blp:36
-msgid "You can add up to five steps"
-msgstr "Bạn có thể thêm tối đa năm bước"
-
-#: data/ui/gradient_step_dialog.blp:39
-msgid "Add Step"
-msgstr "Thêm Bước"
-
-#: data/ui/image_generator_window.blp:29
-msgid "Language"
-msgstr "Ngôn Ngữ"
-
-#: data/ui/image_generator_window.blp:39
-msgid "Style"
-msgstr "Kiểu"
-
-#: data/ui/image_generator_window.blp:54
-msgid "Default"
-msgstr "Mặc Định"
-
-#: data/ui/image_generator_window.blp:69
-msgid "Window Frame"
-msgstr "Khung Cửa Sổ"
-
-#: data/ui/image_generator_window.blp:74
-msgid "Add a window frame around the code"
-msgstr "Thêm khung cửa sổ xung quanh mã"
-
-#: data/ui/image_generator_window.blp:81
-msgid "Line Numbers"
-msgstr "Số Dòng"
-
-#: data/ui/image_generator_window.blp:86
-msgid "Add a number before each new line of code"
-msgstr "Thêm số trước mỗi dòng mã mới"
-
-#: data/ui/image_generator_window.blp:113
-msgid "Export"
-msgstr "Xuất"
-
-#: data/ui/image_sidebar.blp:17 data/ui/welcome_page.blp:60
-msgid "Open Image…"
-msgstr "Mở Hình Ảnh…"
-
-#: data/ui/image_sidebar.blp:24 data/ui/welcome_page.blp:49
-msgid "Take a Screenshot…"
-msgstr "Chụp Ảnh Màn Hình…"
-
-#: data/ui/image_sidebar.blp:31 data/ui/welcome_page.blp:24
-msgid "Main Menu"
-msgstr "Menu Chính"
-
-#: data/ui/image_sidebar.blp:52
-msgid "Image Options"
-msgstr "Tùy Chọn Hình Ảnh"
-
-#: data/ui/image_sidebar.blp:55
-msgid "Padding"
-msgstr "Đệm"
-
-#: data/ui/image_sidebar.blp:67
-msgid "Corner Radius"
-msgstr "Bán Kính Góc"
-
-#: data/ui/image_sidebar.blp:83
-msgid "Shadow"
+#: src/app-constants.vala:32
+#, fuzzy
+msgid "Meadow"
 msgstr "Bóng Đổ"
 
-#: data/ui/image_sidebar.blp:103
-msgid "Auto Balance"
-msgstr "Tự Động Cân Bằng"
-
-#: data/ui/image_sidebar.blp:108
-msgid "Rotation"
-msgstr "Xoay"
-
-#: data/ui/image_sidebar.blp:117
-msgid "Rotate Anticlockwise"
-msgstr "Xoay Ngược Chiều Kim Đồng Hồ"
-
-#: data/ui/image_sidebar.blp:125
-msgid "Rotate Clockwise"
-msgstr "Xoay Theo Chiều Kim Đồng Hồ"
-
-#: data/ui/image_sidebar.blp:136
-msgid "Current File"
-msgstr "Tệp Hiện Tại"
-
-#: data/ui/image_sidebar.blp:139
-msgid "Name"
-msgstr "Tên"
-
-#: data/ui/image_sidebar.blp:140 data/ui/image_sidebar.blp:146
-#: data/ui/image_sidebar.blp:165
-msgid "N/A"
-msgstr "Không Có"
-
-#: data/ui/image_sidebar.blp:145
-msgid "Location"
-msgstr "Vị Trí"
-
-#: data/ui/image_sidebar.blp:156
-msgid "Open Folder"
-msgstr "Mở Thư Mục"
-
-#: data/ui/image_sidebar.blp:164
-msgid "Modified image size"
-msgstr "Kích Thước Hình Ảnh Đã Sửa"
-
-#: data/ui/image_sidebar.blp:183
-msgid "Save As…"
-msgstr "Lưu Dưới Dạng…"
-
-#: data/ui/image_sidebar.blp:194
-msgid "Copy to Clipboard"
-msgstr "Sao Chép vào Bộ Nhớ Tạm"
-
-#: data/ui/image_sidebar.blp:204 gradia/ui/ui_parts.py:103
-msgid "Share Image"
-msgstr "Chia Sẻ Hình Ảnh"
-
-#: data/ui/image_sidebar.blp:228
-msgid "Delete Taken Screenshot(s)"
-msgstr "Xóa Ảnh Chụp Màn Hình Đã Chụp"
-
-#: data/ui/image_sidebar.blp:235 data/ui/preferences_window.blp:6
-#: data/ui/welcome_page.blp:85 gradia/ui/ui_parts.py:131
-msgid "Preferences"
-msgstr "Tùy Chọn"
-
-#: data/ui/image_sidebar.blp:239 data/ui/welcome_page.blp:89 gradia/ui/ui_parts.py:130
-msgid "Keyboard Shortcuts"
-msgstr "Phím Tắt"
-
-#: data/ui/image_sidebar.blp:243 data/ui/welcome_page.blp:93
-msgid "About FlameGradia"
-msgstr "Giới Thiệu FlameGradia"
-
-#: data/ui/image_stack.blp:8 data/ui/welcome_page.blp:15
-msgid "Drop Image Here"
-msgstr "Thả Hình Ảnh Vào Đây"
-
-#: data/ui/image_stack.blp:79
-msgid "Open Sidebar"
-msgstr "Mở Thanh Bên"
-
-#: data/ui/image_stack.blp:92
-msgid "Crop…"
-msgstr "Cắt…"
-
-#: data/ui/image_stack.blp:105 data/ui/ocr_dialog.blp:5 data/ui/ocr_dialog.blp:15
-#: data/ui/preferences_window.blp:91
-msgid "Text Extraction"
-msgstr "Trích Xuất Văn Bản"
-
-#: data/ui/image_stack.blp:118 gradia/ui/ui_parts.py:108
-msgid "Erase Selected"
-msgstr "Xóa Đã Chọn"
-
-#: data/ui/image_stack.blp:136
-msgid "Reset Crop Selection"
-msgstr "Đặt Lại Vùng Cắt"
-
-#: data/ui/image_stack.blp:165
-msgid "Confirm"
-msgstr "Xác Nhận"
-
-#: data/ui/image_stack.blp:166
-msgid "Confirm Crop Selection"
-msgstr "Xác Nhận Vùng Cắt"
-
-#: data/ui/image_stack.blp:205 gradia/ui/ui_parts.py:127
-msgid "Reset Zoom"
-msgstr "Đặt Lại Thu Phóng"
-
-#: data/ui/image_stack.blp:229 gradia/ui/ui_parts.py:126
-msgid "Zoom Out"
-msgstr "Thu Nhỏ"
-
-#: data/ui/image_stack.blp:239 gradia/ui/ui_parts.py:125
-msgid "Zoom In"
-msgstr "Phóng To"
-
-#: data/ui/image_stack.blp:255 gradia/ui/ui_parts.py:106
-msgid "Undo"
-msgstr "Hoàn Tác"
-
-#: data/ui/image_stack.blp:265 gradia/ui/ui_parts.py:107
-msgid "Redo"
-msgstr "Làm Lại"
-
-#: data/ui/image_stack.blp:275
-msgid "Clear All"
-msgstr "Xóa Tất Cả"
-
-#: data/ui/ocr_dialog.blp:16
-msgid "Crop image to adjust OCR area"
-msgstr "Cắt hình ảnh để điều chỉnh vùng OCR"
-
-#: data/ui/ocr_dialog.blp:22
-msgid "Select Language"
-msgstr "Chọn Ngôn Ngữ"
-
-#: data/ui/ocr_dialog.blp:52
-msgid "No Text Found"
-msgstr "Không Tìm Thấy Văn Bản"
-
-#: data/ui/ocr_dialog.blp:53
-msgid "Please make a new selection"
-msgstr "Vui lòng chọn lại"
-
-#: data/ui/preferences/custom_provider_page.blp:6
-#: gradia/ui/preferences/provider_selection_window.py:132
-#: gradia/ui/provider_selection_window.py:133
-msgid "Custom Provider"
-msgstr "Nhà Cung Cấp Tùy Chỉnh"
-
-#: data/ui/preferences/custom_provider_page.blp:13 gradia/ui/image_exporters.py:148
-msgid "Save"
-msgstr "Lưu"
-
-#: data/ui/preferences/custom_provider_page.blp:36
-#: data/ui/preferences/provider_detail_page.blp:105
-msgid "Upload Command"
-msgstr "Lệnh Tải Lên"
-
-#: data/ui/preferences/custom_provider_page.blp:37
-msgid ""
-"Enter a custom command to upload files. Use $1 as a placeholder for the file path."
+#: src/app-constants.vala:33
+msgid "Peach Sorbet"
 msgstr ""
-"Nhập lệnh tùy chỉnh để tải lên tệp. Sử dụng $1 làm giá trị thay thế cho đường dẫn "
-"tệp."
 
-#: data/ui/preferences/ocr_model_page.blp:5 data/ui/preferences/ocr_model_page.blp:28
-#: data/ui/preferences_window.blp:93
-msgid "Language Models"
-msgstr "Mô Hình Ngôn Ngữ"
+#: src/app-constants.vala:34
+msgid "Lagoon"
+msgstr ""
 
-#: data/ui/preferences/ocr_model_page.blp:29
-msgid "Using the correct language model can improve OCR accuracy."
-msgstr "Sử dụng mô hình ngôn ngữ chính xác có thể cải thiện độ chính xác OCR."
+#: src/app-constants.vala:35
+msgid "Berry"
+msgstr ""
 
-#: data/ui/preferences/provider_detail_page.blp:56
-#: gradia/overlay/drawing_actions.py:54 gradia/ui/ui_parts.py:109
+#: src/app-constants.vala:36
+msgid "Candy"
+msgstr ""
+
+#: src/app-constants.vala:37
+#, fuzzy
+msgid "Ember"
+msgstr "Số"
+
+#: src/app-constants.vala:43
+msgid "PNG Image (*.png)"
+msgstr "Hình Ảnh PNG (*.png)"
+
+#: src/app-constants.vala:44
+msgid "JPEG Image (*.jpg)"
+msgstr "Hình Ảnh JPEG (*.jpg)"
+
+#: src/app-constants.vala:45
+msgid "WebP Image (*.webp)"
+msgstr "Hình Ảnh WebP (*.webp)"
+
+#: src/application.vala:16
+#, fuzzy
+msgid "Edited Image From %Y-%m-%d %H-%M-%S"
+msgstr "Ảnh Chụp Màn Hình Đã Chỉnh Sửa Từ %Y-%m-%d %H-%M-%S"
+
+#: src/aspect-ratio-button.vala:6
+msgid "Aspect Ratio"
+msgstr "Tỉ Lệ Khổ Hình"
+
+#: src/aspect-ratio-button.vala:18
+msgid "Free"
+msgstr "Tự Do"
+
+#: src/aspect-ratio-button.vala:19
+msgid "Square"
+msgstr "Vuông"
+
+#: src/background-aspect-ratio-selector.vala:30
+#, fuzzy
+msgid "_Aspect Ratio"
+msgstr "Tỉ Lệ Khổ Hình"
+
+#: src/background-aspect-ratio-selector.vala:87
+#, fuzzy
+msgid "Custom Resolution"
+msgstr "Tỉ Lệ Tùy Chỉnh"
+
+#: src/background-aspect-ratio-selector.vala:92
+msgid "Width"
+msgstr "Chiều Rộng"
+
+#: src/background-aspect-ratio-selector.vala:94
+msgid "Height"
+msgstr "Chiều Cao"
+
+#: src/background-aspect-ratio-selector.vala:97
+msgid "Set"
+msgstr "Đặt"
+
+#: src/background_selector.blp:20
+#, fuzzy
+msgid "_None"
+msgstr "Không"
+
+#: src/background_selector.blp:27
+#, fuzzy
+msgid "_Solid"
+msgstr "Đặc"
+
+#: src/background_selector.blp:34
+#, fuzzy
+msgid "_Gradient"
+msgstr "Gradient"
+
+#: src/background_selector.blp:41
+#, fuzzy
+msgid "_Image"
+msgstr "Hình Ảnh"
+
+#: src/capture-buttons.vala:11 src/provider_detail_page.blp:56
+#: src/shortcuts-dialog.blp:58 src/tool-config.vala:44
 msgid "Select"
 msgstr "Chọn"
 
-#: data/ui/preferences/provider_detail_page.blp:63
+#: src/capture-buttons.vala:12 src/shortcuts-dialog.blp:63
+#: src/tool-config.vala:39
+msgid "Pen"
+msgstr "Bút"
+
+#: src/capture-buttons.vala:13 src/drawing_tools_group.blp:83
+#: src/shortcuts-dialog.blp:78
+msgid "Line"
+msgstr "Đường Thẳng"
+
+#: src/capture-buttons.vala:14 src/drawing_tools_group.blp:84
+#: src/shortcuts-dialog.blp:73 src/tool-config.vala:40
+msgid "Arrow"
+msgstr "Mũi Tên"
+
+#: src/capture-buttons.vala:15 src/shortcuts-dialog.blp:83
+#: src/tool-config.vala:41
+msgid "Rectangle"
+msgstr "Hình Chữ Nhật"
+
+#: src/capture-buttons.vala:16 src/shortcuts-dialog.blp:88
+#: src/tool-config.vala:42
+msgid "Oval"
+msgstr "Hình Bầu Dục"
+
+#: src/capture-buttons.vala:17 src/shortcuts-dialog.blp:93
+#: src/tool-config.vala:45
+#, fuzzy
+msgid "Smart Highlighter"
+msgstr "Highlighter"
+
+#: src/capture-buttons.vala:18 src/shortcuts-dialog.blp:68
+#: src/tool-config.vala:43
+msgid "Text"
+msgstr "Văn Bản"
+
+#: src/capture-buttons.vala:19 src/shortcuts-dialog.blp:103
+#: src/tool-config.vala:48
+msgid "Number"
+msgstr "Số"
+
+#: src/capture-buttons.vala:20 src/shortcuts-dialog.blp:98
+#: src/tool-config.vala:46
+msgid "Censor"
+msgstr "Che"
+
+#: src/capture-buttons.vala:21 src/shortcuts-dialog.blp:108
+#: src/tool-config.vala:47
+msgid "Spotlight"
+msgstr ""
+
+#: src/capture-buttons.vala:22 src/image_stack.blp:279
+#: src/shortcuts-dialog.blp:43
+msgid "Undo"
+msgstr "Hoàn Tác"
+
+#: src/capture-buttons.vala:23 src/image_stack.blp:289
+#: src/shortcuts-dialog.blp:48
+msgid "Redo"
+msgstr "Làm Lại"
+
+#: src/capture-buttons.vala:25 src/image_stack.blp:124 src/ocr_dialog.blp:5
+#: src/ocr_dialog.blp:12 src/ocr_dialog.blp:18 src/preferences_window.blp:151
+msgid "Text Extraction"
+msgstr "Trích Xuất Văn Bản"
+
+#: src/capture-buttons.vala:26 src/image_sidebar.blp:286
+#: src/shortcuts-dialog.blp:34
+msgid "Share Image"
+msgstr "Chia Sẻ Hình Ảnh"
+
+#: src/capture-buttons.vala:27 src/image_sidebar.blp:265
+#, fuzzy
+msgid "Save File"
+msgstr "Lưu vào Tệp"
+
+#: src/capture-buttons.vala:28 src/image_sidebar.blp:276
+msgid "Copy to Clipboard"
+msgstr "Sao Chép vào Bộ Nhớ Tạm"
+
+#: src/capture-buttons.vala:29 src/shortcuts-dialog.blp:132
+msgid "Continue in the Editor"
+msgstr ""
+
+#: src/capture-buttons.vala:30 src/confirm_close_dialog.blp:11
+#: src/dialogs.vala:77 src/preferences-window.vala:119
+#: src/shortcuts-dialog.blp:122 src/window.vala:494
+msgid "Cancel"
+msgstr "Hủy"
+
+#: src/capture-permission.vala:14 src/capture-permission.vala:26
+#, fuzzy
+msgid "Allow Screenshots"
+msgstr "Ảnh Chụp Màn Hình"
+
+#: src/capture-permission.vala:20
+msgid "Continue"
+msgstr ""
+
+#: src/capture-permission.vala:27
+msgid ""
+"FlameGradia needs your permission to capture the screen. You only have to "
+"allow this once."
+msgstr ""
+
+#: src/capture-permission.vala:56
+msgid ""
+"The screenshot was not allowed. You can try again, or allow it for "
+"FlameGradia in the system settings."
+msgstr ""
+
+#: src/color-wheel.vala:14 src/quick-color-picker.vala:9 src/selectors.vala:19
+#: src/tool-layout.vala:17 src/tool-layout.vala:28 src/tool-layout.vala:77
+msgid "Red"
+msgstr "Đỏ"
+
+#: src/color-wheel.vala:15 src/selectors.vala:20
+msgid "Orange"
+msgstr "Cam"
+
+#: src/color-wheel.vala:16 src/quick-color-picker.vala:12 src/selectors.vala:21
+#: src/tool-layout.vala:20 src/tool-layout.vala:31 src/tool-layout.vala:80
+msgid "Yellow"
+msgstr "Vàng"
+
+#: src/color-wheel.vala:17 src/quick-color-picker.vala:10 src/selectors.vala:22
+#: src/tool-layout.vala:18 src/tool-layout.vala:29 src/tool-layout.vala:78
+msgid "Green"
+msgstr "Xanh Lá"
+
+#: src/color-wheel.vala:18
+msgid "Cyan"
+msgstr ""
+
+#: src/color-wheel.vala:19 src/quick-color-picker.vala:11 src/selectors.vala:23
+#: src/tool-layout.vala:19 src/tool-layout.vala:30 src/tool-layout.vala:79
+msgid "Blue"
+msgstr "Xanh Dương"
+
+#: src/color-wheel.vala:20 src/selectors.vala:24 src/tool-layout.vala:81
+msgid "Purple"
+msgstr "Tím"
+
+#: src/color-wheel.vala:21
+msgid "Pink"
+msgstr ""
+
+#: src/color-wheel.vala:22 src/quick-color-picker.vala:13 src/selectors.vala:30
+#: src/tool-layout.vala:21 src/tool-layout.vala:33
+msgid "Black"
+msgstr "Đen"
+
+#: src/color-wheel.vala:23 src/quick-color-picker.vala:14 src/selectors.vala:29
+#: src/tool-layout.vala:22 src/tool-layout.vala:32 src/tool-layout.vala:82
+msgid "White"
+msgstr "Trắng"
+
+#. A tooltip here would cover the colors around it
+#: src/color-wheel.vala:41 src/quick-color-picker.vala:141
+#: src/selectors.vala:44
+msgid "More Colors…"
+msgstr "Thêm Màu…"
+
+#: src/capture-session.vala:113 src/capture-window.vala:24
+#: src/image_sidebar.blp:24 src/shortcuts-dialog.blp:14
+#, fuzzy
+msgid "Take a Screenshot"
+msgstr "Chụp Ảnh Màn Hình"
+
+#: src/confirm_close_dialog.blp:5
+msgid "Close FlameGradia?"
+msgstr "Đóng FlameGradia?"
+
+#: src/confirm_close_dialog.blp:6
+msgid "Are you sure you want to exit? All unsaved changes will be lost."
+msgstr "Bạn có chắc chắn muốn thoát? Tất cả các thay đổi chưa lưu sẽ bị mất."
+
+#: src/confirm_close_dialog.blp:12 src/ocr_dialog.blp:100
+#: src/ocr_dialog.blp:161 src/ocr-dialog.vala:209
+msgid "Copy"
+msgstr "Sao Chép"
+
+#: src/confirm_close_dialog.blp:13
+msgid "Close"
+msgstr "Đóng"
+
+#: src/confirm_close_dialog.blp:20
+msgid "Don't Ask Again"
+msgstr "Không Hỏi Lại"
+
+#: src/flame-capture-window.vala:68
+msgid ""
+"Drag to select an area\n"
+"Enter copies the whole screen, Esc cancels"
+msgstr ""
+
+#: src/flame-capture-window.vala:79
+msgid "Open Tool Settings"
+msgstr ""
+
+#: src/flame-capture-window.vala:79
+msgid "Space"
+msgstr ""
+
+#: src/flame-capture-window.vala:427 src/image-exporters.vala:138
+#: src/image-exporters.vala:228
+msgid "Failed to copy image to clipboard"
+msgstr "Không thể sao chép hình ảnh vào clipboard"
+
+#: src/flame-capture-window.vala:437 src/loaded-image.vala:257
+#, fuzzy
+msgid "Screenshot"
+msgstr "Ảnh Chụp Màn Hình"
+
+#: src/flame-capture-window.vala:445 src/image-exporters.vala:104
+msgid "Unsupported image file extension"
+msgstr "Phần mở rộng tệp hình ảnh không được hỗ trợ"
+
+#: src/flame-capture-window.vala:448 src/image-exporters.vala:106
+msgid "Export Failed"
+msgstr "Xuất Thất Bại"
+
+#: src/flame-capture-window.vala:478 src/image-loaders.vala:67
+#: src/image_sidebar.blp:72
+#, fuzzy
+msgid "Add Image"
+msgstr "Hình Ảnh"
+
+#: src/flame-capture-window.vala:481 src/image-loaders.vala:70
+#, fuzzy
+msgid "Failed to add image"
+msgstr "Không thể xuất hình ảnh"
+
+#: src/flame-capture-window.vala:509 src/image-loaders.vala:35
+#, fuzzy, c-format
+msgid "Failed to load image: %s"
+msgstr "Không thể tải hình ảnh từ URL."
+
+#: src/custom_provider_page.blp:6
+msgid "Custom Provider"
+msgstr "Nhà Cung Cấp Tùy Chỉnh"
+
+#: src/custom_provider_page.blp:13
+msgid "Save"
+msgstr "Lưu"
+
+#: src/custom_provider_page.blp:37 src/provider_detail_page.blp:103
+msgid "Upload Command"
+msgstr "Lệnh Tải Lên"
+
+#: src/custom_provider_page.blp:38
+msgid ""
+"Enter a custom command to upload files. Use $1 as a placeholder for the file "
+"path."
+msgstr ""
+"Nhập lệnh tùy chỉnh để tải lên tệp. Sử dụng $1 làm giá trị thay thế cho "
+"đường dẫn tệp."
+
+#: src/dialogs.vala:20
+msgid "A Flameshot-style capture overlay, built on Gradia"
+msgstr ""
+
+#: src/dialogs.vala:31
+msgid "translator-credits"
+msgstr "Loc Huynh <huynhloc.contact@gmail.com>"
+
+#: src/dialogs.vala:35
+msgid "Based on"
+msgstr ""
+
+#: src/dialogs.vala:39
+msgid "Code and Design Borrowed from"
+msgstr "Mã và Thiết Kế Mượn Từ"
+
+#: src/dialogs.vala:46
+msgid "Image Sources"
+msgstr "Nguồn Hình Ảnh"
+
+#: src/dialogs.vala:56
+msgid "No screenshots to delete"
+msgstr "Không có ảnh chụp màn hình nào để xóa"
+
+#: src/dialogs.vala:72
+msgid "Trash Screenshot?"
+msgstr "Xóa Ảnh Chụp Màn Hình?"
+
+#: src/dialogs.vala:72
+msgid "Trash Screenshots?"
+msgstr "Xóa Các Ảnh Chụp Màn Hình?"
+
+#: src/dialogs.vala:73
+msgid "Are you sure you want to trash the following file?"
+msgstr "Bạn có chắc chắn muốn xóa tệp sau không?"
+
+#: src/dialogs.vala:73
+msgid "Are you sure you want to trash the following files?"
+msgstr "Bạn có chắc chắn muốn xóa các tệp sau không?"
+
+#: src/dialogs.vala:78
+msgid "Trash"
+msgstr "Xóa"
+
+#: src/dialogs.vala:83
+msgid "Screenshot moved to trash"
+msgstr "Đã chuyển ảnh chụp màn hình vào thùng rác"
+
+#: src/dialogs.vala:83
+msgid "Screenshots moved to trash"
+msgstr "Đã chuyển các ảnh chụp màn hình vào thùng rác"
+
+#: src/drawing_tools_group.blp:7
+msgid "Annotation Tools"
+msgstr "Công Cụ Chú Thích"
+
+#: src/drawing_tools_group.blp:67
+msgid "Fill"
+msgstr "Tô"
+
+#: src/drawing_tools_group.blp:85
+msgid "Double Arrow"
+msgstr ""
+
+#: src/drawing_tools_group.blp:114
+msgid "Fill Color Picker"
+msgstr "Chọn Màu Tô"
+
+#: src/drawing_tools_group.blp:121
+msgid "Outline Color Picker"
+msgstr "Chọn Màu Viền"
+
+#: src/gradia-daemon.c:78
+#, fuzzy
+msgid "Take an Interactive Screenshot"
+msgstr "Chụp Màn Hình Tương Tác"
+
+#: src/gradia-daemon.c:80
+#, fuzzy
+msgid "Take a Full Screen Screenshot"
+msgstr "Chụp Toàn Màn Hình"
+
+#: src/gradia-daemon.c:84
+#, fuzzy
+msgid "Annotate the Screen"
+msgstr "Chú thích ảnh chụp màn hình của bạn"
+
+#: src/gradient-editor.vala:259
+#, c-format
+msgid "Color %d of %d"
+msgstr ""
+
+#: src/gradient_selector.blp:6
+msgid "Gradient Background"
+msgstr "Nền Gradient"
+
+#: src/gradient_selector.blp:11
+msgid "Open Step Dialog"
+msgstr "Mở Hộp Thoại Bước"
+
+#: src/gradient_selector.blp:14
+#, fuzzy
+msgid "Gradient Presets"
+msgstr "Mẫu Gradient Có Sẵn…"
+
+#: src/gradient_selector.blp:34 src/gradient_selector.blp:88
+msgid "Angle"
+msgstr ""
+
+#: src/gradient_selector.blp:54
+msgid "Linear"
+msgstr "Tuyến Tính"
+
+#: src/gradient_selector.blp:60
+msgid "Radial"
+msgstr "Hình Tỏa"
+
+#: src/gradient_selector.blp:66
+msgid "Conic"
+msgstr "Hình Nón"
+
+#: src/gradient_selector.blp:72
+msgid "Mesh"
+msgstr ""
+
+#: src/gradient_selector.blp:113
+msgid "Remove Selected Color Step"
+msgstr "Xóa Bước Màu Đã Chọn"
+
+#: src/gradient_selector.blp:127
+#, fuzzy
+msgid "Gradient Colors"
+msgstr "Gradient"
+
+#: src/gradient_selector.blp:139 src/selectors.vala:122
+#, fuzzy
+msgid "Edit Mesh Gradient"
+msgstr "Chỉnh Sửa Bước Gradient"
+
+#: src/gradient_step_dialog.blp:8
+msgid "Edit Gradient Steps"
+msgstr "Chỉnh Sửa Bước Gradient"
+
+#: src/gradient_step_dialog.blp:45
+msgid "Gradient Steps"
+msgstr "Bước Gradient"
+
+#: src/gradient_step_dialog.blp:46
+msgid "You can add up to five steps"
+msgstr "Bạn có thể thêm tối đa năm bước"
+
+#: src/gradient_step_dialog.blp:50
+msgid "Add Step"
+msgstr "Thêm Bước"
+
+#: src/image-exporters.vala:74
+msgid "Edit"
+msgstr "Chỉnh Sửa"
+
+#: src/image-exporters.vala:100
+msgid "Image Saved"
+msgstr "Đã Lưu Hình Ảnh"
+
+#: src/image-exporters.vala:100
+msgid "Show in Files"
+msgstr ""
+
+#: src/image-exporters.vala:114
+msgid "Save Image As"
+msgstr "Lưu Hình Ảnh Dưới Dạng"
+
+#: src/image-exporters.vala:135 src/image-exporters.vala:236
+msgid "Image Copied"
+msgstr "Đã Sao Chép Hình Ảnh"
+
+#: src/image-exporters.vala:181
+#, fuzzy
+msgid "Uploading…"
+msgstr "Tải Lên"
+
+#: src/image-exporters.vala:194
+msgid "Custom command failed: "
+msgstr "Lệnh tùy chỉnh thất bại: "
+
+#: src/image-exporters.vala:198
+msgid "Warning: "
+msgstr "Cảnh Báo: "
+
+#: src/image-exporters.vala:201
+msgid "No output from command"
+msgstr "Không có kết quả từ lệnh"
+
+#: src/image-exporters.vala:208
+msgid "Link generated successfully"
+msgstr "Tạo liên kết thành công"
+
+#: src/image-exporters.vala:208 src/ocr_dialog.blp:151 src/ocr-dialog.vala:211
+msgid "Open Link"
+msgstr "Mở Liên Kết"
+
+#: src/image-exporters.vala:212
+msgid "Result copied to clipboard"
+msgstr "Đã sao chép kết quả vào bộ nhớ tạm"
+
+#: src/image-exporters.vala:215
+msgid "Failed to run custom export command"
+msgstr "Không thể chạy lệnh xuất tùy chỉnh"
+
+#: src/image-exporters.vala:236
+msgid "You can now paste it from the clipboard."
+msgstr "Bây giờ bạn có thể dán từ bộ nhớ tạm."
+
+#: src/image-exporters.vala:267
+msgid "Close Operation Failed"
+msgstr "Thao Tác Đóng Thất Bại"
+
+#: src/image-exporters.vala:267
+msgid "Failed to export image"
+msgstr "Không thể xuất hình ảnh"
+
+#: src/image_generator_window.blp:5 src/source-image-generator.vala:113
+#: src/welcome_page.blp:42
+msgid "Source Snippets"
+msgstr "Source Snippets"
+
+#: src/image_generator_window.blp:35
+msgid "Language"
+msgstr "Ngôn Ngữ"
+
+#: src/image_generator_window.blp:50
+msgid "Style"
+msgstr "Kiểu"
+
+#: src/image_generator_window.blp:72
+msgid "Default"
+msgstr "Mặc Định"
+
+#: src/image_generator_window.blp:93
+msgid "Window Frame"
+msgstr "Khung Cửa Sổ"
+
+#: src/image_generator_window.blp:99
+msgid "Add a window frame around the code"
+msgstr "Thêm khung cửa sổ xung quanh mã"
+
+#: src/image_generator_window.blp:108
+msgid "Line Numbers"
+msgstr "Số Dòng"
+
+#: src/image_generator_window.blp:114
+msgid "Add a number before each new line of code"
+msgstr "Thêm số trước mỗi dòng mã mới"
+
+#: src/image_generator_window.blp:145
+msgid "Export"
+msgstr "Xuất"
+
+#: src/image-loaders.vala:29
+msgid "Screenshot captured!"
+msgstr "Đã chụp màn hình!"
+
+#: src/image-loaders.vala:31
+msgid "Source snippet Generated!"
+msgstr "Đã Tạo source snippet!"
+
+#: src/image-loaders.vala:48
+msgid "Image Files"
+msgstr "Tệp Hình Ảnh"
+
+#: src/image-loaders.vala:58 src/image_sidebar.blp:17
+#: src/shortcuts-dialog.blp:9
+msgid "Open Image"
+msgstr "Mở Hình Ảnh"
+
+#: src/image-loaders.vala:95
+#, fuzzy
+msgid "Dropped Image"
+msgstr "Thả Hình Ảnh Vào Đây"
+
+#: src/image_selector.blp:5
+msgid "Image Background"
+msgstr "Nền Hình Ảnh"
+
+#: src/image_selector.blp:9
+#, fuzzy
+msgid "Image Presets"
+msgstr "Mẫu Hình Ảnh Có Sẵn…"
+
+#: src/image_selector.blp:13
+msgid "Select Image"
+msgstr "Chọn Hình Ảnh"
+
+#: src/image_selector.blp:42
+msgid "Select an Image"
+msgstr "Chọn một Hình Ảnh"
+
+#: src/image_selector.blp:47
+msgid "Supported Image Formats"
+msgstr "Định Dạng Hình Ảnh Được Hỗ Trợ"
+
+#: src/image_sidebar.blp:31 src/welcome_page.blp:34
+msgid "Main Menu"
+msgstr "Menu Chính"
+
+#: src/image_sidebar.blp:54
+msgid "Preview of the finished image"
+msgstr ""
+
+#: src/image_sidebar.blp:66
+msgid "Image Options"
+msgstr "Tùy Chọn Hình Ảnh"
+
+#: src/image_sidebar.blp:81
+#, fuzzy
+msgid "_Corner Radius"
+msgstr "Bán Kính Góc"
+
+#: src/image_sidebar.blp:119
+#, fuzzy
+msgid "_Shadow"
+msgstr "Bóng Đổ"
+
+#: src/image_sidebar.blp:154
+#, fuzzy
+msgid "_Auto Balance"
+msgstr "Tự Động Cân Bằng"
+
+#: src/image_sidebar.blp:161
+#, fuzzy
+msgid "Canvas Options"
+msgstr "Tùy Chọn Lưu"
+
+#: src/image_sidebar.blp:164
+#, fuzzy
+msgid "_Padding"
+msgstr "Đệm"
+
+#: src/image_sidebar.blp:208
+msgid "Current File"
+msgstr "Tệp Hiện Tại"
+
+#: src/image_sidebar.blp:211
+msgid "Name"
+msgstr "Tên"
+
+#: src/image_sidebar.blp:212 src/image_sidebar.blp:222
+#: src/image_sidebar.blp:245
+msgid "N/A"
+msgstr "Không Có"
+
+#: src/image_sidebar.blp:220
+#, fuzzy
+msgid "_Location"
+msgstr "Vị Trí"
+
+#: src/image_sidebar.blp:235
+msgid "Open Folder"
+msgstr "Mở Thư Mục"
+
+#: src/image_sidebar.blp:244
+msgid "Modified image size"
+msgstr "Kích Thước Hình Ảnh Đã Sửa"
+
+#: src/image_sidebar.blp:329
+#, fuzzy
+msgid "_Source Snippets"
+msgstr "Source Snippets"
+
+#: src/image_sidebar.blp:334
+#, fuzzy
+msgid "_Delete Taken Screenshot(s)"
+msgstr "Xóa Ảnh Chụp Màn Hình Đã Chụp"
+
+#: src/image_sidebar.blp:341 src/welcome_page.blp:115
+#, fuzzy
+msgid "_Preferences"
+msgstr "Tùy Chọn"
+
+#: src/image_sidebar.blp:346 src/welcome_page.blp:120
+#, fuzzy
+msgid "_Keyboard Shortcuts"
+msgstr "Phím Tắt"
+
+#: src/image_sidebar.blp:351 src/welcome_page.blp:125
+#, fuzzy
+msgid "_About FlameGradia"
+msgstr "Giới Thiệu FlameGradia"
+
+#: src/image-stack.vala:60
+msgid "Scan Text and QR Codes"
+msgstr ""
+
+#: src/image_stack.blp:24
+msgid "Back"
+msgstr ""
+
+#: src/image_stack.blp:92
+msgid "Open Sidebar"
+msgstr "Mở Thanh Bên"
+
+#: src/image_stack.blp:108
+#, fuzzy
+msgid "Crop Image"
+msgstr "Thả Hình Ảnh Vào Đây"
+
+#: src/image_stack.blp:140 src/shortcuts-dialog.blp:53
+msgid "Erase Selected"
+msgstr "Xóa Đã Chọn"
+
+#: src/image_stack.blp:158
+#, fuzzy
+msgid "Disable Crop"
+msgstr "Đặt Lại Cắt"
+
+#: src/image_stack.blp:187
+msgid "Confirm"
+msgstr "Xác Nhận"
+
+#: src/image_stack.blp:188
+msgid "Confirm Crop Selection"
+msgstr "Xác Nhận Vùng Cắt"
+
+#: src/image_stack.blp:229 src/shortcuts-dialog.blp:190
+msgid "Reset Zoom"
+msgstr "Đặt Lại Thu Phóng"
+
+#: src/image_stack.blp:253 src/shortcuts-dialog.blp:185
+msgid "Zoom Out"
+msgstr "Thu Nhỏ"
+
+#: src/image_stack.blp:263 src/shortcuts-dialog.blp:180
+msgid "Zoom In"
+msgstr "Phóng To"
+
+#: src/image_stack.blp:299
+msgid "Clear All"
+msgstr "Xóa Tất Cả"
+
+#: src/loaded-image.vala:241
+#, fuzzy
+msgid "Clipboard Image"
+msgstr "Chia Sẻ Hình Ảnh"
+
+#: src/loaded-image.vala:243
+#, fuzzy
+msgid "Screenshot From %Y-%m-%d %H-%M-%S"
+msgstr "Ảnh Chụp Màn Hình Đã Chỉnh Sửa Từ %Y-%m-%d %H-%M-%S"
+
+#: src/loaded-image.vala:245
+#, fuzzy
+msgid "Snippet From %Y-%m-%d %H-%M-%S"
+msgstr "Source Snippet từ %Y-%m-%d %H-%M-%S"
+
+#: src/loaded-image.vala:255
+#, fuzzy
+msgid "From clipboard"
+msgstr "Dán Từ Bộ Nhớ Tạm"
+
+#: src/loaded-image.vala:259
+#, fuzzy
+msgid "Source"
+msgstr "Nguồn Hình Ảnh"
+
+#: src/mesh-gradient-dialog.vala:264
+#, fuzzy
+msgid "Mesh Gradient"
+msgstr "Gradient"
+
+#: src/mesh-gradient-dialog.vala:289
+msgid "Remove Point"
+msgstr ""
+
+#: src/mesh-gradient-dialog.vala:295
+#, fuzzy
+msgid "Point Color"
+msgstr "Chọn Màu"
+
+#: src/mesh-gradient-dialog.vala:306
+msgid "Grain"
+msgstr ""
+
+#: src/mesh-gradient-dialog.vala:310
+msgid ""
+"Click to add a point, drag to move it and press Delete to remove it. Up to "
+"eight points."
+msgstr ""
+
+#: src/ocr_dialog.blp:19
+msgid "Crop image to adjust OCR area"
+msgstr "Cắt hình ảnh để điều chỉnh vùng OCR"
+
+#: src/ocr_dialog.blp:24
+msgid "Select Language"
+msgstr "Chọn Ngôn Ngữ"
+
+#: src/ocr_dialog.blp:54
+msgid "No Text Found"
+msgstr "Không Tìm Thấy Văn Bản"
+
+#: src/ocr_dialog.blp:55
+msgid "Please make a new selection"
+msgstr "Vui lòng chọn lại"
+
+#: src/ocr_dialog.blp:64
+#, fuzzy
+msgid "Text Extraction Failed"
+msgstr "Trích Xuất Văn Bản"
+
+#: src/ocr_dialog.blp:116
+msgid "Scan QR"
+msgstr ""
+
+#: src/ocr_dialog.blp:135 src/ocr-dialog.vala:194
+msgid "QR Code"
+msgid_plural "QR Codes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/ocr-dialog.vala:40
+#, fuzzy
+msgid "OCR Language Models"
+msgstr "Mô Hình Ngôn Ngữ"
+
+#: src/ocr-dialog.vala:72
+msgid "Delete Model"
+msgstr ""
+
+#: src/ocr-dialog.vala:72
+msgid "Download Model"
+msgstr ""
+
+#: src/ocr-dialog.vala:81
+#, fuzzy, c-format
+msgid "Downloaded '%s' Successfully"
+msgstr "Tạo liên kết thành công"
+
+#: src/ocr-dialog.vala:84
+#, fuzzy, c-format
+msgid "Failed to Download '%s'"
+msgstr "Không thể tải ảnh chụp màn hình"
+
+#: src/ocr-dialog.vala:149
+#, fuzzy
+msgid "No Text or QR Codes Found"
+msgstr "Không Tìm Thấy Văn Bản"
+
+#: src/ocr-dialog.vala:249
+msgid "Copied!"
+msgstr "Đã Sao Chép!"
+
+#: src/ocr_model_page.blp:5
+msgid "Language Models"
+msgstr "Mô Hình Ngôn Ngữ"
+
+#: src/ocr_model_page.blp:21
+#, fuzzy
+msgid "Search languages…"
+msgstr "Chọn Ngôn Ngữ"
+
+#: src/ocr_model_page.blp:50
+#, fuzzy
+msgid ""
+"A Language Model is required to use the OCR feature.\n"
+"Using the correct language model improves OCR accuracy."
+msgstr "Sử dụng mô hình ngôn ngữ chính xác có thể cải thiện độ chính xác OCR."
+
+#: src/ocr_model_page.blp:68
+#, fuzzy
+msgid "No Results Found"
+msgstr "Không Tìm Thấy Văn Bản"
+
+#: src/ocr_model_page.blp:69
+msgid "Try a different search term"
+msgstr ""
+
+#: src/preferences_window.blp:7 src/shortcuts-dialog.blp:229
+msgid "Preferences"
+msgstr "Tùy Chọn"
+
+#: src/preferences_window.blp:11 src/shortcuts-dialog.blp:216
+msgid "General"
+msgstr "Tổng Quan"
+
+#: src/preferences_window.blp:14
+#, fuzzy
+msgid "Global Shortcuts"
+msgstr "Phím Tắt"
+
+#: src/preferences_window.blp:15
+msgid "Set the key combinations in system settings, under “Apps”"
+msgstr ""
+
+#: src/preferences_window.blp:18
+msgid "_Print Screen Key"
+msgstr ""
+
+#: src/preferences_window.blp:19
+msgid "Open the capture overlay with Print Screen"
+msgstr ""
+
+#: src/preferences_window.blp:24
+#, fuzzy
+msgid "Screens_hot"
+msgstr "Ảnh Chụp Màn Hình"
+
+#: src/preferences_window.blp:25
+msgid "Open the capture overlay with a global shortcut"
+msgstr ""
+
+#: src/preferences_window.blp:32
+msgid "Overla_y"
+msgstr ""
+
+#: src/preferences_window.blp:33
+msgid "Select and annotate an area directly on the screen"
+msgstr ""
+
+#: src/preferences_window.blp:39
+msgid "Screenshots"
+msgstr "Ảnh Chụp Màn Hình"
+
+#: src/preferences_window.blp:42
+#, fuzzy
+msgid "_Recent Directory"
+msgstr "Thư Mục Gần Đây"
+
+#: src/preferences_window.blp:44
+msgid "Used for home screen"
+msgstr "Sử dụng cho màn hình chính"
+
+#: src/preferences_window.blp:67
+#, fuzzy
+msgid "_Save Format"
+msgstr "Định Dạng Hình Ảnh"
+
+#: src/preferences_window.blp:69
+msgid "Default format for saved screenshots"
+msgstr "Định dạng mặc định cho ảnh chụp màn hình đã lưu"
+
+#: src/preferences_window.blp:74
+msgid "Closing"
+msgstr "Đóng"
+
+#: src/preferences_window.blp:77
+#, fuzzy
+msgid "_When Exiting"
+msgstr "Khi Thoát"
+
+#: src/preferences_window.blp:82
+#, fuzzy
+msgid "Ask for Confirmation"
+msgstr "Yêu Cầu Xác Nhận"
+
+#: src/preferences_window.blp:83 src/shortcuts-dialog.blp:117
+#, fuzzy
+msgid "Copy and Close"
+msgstr "Sao Chép và Đóng "
+
+#: src/preferences_window.blp:84
+msgid "Close Instantly"
+msgstr "Đóng Ngay Lập Tức"
+
+#: src/preferences_window.blp:90
+msgid "Close _After Copying"
+msgstr ""
+
+#: src/preferences_window.blp:92
+msgid "Close the window once the image is copied"
+msgstr ""
+
+#: src/preferences_window.blp:96
+#, fuzzy
+msgid "_Overwrite Last Screenshot on Close"
+msgstr "Ghi đè ảnh chụp cuối cùng khi đóng"
+
+#: src/preferences_window.blp:98
+msgid "Replace it with the annotated version"
+msgstr "Thay thế bằng phiên bản đã chú thích"
+
+#: src/preferences_window.blp:99
+msgid "Replace last screenshot file with annotated version on close"
+msgstr "Thay thế tệp ảnh chụp cuối cùng bằng phiên bản đã chú thích khi đóng"
+
+#: src/preferences_window.blp:104
+#, fuzzy
+msgid "_Trash Screenshots on Close"
+msgstr "Xóa ảnh chụp màn hình khi đóng"
+
+#: src/preferences_window.blp:106
+msgid "Automatically move screenshots taken from within the app to trash"
+msgstr "Tự động chuyển ảnh chụp màn hình chụp từ trong ứng dụng vào thùng rác"
+
+#: src/preferences_window.blp:107
+msgid "Trash screenshots on app close"
+msgstr "Xóa ảnh chụp màn hình khi đóng ứng dụng"
+
+#: src/preferences_window.blp:113
+msgid "Image Upload Providers"
+msgstr "Nhà Cung Cấp Tải Lên Hình Ảnh"
+
+#: src/preferences_window.blp:114
+msgid "Connect to your favorite upload providers, or create a link yourself"
+msgstr ""
+"Kết nối với nhà cung cấp tải lên yêu thích của bạn hoặc tự tạo liên kết"
+
+#: src/preferences_window.blp:117
+#, fuzzy
+msgid "_Provider"
+msgstr "Nhà Cung Cấp"
+
+#: src/preferences_window.blp:128 src/preferences-window.vala:88
+msgid "None Selected"
+msgstr "Chưa Chọn"
+
+#: src/preferences_window.blp:142
+#, fuzzy
+msgid "_Confirm on Upload"
+msgstr "Xác Nhận khi Tải Lên"
+
+#: src/preferences_window.blp:144 src/preferences_window.blp:145
+msgid "Ask for confirmation before running the upload command"
+msgstr "Yêu cầu xác nhận trước khi chạy lệnh tải lên"
+
+#: src/preferences_window.blp:155
+#, fuzzy
+msgid "_Language Models"
+msgstr "Mô Hình Ngôn Ngữ"
+
+#: src/preferences_window.blp:157
+msgid "Download Models to improve per-language accuracy"
+msgstr "Tải xuống Mô Hình để cải thiện độ chính xác theo từng ngôn ngữ"
+
+#: src/preferences-window.vala:114
+#, fuzzy
+msgid "Replace Print Screen Shortcut?"
+msgstr "Phím Tắt Chụp Màn Hình"
+
+#: src/preferences-window.vala:115
+#, c-format
+msgid ""
+"Print Screen is currently used by “%s”. Turning this switch off again brings "
+"that back."
+msgstr ""
+
+#: src/preferences-window.vala:120
+msgid "Replace"
+msgstr ""
+
+#: src/preferences-window.vala:157
+msgid "Take screenshots with a keyboard shortcut"
+msgstr ""
+
+#: src/print-shortcut.vala:37
+#, fuzzy
+msgid "GNOME’s screenshot tool"
+msgstr "Không có ảnh chụp màn hình nào để xóa"
+
+#: src/provider_detail_page.blp:63
 msgid "About"
 msgstr "Giới Thiệu"
 
-#: data/ui/preferences/provider_detail_page.blp:66
+#: src/provider_detail_page.blp:66
 msgid "Homepage"
 msgstr "Trang Chủ"
 
-#: data/ui/preferences/provider_detail_page.blp:83
+#: src/provider_detail_page.blp:82
 msgid "Terms of Service"
 msgstr "Điều Khoản Dịch Vụ"
 
-#: data/ui/preferences/provider_detail_page.blp:101
+#: src/provider_detail_page.blp:99
 msgid "Features"
 msgstr "Tính Năng"
 
-#: data/ui/preferences/provider_list_page.blp:5
+#: src/provider_list_page.blp:5
 msgid "Choose a Provider"
 msgstr "Chọn Nhà Cung Cấp"
 
-#: data/ui/preferences/provider_list_page.blp:12
-msgid "Loading"
-msgstr "Đang Tải"
-
-#: data/ui/preferences/provider_list_page.blp:26
-msgid "Error"
-msgstr "Lỗi"
-
-#: data/ui/preferences/provider_list_page.blp:40
-msgid "An error occurred"
-msgstr "Đã xảy ra lỗi"
-
-#: data/ui/preferences/provider_list_page.blp:41
-msgid "Please try again later"
-msgstr "Vui lòng thử lại sau"
-
-#: data/ui/preferences/provider_list_page.blp:50
-msgid "Providers"
-msgstr "Nhà Cung Cấp"
-
-#: data/ui/preferences/provider_list_page.blp:57
+#: src/provider_list_page.blp:14
 msgid ""
 "Select a third party image upload provider. These have their own terms and "
 "conditions."
 msgstr ""
-"Chọn nhà cung cấp tải lên hình ảnh của bên thứ ba. Các nhà cung cấp này có điều "
-"khoản và điều kiện riêng."
+"Chọn nhà cung cấp tải lên hình ảnh của bên thứ ba. Các nhà cung cấp này có "
+"điều khoản và điều kiện riêng."
 
-#: data/ui/preferences/screenshot_guide_page.blp:6
-msgid "Screenshot Shortcut Guide"
-msgstr "Hướng Dẫn Phím Tắt Chụp Màn Hình"
-
-#: data/ui/preferences/screenshot_guide_page.blp:32
-msgid "Shortcut Setup Instructions"
-msgstr "Hướng Dẫn Thiết Lập Phím Tắt"
-
-#: data/ui/preferences/screenshot_guide_page.blp:44
-msgid ""
-"If you'd like the app to <b>open automatically</b> after taking a screenshot, you "
-"can set up a custom keyboard shortcut:\n"
-"\n"
-"<b>Steps:</b>\n"
-"1. Go to <b>Settings</b> → <b>Keyboard</b> → <b>View and Customize Shortcuts</b> → "
-"<b>Custom Shortcuts</b>.\n"
-"2. Click the <b>+</b> button to create a new shortcut.\n"
-"3. Set the <b>Name</b> to something like <i>Open FlameGradia with Screenshot</i>.\n"
-"4. For the <b>Command</b>, copy one of the commands below:"
+#: src/provider-pages.vala:16
+msgid "Free file sharing without an account"
 msgstr ""
-"Nếu bạn muốn ứng dụng <b>mở tự động</b> sau khi chụp ảnh màn hình, bạn có thể thiết "
-"lập phím tắt tùy chỉnh:\n"
-"\n"
-"<b>Các bước:</b>\n"
-"1. Vào <b>Cài đặt</b> → <b>Bàn phím</b> → <b>Xem và Tùy chỉnh Phím tắt</b> → "
-"<b>Phím tắt tùy chỉnh</b>.\n"
-"2. Nhấp vào nút <b>+</b> để tạo phím tắt mới.\n"
-"3. Đặt <b>Tên</b> thành cái gì đó như <i>Mở FlameGradia với Ảnh chụp màn hình</i>.\n"
-"4. Đối với <b>Lệnh</b>, sao chép một trong các lệnh bên dưới:"
 
-#: data/ui/preferences/screenshot_guide_page.blp:59
-msgid "Interactive Screenshot"
-msgstr "Chụp Màn Hình Tương Tác"
-
-#: data/ui/preferences/screenshot_guide_page.blp:65
-msgid "Allows you to select an area to screenshot"
-msgstr "Cho phép bạn chọn vùng để chụp màn hình"
-
-#: data/ui/preferences/screenshot_guide_page.blp:75
-#: data/ui/preferences/screenshot_guide_page.blp:100
-#: data/ui/preferences/screenshot_guide_page.blp:137
-msgid "Copy to clipboard"
-msgstr "Sao chép vào bộ nhớ tạm"
-
-#: data/ui/preferences/screenshot_guide_page.blp:84
-msgid "Full Screen Screenshot"
-msgstr "Chụp Toàn Màn Hình"
-
-#: data/ui/preferences/screenshot_guide_page.blp:90
-msgid "Takes a screenshot of all screens instantly"
-msgstr "Chụp ảnh tất cả các màn hình ngay lập tức"
-
-#: data/ui/preferences/screenshot_guide_page.blp:104
+#: src/provider-pages.vala:17
 msgid ""
-"5. Assign a keyboard shortcut of your choice (<tt>Ctrl + Print</tt> should be free "
-"by default)."
+"GoFile is a file sharing service. Anyone with the link can see an uploaded "
+"image."
 msgstr ""
-"5. Gán phím tắt theo lựa chọn của bạn (<tt>Ctrl + Print</tt> mặc định nên được "
-"trống)."
 
-#: data/ui/preferences/screenshot_guide_page.blp:121
-msgid "Delayed Screenshot"
-msgstr "Chụp Màn Hình Trễ"
+#: src/provider-pages.vala:22
+msgid "No registration or account required"
+msgstr ""
 
-#: data/ui/preferences/screenshot_guide_page.blp:127
-msgid "Delay the capture by a given duration (in milliseconds)."
-msgstr "Trễ việc chụp theo khoảng thời gian cho trước (tính bằng mili giây)."
-
-#: data/ui/preferences_window.blp:9 gradia/ui/ui_parts.py:129
-msgid "General"
-msgstr "Tổng Quan"
-
-#: data/ui/preferences_window.blp:11
-msgid "Screenshots"
-msgstr "Ảnh Chụp Màn Hình"
-
-#: data/ui/preferences_window.blp:14
-msgid "Recent Directory"
-msgstr "Thư Mục Gần Đây"
-
-#: data/ui/preferences_window.blp:15
-msgid "Used for home screen"
-msgstr "Sử dụng cho màn hình chính"
-
-#: data/ui/preferences_window.blp:35
-msgid "Screenshot Shortcut"
-msgstr "Phím Tắt Chụp Màn Hình"
-
-#: data/ui/preferences_window.blp:39
-msgid "Save Options"
-msgstr "Tùy Chọn Lưu"
-
-#: data/ui/preferences_window.blp:41
-msgid "Image Format"
-msgstr "Định Dạng Hình Ảnh"
-
-#: data/ui/preferences_window.blp:42
-msgid "Default format for saved screenshots"
-msgstr "Định dạng mặc định cho ảnh chụp màn hình đã lưu"
-
-#: data/ui/preferences_window.blp:46
-msgid "Closing"
-msgstr "Đóng"
-
-#: data/ui/preferences_window.blp:48
-msgid "When Exiting"
-msgstr "Khi Thoát"
-
-#: data/ui/preferences_window.blp:51
-msgid "Overwrite last screenshot on close"
-msgstr "Ghi đè ảnh chụp cuối cùng khi đóng"
-
-#: data/ui/preferences_window.blp:52
-msgid "Replace it with the annotated version"
-msgstr "Thay thế bằng phiên bản đã chú thích"
-
-#: data/ui/preferences_window.blp:53
-msgid "Replace last screenshot file with annotated version on close"
-msgstr "Thay thế tệp ảnh chụp cuối cùng bằng phiên bản đã chú thích khi đóng"
-
-#: data/ui/preferences_window.blp:57
-msgid "Trash Screenshots on Close"
-msgstr "Xóa ảnh chụp màn hình khi đóng"
-
-#: data/ui/preferences_window.blp:58
-msgid "Automatically move screenshots taken from within the app to trash"
-msgstr "Tự động chuyển ảnh chụp màn hình chụp từ trong ứng dụng vào thùng rác"
-
-#: data/ui/preferences_window.blp:59
-msgid "Trash screenshots on app close"
-msgstr "Xóa ảnh chụp màn hình khi đóng ứng dụng"
-
-#: data/ui/preferences_window.blp:64
-msgid "Image Upload Providers"
-msgstr "Nhà Cung Cấp Tải Lên Hình Ảnh"
-
-#: data/ui/preferences_window.blp:65
-msgid "Connect to your favorite upload providers, or create a link yourself"
-msgstr "Kết nối với nhà cung cấp tải lên yêu thích của bạn hoặc tự tạo liên kết"
-
-#: data/ui/preferences_window.blp:67
-msgid "Provider"
-msgstr "Nhà Cung Cấp"
-
-#: data/ui/preferences_window.blp:75 gradia/ui/preferences/preferences_window.py:78
-msgid "None Selected"
-msgstr "Chưa Chọn"
-
-#: data/ui/preferences_window.blp:84
-msgid "Confirm on Upload"
-msgstr "Xác Nhận khi Tải Lên"
-
-#: data/ui/preferences_window.blp:85 data/ui/preferences_window.blp:86
-msgid "Ask for confirmation before running the upload command"
-msgstr "Yêu cầu xác nhận trước khi chạy lệnh tải lên"
-
-#: data/ui/preferences_window.blp:94
-msgid "Download Models to improve per-language accuracy"
-msgstr "Tải xuống Mô Hình để cải thiện độ chính xác theo từng ngôn ngữ"
-
-#: data/ui/recent_picker.blp:24
-msgid "Screenshot Folder Not Found"
-msgstr "Không Tìm Thấy Thư Mục Ảnh Chụp Màn Hình"
-
-#: data/ui/recent_picker.blp:31
-msgid "Please set it in the Preferences menu"
-msgstr "Vui lòng thiết lập trong menu Tùy Chọn"
-
-#: data/ui/selectors/gradient_selector.blp:6
-msgid "Gradient Background"
-msgstr "Nền Gradient"
-
-#: data/ui/selectors/gradient_selector.blp:11
-msgid "Open Step Dialog"
-msgstr "Mở Hộp Thoại Bước"
-
-#: data/ui/selectors/gradient_selector.blp:14
-msgid "Gradient Presets…"
-msgstr "Mẫu Gradient Có Sẵn…"
-
-#: data/ui/selectors/gradient_selector.blp:50
-msgid "Linear"
-msgstr "Tuyến Tính"
-
-#: data/ui/selectors/gradient_selector.blp:55
-msgid "Radial"
-msgstr "Hình Tỏa"
-
-#: data/ui/selectors/gradient_selector.blp:60
-msgid "Conic"
-msgstr "Hình Nón"
-
-#: data/ui/selectors/gradient_selector.blp:103
-msgid "Remove Selected Color Step"
-msgstr "Xóa Bước Màu Đã Chọn"
-
-#: data/ui/selectors/image_selector.blp:5
-msgid "Image Background"
-msgstr "Nền Hình Ảnh"
-
-#: data/ui/selectors/image_selector.blp:9
-msgid "Image Presets…"
-msgstr "Mẫu Hình Ảnh Có Sẵn…"
-
-#: data/ui/selectors/image_selector.blp:13
-msgid "Select Image"
-msgstr "Chọn Hình Ảnh"
-
-#: data/ui/selectors/image_selector.blp:42
-msgid "Select an Image"
-msgstr "Chọn một Hình Ảnh"
-
-#: data/ui/selectors/image_selector.blp:47
-msgid "Supported Image Formats"
-msgstr "Định Dạng Hình Ảnh Được Hỗ Trợ"
-
-#: data/ui/selectors/solid_selector.blp:5
-msgid "Solid Color Background"
-msgstr "Nền Màu Đặc"
-
-#: data/ui/welcome_page.blp:31
-msgid "Enhance an Image"
-msgstr "Cải Thiện Hình Ảnh"
-
-#: data/ui/welcome_page.blp:32
-msgid "Drag and drop one here"
-msgstr "Kéo và thả một ảnh vào đây"
-
-#: gradia/app_constants.py:68
-msgid "PNG Image (*.png)"
-msgstr "Hình Ảnh PNG (*.png)"
-
-#: gradia/app_constants.py:75
-msgid "JPEG Image (*.jpg)"
-msgstr "Hình Ảnh JPEG (*.jpg)"
-
-#: gradia/app_constants.py:82
-msgid "WebP Image (*.webp)"
-msgstr "Hình Ảnh WebP (*.webp)"
-
-#: gradia/backend/tool_config.py:214 gradia/backend/tool_config.py:223
-#: gradia/backend/tool_config.py:334 gradia/graphics/solid.py:190
-#: gradia/ui/widget/quick_color_picker.py:24
-msgid "Red"
-msgstr "Đỏ"
-
-#: gradia/backend/tool_config.py:215 gradia/backend/tool_config.py:224
-#: gradia/backend/tool_config.py:335 gradia/graphics/solid.py:193
-#: gradia/ui/widget/quick_color_picker.py:25
-msgid "Green"
-msgstr "Xanh Lá"
-
-#: gradia/backend/tool_config.py:216 gradia/backend/tool_config.py:225
-#: gradia/backend/tool_config.py:336 gradia/graphics/solid.py:194
-#: gradia/ui/widget/quick_color_picker.py:26
-msgid "Blue"
-msgstr "Xanh Dương"
-
-#: gradia/backend/tool_config.py:217 gradia/backend/tool_config.py:226
-#: gradia/backend/tool_config.py:337 gradia/graphics/solid.py:192
-#: gradia/ui/widget/quick_color_picker.py:27
-msgid "Yellow"
-msgstr "Vàng"
-
-#: gradia/backend/tool_config.py:218 gradia/backend/tool_config.py:228
-#: gradia/graphics/solid.py:201 gradia/ui/widget/quick_color_picker.py:28
-msgid "Black"
-msgstr "Đen"
-
-#: gradia/backend/tool_config.py:219 gradia/backend/tool_config.py:227
-#: gradia/backend/tool_config.py:339 gradia/graphics/solid.py:200
-#: gradia/ui/widget/quick_color_picker.py:29
-msgid "White"
-msgstr "Trắng"
-
-#: gradia/backend/tool_config.py:229 gradia/graphics/solid.py:203
-#: gradia/ui/widget/quick_color_picker.py:33
-msgid "Transparent"
-msgstr "Trong Suốt"
-
-#: gradia/backend/tool_config.py:338 gradia/graphics/solid.py:195
-msgid "Purple"
-msgstr "Tím"
-
-#: gradia/backend/ocr.py:42
-msgid "English"
-msgstr "Tiếng Anh"
-
-#: gradia/backend/ocr.py:43
-msgid "Chinese Simplified"
-msgstr "Tiếng Trung giản thể"
-
-#: gradia/backend/ocr.py:44
-msgid "Chinese Traditional"
-msgstr "Tiếng Trung phồn thể"
-
-#: gradia/backend/ocr.py:45
-msgid "Spanish"
-msgstr "Tiếng Tây Ban Nha"
-
-#: gradia/backend/ocr.py:46
-msgid "French"
-msgstr "Tiếng Pháp"
-
-#: gradia/backend/ocr.py:47
-msgid "German"
-msgstr "Tiếng Đức"
-
-#: gradia/backend/ocr.py:48
-msgid "Japanese"
-msgstr "Tiếng Nhật"
-
-#: gradia/backend/ocr.py:49
-msgid "Arabic"
-msgstr "Tiếng Ả Rập"
-
-#: gradia/backend/ocr.py:50
-msgid "Russian"
-msgstr "Tiếng Nga"
-
-#: gradia/backend/ocr.py:51
-msgid "Portuguese"
-msgstr "Tiếng Bồ Đào Nha"
-
-#: gradia/backend/ocr.py:52
-msgid "Italian"
-msgstr "Tiếng Ý"
-
-#: gradia/backend/ocr.py:53
-msgid "Korean"
-msgstr "Tiếng Hàn"
-
-#: gradia/backend/ocr.py:54
-msgid "Hindi"
-msgstr "Tiếng Hindi"
-
-#: gradia/backend/ocr.py:55
-msgid "Dutch"
-msgstr "Tiếng Hà Lan"
-
-#: gradia/backend/ocr.py:56
-msgid "Turkish"
-msgstr "Tiếng Thổ Nhĩ Kỳ"
-
-#: gradia/backend/ocr.py:57
-msgid "Kazakh"
-msgstr "Tiếng Kazakh"
-
-#: gradia/backend/ocr.py:58
-msgid "Occitan"
-msgstr "Tiếng Occitan"
-
-#: gradia/backend/ocr.py:59
-msgid "Polish"
-msgstr "Tiếng Ba Lan"
-
-#: gradia/backend/ocr.py:60
-msgid "Ukrainian"
-msgstr "Tiếng Ukraina"
-
-#: gradia/backend/ocr.py:61
-msgid "Telugu"
-msgstr "Tiếng Telugu"
-
-#: gradia/graphics/solid.py:130
-msgid "More Colors..."
-msgstr "Thêm Màu..."
-
-#: gradia/graphics/solid.py:191
-msgid "Orange"
-msgstr "Cam"
-
-#: gradia/graphics/solid.py:196
-msgid "Pastel Pink"
-msgstr "Hồng Pastel"
-
-#: gradia/graphics/solid.py:197
-msgid "Pastel Yellow"
-msgstr "Vàng Pastel"
-
-#: gradia/graphics/solid.py:198
-msgid "Pastel Green"
-msgstr "Xanh Lá Pastel"
-
-#: gradia/graphics/solid.py:199
-msgid "Pastel Cyan"
-msgstr "Xanh Dương Nhạt Pastela"
-
-#: gradia/graphics/solid.py:202
-msgid "Gray"
-msgstr "Xám"
-
-#: gradia/overlay/drawing_actions.py:48 gradia/ui/ui_parts.py:110
-msgid "Pen"
-msgstr "Bút"
-
-#: gradia/overlay/drawing_actions.py:49 gradia/ui/ui_parts.py:113
-msgid "Arrow"
-msgstr "Mũi Tên"
-
-#: gradia/overlay/drawing_actions.py:50 gradia/ui/ui_parts.py:112
-msgid "Line"
-msgstr "Đường Thẳng"
-
-#: gradia/overlay/drawing_actions.py:51 gradia/ui/ui_parts.py:114
-msgid "Rectangle"
-msgstr "Hình Chữ Nhật"
-
-#: gradia/overlay/drawing_actions.py:52 gradia/ui/ui_parts.py:115
-msgid "Oval"
-msgstr "Hình Bầu Dục"
-
-#: gradia/overlay/drawing_actions.py:53 gradia/ui/ui_parts.py:111
-msgid "Text"
-msgstr "Văn Bản"
-
-#: gradia/overlay/drawing_actions.py:55 gradia/ui/ui_parts.py:116
-msgid "Highlighter"
-msgstr "Highlighter"
-
-#: gradia/overlay/drawing_actions.py:56 gradia/ui/ui_parts.py:117
-msgid "Censor"
-msgstr "Che"
-
-#: gradia/overlay/drawing_actions.py:57 gradia/ui/ui_parts.py:118
-msgid "Number"
-msgstr "Số"
-
-#: gradia/ui/dialog/delete_screenshots_dialog.py:33
-msgid "No screenshots to delete"
-msgstr "Không có ảnh chụp màn hình nào để xóa"
-
-#: gradia/ui/dialog/delete_screenshots_dialog.py:55
-msgid "Trash"
-msgstr "Xóa"
-
-#: gradia/ui/dialog/delete_screenshots_dialog.py:87
-msgid "Trash Screenshot?"
-msgstr "Xóa Ảnh Chụp Màn Hình?"
-
-#: gradia/ui/dialog/delete_screenshots_dialog.py:88
-msgid "Are you sure you want to trash the following file?"
-msgstr "Bạn có chắc chắn muốn xóa tệp sau không?"
-
-#: gradia/ui/dialog/delete_screenshots_dialog.py:90
-msgid "Trash Screenshots?"
-msgstr "Xóa Các Ảnh Chụp Màn Hình?"
-
-#: gradia/ui/dialog/delete_screenshots_dialog.py:91
-msgid "Are you sure you want to trash the following files?"
-msgstr "Bạn có chắc chắn muốn xóa các tệp sau không?"
-
-#: gradia/ui/dialog/delete_screenshots_dialog.py:101
-msgid "Screenshot moved to trash"
-msgstr "Đã chuyển ảnh chụp màn hình vào thùng rác"
-
-#: gradia/ui/dialog/delete_screenshots_dialog.py:103
-msgid "Screenshots moved to trash"
-msgstr "Đã chuyển các ảnh chụp màn hình vào thùng rác"
-
-#: gradia/ui/dialog/ocr_dialog.py:118 gradia/ui/preferences/preferences_window.py:150
-#: gradia/ui/preferences/preferences_window.py:243
-msgid "Copied!"
-msgstr "Đã Sao Chép!"
-
-#: gradia/ui/image_creation/source_image_generator.py:554
-msgid "Source Snippet From %Y-%m-%d %H-%M-%S"
-msgstr "Source Snippet từ %Y-%m-%d %H-%M-%S"
-
-#: gradia/ui/image_exporters.py:103
-msgid "Edit"
-msgstr "Chỉnh Sửa"
-
-#: gradia/ui/image_exporters.py:106
-msgid "Enhanced Screenshot"
-msgstr "Ảnh Chụp Màn Hình Đã Cải Tiến"
-
-#: gradia/ui/image_exporters.py:145
-msgid "Save Image As"
-msgstr "Lưu Hình Ảnh Dưới Dạng"
-
-#: gradia/ui/image_exporters.py:174
-msgid "Unsupported image file extension"
+#: src/provider-pages.vala:23
+#, fuzzy
+msgid "Supports large files"
 msgstr "Phần mở rộng tệp hình ảnh không được hỗ trợ"
 
-#: gradia/ui/image_exporters.py:183
-msgid "Image Saved"
-msgstr "Đã Lưu Hình Ảnh"
+#: src/provider-pages.vala:26
+msgid "Files are kept for a limited time"
+msgstr ""
 
-#: gradia/ui/image_exporters.py:185
-msgid "Export Failed"
-msgstr "Xuất Thất Bại"
+#: src/provider-pages.vala:27
+msgid "The number of uploads is limited"
+msgstr ""
 
-#: gradia/ui/image_exporters.py:252
-msgid "No processed image available"
-msgstr "Không có hình ảnh đã xử lý nào"
+#: src/provider-pages.vala:28
+msgid "May not be available in some countries"
+msgstr ""
 
-#: gradia/ui/image_exporters.py:278 gradia/ui/image_exporters.py:460
-msgid "Image Copied"
-msgstr "Đã Sao Chép Hình Ảnh"
+#: src/provider-pages.vala:71
+#, fuzzy
+msgid "_Custom Provider"
+msgstr "Nhà Cung Cấp Tùy Chỉnh"
 
-#: gradia/ui/image_exporters.py:281 gradia/ui/image_exporters.py:288
-msgid "Failed to copy image to clipboard"
-msgstr "Không thể sao chép hình ảnh vào clipboard"
-
-#: gradia/ui/image_exporters.py:302
-msgid "Link generated successfully"
-msgstr "Tạo liên kết thành công"
-
-#: gradia/ui/image_exporters.py:303
-msgid "Open Link"
-msgstr "Mở Liên Kết"
-
-#: gradia/ui/image_exporters.py:340
-msgid "Custom command failed: "
-msgstr "Lệnh tùy chỉnh thất bại: "
-
-#: gradia/ui/image_exporters.py:346
-msgid "Warning: "
-msgstr "Cảnh Báo: "
-
-#: gradia/ui/image_exporters.py:357
-msgid "Result copied to clipboard"
-msgstr "Đã sao chép kết quả vào bộ nhớ tạm"
-
-#: gradia/ui/image_exporters.py:359
-msgid "No output from command"
-msgstr "Không có kết quả từ lệnh"
-
-#: gradia/ui/image_exporters.py:362
-msgid "Failed to run custom export command"
-msgstr "Không thể chạy lệnh xuất tùy chỉnh"
-
-#: gradia/ui/image_exporters.py:408 gradia/ui/image_exporters.py:435
-msgid "Close Operation Failed"
-msgstr "Thao Tác Đóng Thất Bại"
-
-#: gradia/ui/image_exporters.py:408 gradia/ui/image_exporters.py:435
-msgid "Failed to export image"
-msgstr "Không thể xuất hình ảnh"
-
-#: gradia/ui/image_exporters.py:461
-msgid "You can now paste it from the clipboard."
-msgstr "Bây giờ bạn có thể dán từ bộ nhớ tạm."
-
-#: gradia/ui/image_loaders.py:87 gradia/ui/image_loaders.py:98
-#: gradia/ui/image_loaders.py:111
-msgid "Not a supported image format"
-msgstr "Không phải định dạng hình ảnh được hỗ trợ"
-
-#: gradia/ui/image_loaders.py:122
-msgid "URL is not a supported image format"
-msgstr "URL không phải định dạng hình ảnh được hỗ trợ"
-
-#: gradia/ui/image_loaders.py:131
-msgid "Failed to load image from URL."
-msgstr "Không thể tải hình ảnh từ URL."
-
-#: gradia/ui/image_loaders.py:140
-msgid "Open Image"
-msgstr "Mở Hình Ảnh"
-
-#: gradia/ui/image_loaders.py:143
-msgid "Image Files"
-msgstr "Tệp Hình Ảnh"
-
-#: gradia/ui/image_loaders.py:248 gradia/ui/image_loaders.py:263
-msgid "Failed to take screenshot"
-msgstr "Không thể chụp màn hình"
-
-#: gradia/ui/image_loaders.py:278
-msgid "Screenshot cancelled"
-msgstr "Đã hủy chụp màn hình"
-
-#: gradia/ui/image_loaders.py:293 gradia/ui/image_loaders.py:316
-msgid "Edited Screenshot From %Y-%m-%d %H-%M-%S"
-msgstr "Ảnh Chụp Màn Hình Đã Chỉnh Sửa Từ %Y-%m-%d %H-%M-%S"
-
-#: gradia/ui/image_loaders.py:300 gradia/ui/image_loaders.py:323
-msgid "Screenshot captured!"
-msgstr "Đã chụp màn hình!"
-
-#: gradia/ui/image_loaders.py:307
-msgid "Failed to process screenshot"
-msgstr "Không thể xử lý ảnh chụp màn hình"
-
-#: gradia/ui/image_loaders.py:327
-msgid "Failed to load screenshot"
-msgstr "Không thể tải ảnh chụp màn hình"
-
-#: gradia/ui/image_loaders.py:391
-msgid "Source snippet Generated!"
-msgstr "Đã Tạo source snippet!"
-
-#: gradia/ui/preferences/preferences_window.py:112
-msgid "Ask For Confirmation"
-msgstr "Yêu Cầu Xác Nhận"
-
-#: gradia/ui/preferences/preferences_window.py:113
-msgid "Copy and Close "
-msgstr "Sao Chép và Đóng "
-
-#: gradia/ui/preferences/preferences_window.py:114
-msgid "Close Instantly"
-msgstr "Đóng Ngay Lập Tức"
-
-#: gradia/ui/preferences/provider_selection_window.py:133
-#: gradia/ui/provider_selection_window.py:134
+#: src/provider-pages.vala:72
 msgid "Create your own custom upload command"
 msgstr "Tạo lệnh tải lên tùy chỉnh của riêng bạn"
 
-#: gradia/ui/preferences/provider_selection_window.py:301
-#: gradia/ui/provider_selection_window.py:302
+#: src/provider-pages.vala:159
 msgid "Custom"
 msgstr "Tùy Chỉnh"
 
-#: gradia/ui/ui_parts.py:32
-msgid "Make your images ready for all"
-msgstr "Chuẩn bị hình ảnh của bạn cho tất cả"
+#: src/quick-color-picker.vala:17 src/selectors.vala:32 src/tool-layout.vala:34
+msgid "Transparent"
+msgstr "Trong Suốt"
 
-#. Translators: This is a place to put your credits (formats: "Name https://example.com" or "Name <email@example.com>", no quotes) and is not meant to be translated literally.
-#: gradia/ui/ui_parts.py:45
-msgid "translator-credits"
-msgstr "Loc Huynh <huynhloc.contact@gmail.com>"
-
-#: gradia/ui/ui_parts.py:51
-msgid "Code and Design Borrowed from"
-msgstr "Mã và Thiết Kế Mượn Từ"
-
-#: gradia/ui/ui_parts.py:63
-msgid "Image Sources"
-msgstr "Nguồn Hình Ảnh"
-
-#: gradia/ui/ui_parts.py:98
-msgid "File Actions"
-msgstr "Thao Tác Tệp"
-
-#: gradia/ui/ui_parts.py:99
-msgid "Open File"
-msgstr "Mở Tệp"
-
-#: gradia/ui/ui_parts.py:100
-msgid "Save to File"
-msgstr "Lưu vào Tệp"
-
-#: gradia/ui/ui_parts.py:101
-msgid "Copy Image to Clipboard"
-msgstr "Sao Chép Hình Ảnh vào Bộ Nhớ Tạm"
-
-#: gradia/ui/ui_parts.py:102
-msgid "Paste From Clipboard"
-msgstr "Dán Từ Bộ Nhớ Tạm"
-
-#: gradia/ui/ui_parts.py:105
-msgid "Annotations"
-msgstr "Chú Thích"
-
-#: gradia/ui/ui_parts.py:120
-msgid "Cropping"
-msgstr "Cắt"
-
-#: gradia/ui/ui_parts.py:121
-msgid "Toggle Crop Mode"
-msgstr "Bật/Tắt Chế Độ Cắt"
-
-#: gradia/ui/ui_parts.py:122
-msgid "Reset Crop"
-msgstr "Đặt Lại Cắt"
-
-#: gradia/ui/ui_parts.py:124
-msgid "Zooming"
-msgstr "Thu Phóng"
-
-#: gradia/ui/ui_parts.py:132
-msgid "Open Source Snippets"
-msgstr "Mở Source Snippets"
-
-#: gradia/ui/widget/aspect_ratio_button.py:26
-#: gradia/ui/widget/background_aspect_ratio_selector.py:52
-msgid "Aspect Ratio"
-msgstr "Tỉ Lệ Khổ Hình"
-
-#: gradia/ui/widget/aspect_ratio_button.py:38
-msgid "Free"
-msgstr "Tự Do"
-
-#: gradia/ui/widget/aspect_ratio_button.py:39
-msgid "Square"
-msgstr "Vuông"
-
-#: gradia/ui/widget/background_aspect_ratio_selector.py:113
-msgid "Custom Ratio"
-msgstr "Tỉ Lệ Tùy Chỉnh"
-
-#: gradia/ui/widget/background_aspect_ratio_selector.py:121
-msgid "Width"
-msgstr "Chiều Rộng"
-
-#: gradia/ui/widget/background_aspect_ratio_selector.py:137
-msgid "Height"
-msgstr "Chiều Cao"
-
-#: gradia/ui/widget/background_aspect_ratio_selector.py:153
-msgid "Set"
-msgstr "Đặt"
-
-#: gradia/ui/widget/quick_color_picker.py:103
-msgid "More Colors…"
-msgstr "Thêm Màu…"
-
-#: gradia/ui/widget/quick_color_picker.py:108
+#: src/quick-color-picker.vala:22
 msgid "Choose Color"
 msgstr "Chọn Màu"
 
-#: gradia/ui/window.py:476
+#: src/recent_picker.blp:27
+msgid "Screenshot Folder Not Found"
+msgstr "Không Tìm Thấy Thư Mục Ảnh Chụp Màn Hình"
+
+#: src/recent_picker.blp:35
+msgid "Please set it in the Preferences menu"
+msgstr "Vui lòng thiết lập trong menu Tùy Chọn"
+
+#: src/recent_picker.blp:40
+#, fuzzy
+msgid "Open Preferences"
+msgstr "Tùy Chọn"
+
+#: src/selectors.vala:25
+msgid "Pastel Pink"
+msgstr "Hồng Pastel"
+
+#: src/selectors.vala:26
+msgid "Pastel Yellow"
+msgstr "Vàng Pastel"
+
+#: src/selectors.vala:27
+msgid "Pastel Green"
+msgstr "Xanh Lá Pastel"
+
+#: src/selectors.vala:28
+msgid "Pastel Cyan"
+msgstr "Xanh Dương Nhạt Pastela"
+
+#: src/selectors.vala:31
+msgid "Gray"
+msgstr "Xám"
+
+#: src/shortcuts-dialog.blp:6
+msgid "File Actions"
+msgstr "Thao Tác Tệp"
+
+#: src/shortcuts-dialog.blp:19
+msgid "Save to File"
+msgstr "Lưu vào Tệp"
+
+#: src/shortcuts-dialog.blp:24
+msgid "Copy Image to Clipboard"
+msgstr "Sao Chép Hình Ảnh vào Bộ Nhớ Tạm"
+
+#: src/shortcuts-dialog.blp:29
+msgid "Paste From Clipboard"
+msgstr "Dán Từ Bộ Nhớ Tạm"
+
+#: src/shortcuts-dialog.blp:40
+msgid "Annotations"
+msgstr "Chú Thích"
+
+#: src/shortcuts-dialog.blp:114
+#, fuzzy
+msgid "Screen Capture"
+msgstr "Đã chụp màn hình!"
+
+#: src/shortcuts-dialog.blp:127
+msgid "Toggle Tool Settings"
+msgstr ""
+
+#: src/shortcuts-dialog.blp:137
+msgid "Select Whole Screen"
+msgstr ""
+
+#: src/shortcuts-dialog.blp:142
+#, fuzzy
+msgid "Clear Selection"
+msgstr "Đặt Lại Vùng Cắt"
+
+#: src/shortcuts-dialog.blp:147
+#, fuzzy
+msgid "Move Selection"
+msgstr "Chưa Chọn"
+
+#: src/shortcuts-dialog.blp:152
+#, fuzzy
+msgid "Resize Selection"
+msgstr "Đặt Lại Vùng Cắt"
+
+#: src/shortcuts-dialog.blp:157
+msgid "Resize Selection Symmetrically"
+msgstr ""
+
+#: src/shortcuts-dialog.blp:163
+msgid "Cropping"
+msgstr "Cắt"
+
+#: src/shortcuts-dialog.blp:166
+msgid "Toggle Crop Mode"
+msgstr "Bật/Tắt Chế Độ Cắt"
+
+#: src/shortcuts-dialog.blp:171
+msgid "Reset Crop"
+msgstr "Đặt Lại Cắt"
+
+#: src/shortcuts-dialog.blp:177
+msgid "Zooming"
+msgstr "Thu Phóng"
+
+#: src/shortcuts-dialog.blp:195
+msgid "Pan Left"
+msgstr ""
+
+#: src/shortcuts-dialog.blp:200
+msgid "Pan Right"
+msgstr ""
+
+#: src/shortcuts-dialog.blp:205
+msgid "Pan Up"
+msgstr ""
+
+#: src/shortcuts-dialog.blp:210
+msgid "Pan Down"
+msgstr ""
+
+#: src/shortcuts-dialog.blp:219
+#, fuzzy
+msgid "Toggle Sidebar"
+msgstr "Mở Thanh Bên"
+
+#: src/shortcuts-dialog.blp:224
+msgid "Keyboard Shortcuts"
+msgstr "Phím Tắt"
+
+#: src/shortcuts-dialog.blp:234
+msgid "Open Source Snippets"
+msgstr "Mở Source Snippets"
+
+#: src/shortcuts-dialog.blp:239
+#, fuzzy
+msgid "Delete Taken Screenshots"
+msgstr "Xóa Ảnh Chụp Màn Hình Đã Chụp"
+
+#: src/solid_selector.blp:5
+msgid "Solid Color Background"
+msgstr "Nền Màu Đặc"
+
+#: src/tool-config.vala:85
+msgid "Rainbow pen"
+msgstr ""
+
+#: src/tool-config.vala:86
+msgid "Neon pen"
+msgstr ""
+
+#: src/tool-config.vala:87
+msgid "Pepper pen"
+msgstr ""
+
+#: src/tool-config.vala:88
+msgid "Heart pen"
+msgstr ""
+
+#: src/tool-config.vala:89
+msgid "Sparkle pen"
+msgstr ""
+
+#: src/tool-config.vala:90
+msgid "Party pen"
+msgstr ""
+
+#: src/tool-config.vala:91
+msgid "Normal pen"
+msgstr ""
+
+#: src/welcome_page.blp:48
+msgid "Enhance an Image"
+msgstr "Cải Thiện Hình Ảnh"
+
+#: src/welcome_page.blp:49
+msgid "Drag and drop one here"
+msgstr "Kéo và thả một ảnh vào đây"
+
+#: src/welcome_page.blp:67
+msgid "Take a Screenshot…"
+msgstr "Chụp Ảnh Màn Hình…"
+
+#: src/welcome_page.blp:80
+msgid "Open Image…"
+msgstr "Mở Hình Ảnh…"
+
+#: src/welcome_page.blp:102
+msgid "Drop Image Here"
+msgstr "Thả Hình Ảnh Vào Đây"
+
+#: src/window.vala:477
+#, fuzzy
+msgid "Select Provider"
+msgstr "Nhà Cung Cấp"
+
+#: src/window.vala:492
 msgid "Confirm Upload"
 msgstr "Xác Nhận Tải Lên"
 
-#: gradia/ui/window.py:480
+#: src/window.vala:493
+#, fuzzy, c-format
+msgid "Are you sure you want to upload this image to %s?"
+msgstr "Bạn có chắc chắn muốn xóa các tệp sau không?"
+
+#: src/window.vala:495
 msgid "Upload"
 msgstr "Tải Lên"
+
+#~ msgid "Alexander Vanhee"
+#~ msgstr "Alexander Vanhee"
+
+#~ msgid "Edited screenshot"
+#~ msgstr "Ảnh chụp màn hình đã chỉnh sửa"
+
+#~ msgid "Startup view"
+#~ msgstr "Giao diện khởi động"
+
+#~ msgid "UI element showcase"
+#~ msgstr "Giới thiệu các thành phần giao diện"
+
+#~ msgid "Border"
+#~ msgstr "Viền"
+
+#~ msgid "Rotation"
+#~ msgstr "Xoay"
+
+#~ msgid "Rotate Anticlockwise"
+#~ msgstr "Xoay Ngược Chiều Kim Đồng Hồ"
+
+#~ msgid "Rotate Clockwise"
+#~ msgstr "Xoay Theo Chiều Kim Đồng Hồ"
+
+#~ msgid "Save As…"
+#~ msgstr "Lưu Dưới Dạng…"
+
+#~ msgid "Crop…"
+#~ msgstr "Cắt…"
+
+#~ msgid "Loading"
+#~ msgstr "Đang Tải"
+
+#~ msgid "Error"
+#~ msgstr "Lỗi"
+
+#~ msgid "An error occurred"
+#~ msgstr "Đã xảy ra lỗi"
+
+#~ msgid "Please try again later"
+#~ msgstr "Vui lòng thử lại sau"
+
+#~ msgid "Providers"
+#~ msgstr "Nhà Cung Cấp"
+
+#~ msgid "Screenshot Shortcut Guide"
+#~ msgstr "Hướng Dẫn Phím Tắt Chụp Màn Hình"
+
+#~ msgid "Shortcut Setup Instructions"
+#~ msgstr "Hướng Dẫn Thiết Lập Phím Tắt"
+
+#~ msgid ""
+#~ "If you'd like the app to <b>open automatically</b> after taking a "
+#~ "screenshot, you can set up a custom keyboard shortcut:\n"
+#~ "\n"
+#~ "<b>Steps:</b>\n"
+#~ "1. Go to <b>Settings</b> → <b>Keyboard</b> → <b>View and Customize "
+#~ "Shortcuts</b> → <b>Custom Shortcuts</b>.\n"
+#~ "2. Click the <b>+</b> button to create a new shortcut.\n"
+#~ "3. Set the <b>Name</b> to something like <i>Open FlameGradia with "
+#~ "Screenshot</i>.\n"
+#~ "4. For the <b>Command</b>, copy one of the commands below:"
+#~ msgstr ""
+#~ "Nếu bạn muốn ứng dụng <b>mở tự động</b> sau khi chụp ảnh màn hình, bạn có "
+#~ "thể thiết lập phím tắt tùy chỉnh:\n"
+#~ "\n"
+#~ "<b>Các bước:</b>\n"
+#~ "1. Vào <b>Cài đặt</b> → <b>Bàn phím</b> → <b>Xem và Tùy chỉnh Phím tắt</"
+#~ "b> → <b>Phím tắt tùy chỉnh</b>.\n"
+#~ "2. Nhấp vào nút <b>+</b> để tạo phím tắt mới.\n"
+#~ "3. Đặt <b>Tên</b> thành cái gì đó như <i>Mở FlameGradia với Ảnh chụp màn "
+#~ "hình</i>.\n"
+#~ "4. Đối với <b>Lệnh</b>, sao chép một trong các lệnh bên dưới:"
+
+#~ msgid "Allows you to select an area to screenshot"
+#~ msgstr "Cho phép bạn chọn vùng để chụp màn hình"
+
+#~ msgid "Copy to clipboard"
+#~ msgstr "Sao chép vào bộ nhớ tạm"
+
+#~ msgid "Full Screen Screenshot"
+#~ msgstr "Chụp Toàn Màn Hình"
+
+#~ msgid "Takes a screenshot of all screens instantly"
+#~ msgstr "Chụp ảnh tất cả các màn hình ngay lập tức"
+
+#~ msgid ""
+#~ "5. Assign a keyboard shortcut of your choice (<tt>Ctrl + Print</tt> "
+#~ "should be free by default)."
+#~ msgstr ""
+#~ "5. Gán phím tắt theo lựa chọn của bạn (<tt>Ctrl + Print</tt> mặc định nên "
+#~ "được trống)."
+
+#~ msgid "Delayed Screenshot"
+#~ msgstr "Chụp Màn Hình Trễ"
+
+#~ msgid "Delay the capture by a given duration (in milliseconds)."
+#~ msgstr ""
+#~ "Trễ việc chụp theo khoảng thời gian cho trước (tính bằng mili giây)."
+
+#~ msgid "English"
+#~ msgstr "Tiếng Anh"
+
+#~ msgid "Chinese Simplified"
+#~ msgstr "Tiếng Trung giản thể"
+
+#~ msgid "Chinese Traditional"
+#~ msgstr "Tiếng Trung phồn thể"
+
+#~ msgid "Spanish"
+#~ msgstr "Tiếng Tây Ban Nha"
+
+#~ msgid "French"
+#~ msgstr "Tiếng Pháp"
+
+#~ msgid "German"
+#~ msgstr "Tiếng Đức"
+
+#~ msgid "Japanese"
+#~ msgstr "Tiếng Nhật"
+
+#~ msgid "Arabic"
+#~ msgstr "Tiếng Ả Rập"
+
+#~ msgid "Russian"
+#~ msgstr "Tiếng Nga"
+
+#~ msgid "Portuguese"
+#~ msgstr "Tiếng Bồ Đào Nha"
+
+#~ msgid "Italian"
+#~ msgstr "Tiếng Ý"
+
+#~ msgid "Korean"
+#~ msgstr "Tiếng Hàn"
+
+#~ msgid "Hindi"
+#~ msgstr "Tiếng Hindi"
+
+#~ msgid "Dutch"
+#~ msgstr "Tiếng Hà Lan"
+
+#~ msgid "Turkish"
+#~ msgstr "Tiếng Thổ Nhĩ Kỳ"
+
+#~ msgid "Kazakh"
+#~ msgstr "Tiếng Kazakh"
+
+#~ msgid "Occitan"
+#~ msgstr "Tiếng Occitan"
+
+#~ msgid "Polish"
+#~ msgstr "Tiếng Ba Lan"
+
+#~ msgid "Ukrainian"
+#~ msgstr "Tiếng Ukraina"
+
+#~ msgid "Telugu"
+#~ msgstr "Tiếng Telugu"
+
+#~ msgid "More Colors..."
+#~ msgstr "Thêm Màu..."
+
+#~ msgid "Enhanced Screenshot"
+#~ msgstr "Ảnh Chụp Màn Hình Đã Cải Tiến"
+
+#~ msgid "No processed image available"
+#~ msgstr "Không có hình ảnh đã xử lý nào"
+
+#~ msgid "Not a supported image format"
+#~ msgstr "Không phải định dạng hình ảnh được hỗ trợ"
+
+#~ msgid "URL is not a supported image format"
+#~ msgstr "URL không phải định dạng hình ảnh được hỗ trợ"
+
+#~ msgid "Failed to take screenshot"
+#~ msgstr "Không thể chụp màn hình"
+
+#~ msgid "Screenshot cancelled"
+#~ msgstr "Đã hủy chụp màn hình"
+
+#~ msgid "Failed to process screenshot"
+#~ msgstr "Không thể xử lý ảnh chụp màn hình"
+
+#~ msgid "Make your images ready for all"
+#~ msgstr "Chuẩn bị hình ảnh của bạn cho tất cả"
+
+#~ msgid "Open File"
+#~ msgstr "Mở Tệp"

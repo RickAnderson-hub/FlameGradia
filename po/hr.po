@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gradia\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-09-28 15:35+0200\n"
+"POT-Creation-Date: 2027-01-01 10:51+1300\n"
 "PO-Revision-Date: 2025-11-09 19:50+0100\n"
 "Last-Translator: Milo Ivir <mail@mivirtype.de>\n"
 "Language-Team: \n"
@@ -17,393 +17,460 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: Poedit 3.8\n"
 
-#: data/be.alexandervanhee.gradia.desktop.in.in:2
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:11
+#: data/io.github.rickanderson_hub.FlameGradia.desktop.in.in:2
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:11
 msgid "FlameGradia"
 msgstr "FlameGradia"
 
-#: data/be.alexandervanhee.gradia.desktop.in.in:3
+#: data/io.github.rickanderson_hub.FlameGradia.desktop.in.in:3
 msgid "Make your images ready for the world"
 msgstr "Pripremi svoje slike za svijet"
 
-#: data/be.alexandervanhee.gradia.desktop.in.in:10
+#: data/io.github.rickanderson_hub.FlameGradia.desktop.in.in:11
 msgid "Image;Gradient;Background;Screenshot;Edit;"
 msgstr "Slika;Gradijent;Pozadina;Snimka ekrana;Uredi;"
 
-#: data/be.alexandervanhee.gradia.desktop.in.in:15
+#: data/io.github.rickanderson_hub.FlameGradia.desktop.in.in:17
 msgid "New Window"
 msgstr "Novi prozor"
 
-#: data/be.alexandervanhee.gradia.desktop.in.in:20
+#: data/io.github.rickanderson_hub.FlameGradia.desktop.in.in:22
 msgid "Take Screenshot"
 msgstr "Snimi snimku ekrana"
 
-#: data/be.alexandervanhee.gradia.desktop.in.in:25
+#: data/io.github.rickanderson_hub.FlameGradia.desktop.in.in:27
 msgid "Take Fullscreen Screenshot"
 msgstr "Snimi snimku cjeloerkanskog prikaza"
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:12
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:12
 msgid "Annotate your screenshots"
 msgstr "Dodaj bilješke tvojim snimkama ekrana"
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:15
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:15
 msgid ""
-"FlameGradia helps you get your screenshots ready for sharing, whether quickly "
-"with friends or colleagues, or professionally with the entire world."
+"FlameGradia helps you get your screenshots ready for sharing, whether "
+"quickly with friends or colleagues, or professionally with the entire world."
 msgstr ""
-"FlameGradia pomaže u pripremanju tvojih snimki ekrana za dijeljenje, bilo brzo s "
-"prijateljima ili kolegama ili profesionalno s cijelim svijetom."
+"FlameGradia pomaže u pripremanju tvojih snimki ekrana za dijeljenje, bilo "
+"brzo s prijateljima ili kolegama ili profesionalno s cijelim svijetom."
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:16
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:16
+msgid ""
+"It started as a fork of Gradia and has a capture overlay modelled on "
+"Flameshot. It is not affiliated with either project."
+msgstr ""
+
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:17
 msgid "Key features:"
 msgstr "Glavne funkcije:"
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:18
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:19
 msgid "Ten annotation modes, including text, arrow, and censor"
 msgstr "Deset načina za bilješke, uključujući tekst, strelicu i cenzuru"
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:19
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:20
 msgid "Optional image and gradient backgrounds"
 msgstr "Opcionalne slike i gradijenti pozadine"
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:20
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:21
 msgid "Image settings like shadow, padding, and auto-balance"
 msgstr ""
 "Postavke slike kao što su sjena, unutranji odmak i automatsko usklađivanje"
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:21
-msgid "Quick upload flow to easily share images via services like Imgur"
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:22
+#, fuzzy
+msgid "Quick upload flow to easily share images via services like GoFile"
 msgstr ""
 "Brzi prijenos za jednostavno dijeljenje slika putem usluga kao što je Imgur"
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:22
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:23
 msgid "Convert code snippets into clean high-resolution images"
 msgstr "Pretvori isječke koda u čiste slike visoke rezolucije"
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:26
-msgid "Alexander Vanhee"
-msgstr "Alexander Vanhee"
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:27
+msgid "Rick Anderson"
+msgstr ""
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:266
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:270
-msgid "Edited screenshot"
-msgstr "Uređena snimka ekrana"
+#: src/app-constants.vala:26
+msgid "Red Flame"
+msgstr ""
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:274
-msgid "Startup view"
-msgstr "Početni prikaz"
+#: src/app-constants.vala:27
+#, fuzzy
+msgid "Sunset Orange"
+msgstr "Narančasta"
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:278
-msgid "UI element showcase"
-msgstr "Demonstracija UI elemenata"
+#: src/app-constants.vala:28
+msgid "Golden Hour"
+msgstr ""
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:282
-#: data/ui/image_generator_window.blp:5 data/ui/image_sidebar.blp:224
-#: data/ui/welcome_page.blp:79
-#: gradia/ui/image_creation/source_image_generator.py:397
-msgid "Source Snippets"
-msgstr "Isječci izvora"
+#: src/app-constants.vala:29
+msgid "Mint Fresh"
+msgstr ""
 
-#: data/ui/background_selector.blp:15
-msgid "None"
+#: src/app-constants.vala:30
+msgid "Ocean Breeze"
+msgstr ""
+
+#: src/app-constants.vala:31
+#, fuzzy
+msgid "Purple Dream"
+msgstr "Ljubičasta"
+
+#: src/app-constants.vala:32
+#, fuzzy
+msgid "Meadow"
+msgstr "Sjena"
+
+#: src/app-constants.vala:33
+msgid "Peach Sorbet"
+msgstr ""
+
+#: src/app-constants.vala:34
+msgid "Lagoon"
+msgstr ""
+
+#: src/app-constants.vala:35
+msgid "Berry"
+msgstr ""
+
+#: src/app-constants.vala:36
+msgid "Candy"
+msgstr ""
+
+#: src/app-constants.vala:37
+#, fuzzy
+msgid "Ember"
+msgstr "Broj"
+
+#: src/app-constants.vala:43
+msgid "PNG Image (*.png)"
+msgstr "PNG slika (*.png)"
+
+#: src/app-constants.vala:44
+msgid "JPEG Image (*.jpg)"
+msgstr "JPEG slika (*.jpg)"
+
+#: src/app-constants.vala:45
+msgid "WebP Image (*.webp)"
+msgstr "WebP slika (*.webp)"
+
+#: src/application.vala:16
+#, fuzzy
+msgid "Edited Image From %Y-%m-%d %H-%M-%S"
+msgstr "Uređena snimka ekrana od %Y-%m-%d %H-%M-%S"
+
+#: src/aspect-ratio-button.vala:6
+msgid "Aspect Ratio"
+msgstr "Omjer"
+
+#: src/aspect-ratio-button.vala:18
+msgid "Free"
+msgstr "Slobodno"
+
+#: src/aspect-ratio-button.vala:19
+msgid "Square"
+msgstr "Kvadrat"
+
+#: src/background-aspect-ratio-selector.vala:30
+#, fuzzy
+msgid "_Aspect Ratio"
+msgstr "Omjer"
+
+#: src/background-aspect-ratio-selector.vala:87
+#, fuzzy
+msgid "Custom Resolution"
+msgstr "Prilagođeni omjer"
+
+#: src/background-aspect-ratio-selector.vala:92
+msgid "Width"
+msgstr "Širina"
+
+#: src/background-aspect-ratio-selector.vala:94
+msgid "Height"
+msgstr "Visina"
+
+#: src/background-aspect-ratio-selector.vala:97
+msgid "Set"
+msgstr "Postavi"
+
+#: src/background_selector.blp:20
+#, fuzzy
+msgid "_None"
 msgstr "Bez"
 
-#: data/ui/background_selector.blp:20
-msgid "Solid"
+#: src/background_selector.blp:27
+#, fuzzy
+msgid "_Solid"
 msgstr "Puna boja"
 
-#: data/ui/background_selector.blp:25
-msgid "Gradient"
+#: src/background_selector.blp:34
+#, fuzzy
+msgid "_Gradient"
 msgstr "Gradijent"
 
-#: data/ui/background_selector.blp:30
-msgid "Image"
+#: src/background_selector.blp:41
+#, fuzzy
+msgid "_Image"
 msgstr "Slika"
 
-#: data/ui/confirm_close_dialog.blp:5
+#: src/capture-buttons.vala:11 src/provider_detail_page.blp:56
+#: src/shortcuts-dialog.blp:58 src/tool-config.vala:44
+msgid "Select"
+msgstr "Odaberi"
+
+#: src/capture-buttons.vala:12 src/shortcuts-dialog.blp:63
+#: src/tool-config.vala:39
+msgid "Pen"
+msgstr "Pisaljka"
+
+#: src/capture-buttons.vala:13 src/drawing_tools_group.blp:83
+#: src/shortcuts-dialog.blp:78
+msgid "Line"
+msgstr "Linija"
+
+#: src/capture-buttons.vala:14 src/drawing_tools_group.blp:84
+#: src/shortcuts-dialog.blp:73 src/tool-config.vala:40
+msgid "Arrow"
+msgstr "Strelica"
+
+#: src/capture-buttons.vala:15 src/shortcuts-dialog.blp:83
+#: src/tool-config.vala:41
+msgid "Rectangle"
+msgstr "Pravokutnik"
+
+#: src/capture-buttons.vala:16 src/shortcuts-dialog.blp:88
+#: src/tool-config.vala:42
+msgid "Oval"
+msgstr "Oval"
+
+#: src/capture-buttons.vala:17 src/shortcuts-dialog.blp:93
+#: src/tool-config.vala:45
+#, fuzzy
+msgid "Smart Highlighter"
+msgstr "Isticanje"
+
+#: src/capture-buttons.vala:18 src/shortcuts-dialog.blp:68
+#: src/tool-config.vala:43
+msgid "Text"
+msgstr "Tekst"
+
+#: src/capture-buttons.vala:19 src/shortcuts-dialog.blp:103
+#: src/tool-config.vala:48
+msgid "Number"
+msgstr "Broj"
+
+#: src/capture-buttons.vala:20 src/shortcuts-dialog.blp:98
+#: src/tool-config.vala:46
+msgid "Censor"
+msgstr "Cenzura"
+
+#: src/capture-buttons.vala:21 src/shortcuts-dialog.blp:108
+#: src/tool-config.vala:47
+msgid "Spotlight"
+msgstr ""
+
+#: src/capture-buttons.vala:22 src/image_stack.blp:279
+#: src/shortcuts-dialog.blp:43
+msgid "Undo"
+msgstr "Poništi"
+
+#: src/capture-buttons.vala:23 src/image_stack.blp:289
+#: src/shortcuts-dialog.blp:48
+msgid "Redo"
+msgstr "Ponovi"
+
+#: src/capture-buttons.vala:25 src/image_stack.blp:124 src/ocr_dialog.blp:5
+#: src/ocr_dialog.blp:12 src/ocr_dialog.blp:18 src/preferences_window.blp:151
+msgid "Text Extraction"
+msgstr "Izdvajanje teksta"
+
+#: src/capture-buttons.vala:26 src/image_sidebar.blp:286
+#: src/shortcuts-dialog.blp:34
+msgid "Share Image"
+msgstr "Dijeli sliku"
+
+#: src/capture-buttons.vala:27 src/image_sidebar.blp:265
+#, fuzzy
+msgid "Save File"
+msgstr "Spremi u datoteku"
+
+#: src/capture-buttons.vala:28 src/image_sidebar.blp:276
+msgid "Copy to Clipboard"
+msgstr "Kopiraj u međuspremnik"
+
+#: src/capture-buttons.vala:29 src/shortcuts-dialog.blp:132
+msgid "Continue in the Editor"
+msgstr ""
+
+#: src/capture-buttons.vala:30 src/confirm_close_dialog.blp:11
+#: src/dialogs.vala:77 src/preferences-window.vala:119
+#: src/shortcuts-dialog.blp:122 src/window.vala:494
+msgid "Cancel"
+msgstr "Odustani"
+
+#: src/capture-permission.vala:14 src/capture-permission.vala:26
+#, fuzzy
+msgid "Allow Screenshots"
+msgstr "Snimke ekrana"
+
+#: src/capture-permission.vala:20
+msgid "Continue"
+msgstr ""
+
+#: src/capture-permission.vala:27
+msgid ""
+"FlameGradia needs your permission to capture the screen. You only have to "
+"allow this once."
+msgstr ""
+
+#: src/capture-permission.vala:56
+msgid ""
+"The screenshot was not allowed. You can try again, or allow it for "
+"FlameGradia in the system settings."
+msgstr ""
+
+#: src/color-wheel.vala:14 src/quick-color-picker.vala:9 src/selectors.vala:19
+#: src/tool-layout.vala:17 src/tool-layout.vala:28 src/tool-layout.vala:77
+msgid "Red"
+msgstr "Crvena"
+
+#: src/color-wheel.vala:15 src/selectors.vala:20
+msgid "Orange"
+msgstr "Narančasta"
+
+#: src/color-wheel.vala:16 src/quick-color-picker.vala:12 src/selectors.vala:21
+#: src/tool-layout.vala:20 src/tool-layout.vala:31 src/tool-layout.vala:80
+msgid "Yellow"
+msgstr "Žuta"
+
+#: src/color-wheel.vala:17 src/quick-color-picker.vala:10 src/selectors.vala:22
+#: src/tool-layout.vala:18 src/tool-layout.vala:29 src/tool-layout.vala:78
+msgid "Green"
+msgstr "Zelena"
+
+#: src/color-wheel.vala:18
+msgid "Cyan"
+msgstr ""
+
+#: src/color-wheel.vala:19 src/quick-color-picker.vala:11 src/selectors.vala:23
+#: src/tool-layout.vala:19 src/tool-layout.vala:30 src/tool-layout.vala:79
+msgid "Blue"
+msgstr "Plava"
+
+#: src/color-wheel.vala:20 src/selectors.vala:24 src/tool-layout.vala:81
+msgid "Purple"
+msgstr "Ljubičasta"
+
+#: src/color-wheel.vala:21
+msgid "Pink"
+msgstr ""
+
+#: src/color-wheel.vala:22 src/quick-color-picker.vala:13 src/selectors.vala:30
+#: src/tool-layout.vala:21 src/tool-layout.vala:33
+msgid "Black"
+msgstr "Crna"
+
+#: src/color-wheel.vala:23 src/quick-color-picker.vala:14 src/selectors.vala:29
+#: src/tool-layout.vala:22 src/tool-layout.vala:32 src/tool-layout.vala:82
+msgid "White"
+msgstr "Bijela"
+
+#. A tooltip here would cover the colors around it
+#: src/color-wheel.vala:41 src/quick-color-picker.vala:141
+#: src/selectors.vala:44
+msgid "More Colors…"
+msgstr "Više boja …"
+
+#: src/capture-session.vala:113 src/capture-window.vala:24
+#: src/image_sidebar.blp:24 src/shortcuts-dialog.blp:14
+#, fuzzy
+msgid "Take a Screenshot"
+msgstr "Snimi snimku ekrana"
+
+#: src/confirm_close_dialog.blp:5
 msgid "Close FlameGradia?"
 msgstr "Zatvoriti aplikaciju FlameGradia?"
 
-#: data/ui/confirm_close_dialog.blp:6
+#: src/confirm_close_dialog.blp:6
 msgid "Are you sure you want to exit? All unsaved changes will be lost."
 msgstr ""
 "Stvano želiš zatvoriti aplikaciju? Izgubit ćeš sve nespremljene promjene."
 
-#: data/ui/confirm_close_dialog.blp:11
-#: gradia/ui/dialog/delete_screenshots_dialog.py:54
-#: gradia/ui/image_exporters.py:149 gradia/ui/window.py:479
-msgid "Cancel"
-msgstr "Odustani"
-
-#: data/ui/confirm_close_dialog.blp:12 data/ui/ocr_dialog.blp:83
+#: src/confirm_close_dialog.blp:12 src/ocr_dialog.blp:100
+#: src/ocr_dialog.blp:161 src/ocr-dialog.vala:209
 msgid "Copy"
 msgstr "Kopiraj"
 
-#: data/ui/confirm_close_dialog.blp:13
+#: src/confirm_close_dialog.blp:13
 msgid "Close"
 msgstr "Zatvori"
 
-#: data/ui/confirm_close_dialog.blp:20
+#: src/confirm_close_dialog.blp:20
 msgid "Don't Ask Again"
 msgstr "Nemoj ponovo pitati"
 
-#: data/ui/drawing_tools_group.blp:7
-msgid "Annotation Tools"
-msgstr "Alati za bilješke"
+#: src/flame-capture-window.vala:68
+msgid ""
+"Drag to select an area\n"
+"Enter copies the whole screen, Esc cancels"
+msgstr ""
 
-#: data/ui/drawing_tools_group.blp:60 data/ui/drawing_tools_group.blp:75
-msgid "Fill"
-msgstr "Ispuna"
+#: src/flame-capture-window.vala:79
+msgid "Open Tool Settings"
+msgstr ""
 
-#: data/ui/drawing_tools_group.blp:82
-msgid "Border"
-msgstr "Rub"
+#: src/flame-capture-window.vala:79
+msgid "Space"
+msgstr ""
 
-#: data/ui/drawing_tools_group.blp:98
-msgid "Fill Color Picker"
-msgstr "Birač boja ispune"
+#: src/flame-capture-window.vala:427 src/image-exporters.vala:138
+#: src/image-exporters.vala:228
+msgid "Failed to copy image to clipboard"
+msgstr "Neuspjelo kopiranje slike u međuspremnik"
 
-#: data/ui/drawing_tools_group.blp:105
-msgid "Outline Color Picker"
-msgstr "Birač boja konture"
+#: src/flame-capture-window.vala:437 src/loaded-image.vala:257
+#, fuzzy
+msgid "Screenshot"
+msgstr "Snimke ekrana"
 
-#: data/ui/gradient_step_dialog.blp:7
-msgid "Edit Gradient Steps"
-msgstr "Uredi korake gradijenta"
+#: src/flame-capture-window.vala:445 src/image-exporters.vala:104
+msgid "Unsupported image file extension"
+msgstr "Nepodržana ekstenzija slikovne datoteke"
 
-#: data/ui/gradient_step_dialog.blp:35
-msgid "Gradient Steps"
-msgstr "Koraci gradijenta"
+#: src/flame-capture-window.vala:448 src/image-exporters.vala:106
+msgid "Export Failed"
+msgstr "Izvoz nije uspio"
 
-#: data/ui/gradient_step_dialog.blp:36
-msgid "You can add up to five steps"
-msgstr "Možeš dodati do pet koraka"
+#: src/flame-capture-window.vala:478 src/image-loaders.vala:67
+#: src/image_sidebar.blp:72
+#, fuzzy
+msgid "Add Image"
+msgstr "Slika"
 
-#: data/ui/gradient_step_dialog.blp:39
-msgid "Add Step"
-msgstr "Dodaj korak"
+#: src/flame-capture-window.vala:481 src/image-loaders.vala:70
+#, fuzzy
+msgid "Failed to add image"
+msgstr "Neuspio izvoz slike"
 
-#: data/ui/image_generator_window.blp:29
-msgid "Language"
-msgstr "Jezik"
+#: src/flame-capture-window.vala:509 src/image-loaders.vala:35
+#, fuzzy, c-format
+msgid "Failed to load image: %s"
+msgstr "Neuspjelo učitavanje slike iz URL-a."
 
-#: data/ui/image_generator_window.blp:39
-msgid "Style"
-msgstr "Stil"
-
-#: data/ui/image_generator_window.blp:54
-msgid "Default"
-msgstr "Zadano"
-
-#: data/ui/image_generator_window.blp:69
-msgid "Window Frame"
-msgstr "Okvir prozora"
-
-#: data/ui/image_generator_window.blp:74
-msgid "Add a window frame around the code"
-msgstr "Dodaj okvira prozora oko koda"
-
-#: data/ui/image_generator_window.blp:81
-msgid "Line Numbers"
-msgstr "Brojevi redaka"
-
-#: data/ui/image_generator_window.blp:86
-msgid "Add a number before each new line of code"
-msgstr "Dodaj broj prije svakog novog retka koda"
-
-#: data/ui/image_generator_window.blp:113
-msgid "Export"
-msgstr "Izvezi"
-
-#: data/ui/image_sidebar.blp:17 data/ui/welcome_page.blp:60
-msgid "Open Image…"
-msgstr "Otvori sliku …"
-
-#: data/ui/image_sidebar.blp:24 data/ui/welcome_page.blp:49
-msgid "Take a Screenshot…"
-msgstr "Snimi sliku ekrana …"
-
-#: data/ui/image_sidebar.blp:31 data/ui/welcome_page.blp:24
-msgid "Main Menu"
-msgstr "Glavni izbornik"
-
-#: data/ui/image_sidebar.blp:52
-msgid "Image Options"
-msgstr "Opcije za slike"
-
-#: data/ui/image_sidebar.blp:55
-msgid "Padding"
-msgstr "Unutarnji odmak"
-
-#: data/ui/image_sidebar.blp:67
-msgid "Corner Radius"
-msgstr "Polumjer kuta"
-
-#: data/ui/image_sidebar.blp:83
-msgid "Shadow"
-msgstr "Sjena"
-
-#: data/ui/image_sidebar.blp:103
-msgid "Auto Balance"
-msgstr "Automatsko usklađivanje"
-
-#: data/ui/image_sidebar.blp:108
-msgid "Rotation"
-msgstr "Okretanje"
-
-#: data/ui/image_sidebar.blp:117
-msgid "Rotate Anticlockwise"
-msgstr "Okreni nalijevo"
-
-#: data/ui/image_sidebar.blp:125
-msgid "Rotate Clockwise"
-msgstr "Okreni nadesno"
-
-#: data/ui/image_sidebar.blp:136
-msgid "Current File"
-msgstr "Trenutačna datoteka"
-
-#: data/ui/image_sidebar.blp:139
-msgid "Name"
-msgstr "Ime"
-
-#: data/ui/image_sidebar.blp:140 data/ui/image_sidebar.blp:146
-#: data/ui/image_sidebar.blp:165
-msgid "N/A"
-msgstr "--"
-
-#: data/ui/image_sidebar.blp:145
-msgid "Location"
-msgstr "Mjesto"
-
-#: data/ui/image_sidebar.blp:156
-msgid "Open Folder"
-msgstr "Otvori mapu"
-
-#: data/ui/image_sidebar.blp:164
-msgid "Modified image size"
-msgstr "Promijenjena veličina slike"
-
-#: data/ui/image_sidebar.blp:183
-msgid "Save As…"
-msgstr "Spremi kao …"
-
-#: data/ui/image_sidebar.blp:194
-msgid "Copy to Clipboard"
-msgstr "Kopiraj u međuspremnik"
-
-#: data/ui/image_sidebar.blp:204 gradia/ui/ui_parts.py:103
-msgid "Share Image"
-msgstr "Dijeli sliku"
-
-#: data/ui/image_sidebar.blp:228
-msgid "Delete Taken Screenshot(s)"
-msgstr "Izbriši snimljene snimke ekrana"
-
-#: data/ui/image_sidebar.blp:235 data/ui/preferences_window.blp:6
-#: data/ui/welcome_page.blp:85 gradia/ui/ui_parts.py:131
-msgid "Preferences"
-msgstr "Postavke"
-
-#: data/ui/image_sidebar.blp:239 data/ui/welcome_page.blp:89
-#: gradia/ui/ui_parts.py:130
-msgid "Keyboard Shortcuts"
-msgstr "Tipkovni prečaci"
-
-#: data/ui/image_sidebar.blp:243 data/ui/welcome_page.blp:93
-msgid "About FlameGradia"
-msgstr "O aplikaciji FlameGradia"
-
-#: data/ui/image_stack.blp:8 data/ui/welcome_page.blp:15
-msgid "Drop Image Here"
-msgstr "Ispusti sliku ovdje"
-
-#: data/ui/image_stack.blp:79
-msgid "Open Sidebar"
-msgstr "Otvori bočnu traku"
-
-#: data/ui/image_stack.blp:92
-msgid "Crop…"
-msgstr "Obreži …"
-
-#: data/ui/image_stack.blp:105 data/ui/ocr_dialog.blp:5
-#: data/ui/ocr_dialog.blp:15 data/ui/preferences_window.blp:91
-msgid "Text Extraction"
-msgstr "Izdvajanje teksta"
-
-#: data/ui/image_stack.blp:118 gradia/ui/ui_parts.py:108
-msgid "Erase Selected"
-msgstr "Izbriši odabrano"
-
-#: data/ui/image_stack.blp:136
-msgid "Reset Crop Selection"
-msgstr "Resetiraj odabir obrezivanja"
-
-#: data/ui/image_stack.blp:165
-msgid "Confirm"
-msgstr "Potvrdi"
-
-#: data/ui/image_stack.blp:166
-msgid "Confirm Crop Selection"
-msgstr "Potvrdi odabir obrezivanja"
-
-#: data/ui/image_stack.blp:205 gradia/ui/ui_parts.py:127
-msgid "Reset Zoom"
-msgstr "Resetiraj zumiranje"
-
-#: data/ui/image_stack.blp:229 gradia/ui/ui_parts.py:126
-msgid "Zoom Out"
-msgstr "Umanji prikaz"
-
-#: data/ui/image_stack.blp:239 gradia/ui/ui_parts.py:125
-msgid "Zoom In"
-msgstr "Uvećaj prikaz"
-
-#: data/ui/image_stack.blp:255 gradia/ui/ui_parts.py:106
-msgid "Undo"
-msgstr "Poništi"
-
-#: data/ui/image_stack.blp:265 gradia/ui/ui_parts.py:107
-msgid "Redo"
-msgstr "Ponovi"
-
-#: data/ui/image_stack.blp:275
-msgid "Clear All"
-msgstr "Izbriši sve"
-
-#: data/ui/ocr_dialog.blp:16
-msgid "Crop image to adjust OCR area"
-msgstr "Obreži sliku za podešavanje OCR područja"
-
-#: data/ui/ocr_dialog.blp:22
-msgid "Select Language"
-msgstr "Odaberi jezik"
-
-#: data/ui/ocr_dialog.blp:52
-msgid "No Text Found"
-msgstr "Nije pronađen nijedan tekst"
-
-#: data/ui/ocr_dialog.blp:53
-msgid "Please make a new selection"
-msgstr "Napravi novi odabir"
-
-#: data/ui/preferences/custom_provider_page.blp:6
-#: gradia/ui/preferences/provider_selection_window.py:132
-#: gradia/ui/provider_selection_window.py:133
+#: src/custom_provider_page.blp:6
 msgid "Custom Provider"
 msgstr "Prilagođeni pružatelj usluga"
 
-#: data/ui/preferences/custom_provider_page.blp:13
-#: gradia/ui/image_exporters.py:148
+#: src/custom_provider_page.blp:13
 msgid "Save"
 msgstr "Spremi"
 
-#: data/ui/preferences/custom_provider_page.blp:36
-#: data/ui/preferences/provider_detail_page.blp:105
+#: src/custom_provider_page.blp:37 src/provider_detail_page.blp:103
 msgid "Upload Command"
 msgstr "Naredba za prijenos"
 
-#: data/ui/preferences/custom_provider_page.blp:37
+#: src/custom_provider_page.blp:38
 msgid ""
 "Enter a custom command to upload files. Use $1 as a placeholder for the file "
 "path."
@@ -411,61 +478,787 @@ msgstr ""
 "Unesi prilagođenu naredbu za prijenos datoteka. Koristi $1 kao rezervirano "
 "mjesto za stazu datoteke."
 
-#: data/ui/preferences/ocr_model_page.blp:5
-#: data/ui/preferences/ocr_model_page.blp:28 data/ui/preferences_window.blp:93
+#: src/dialogs.vala:20
+msgid "A Flameshot-style capture overlay, built on Gradia"
+msgstr ""
+
+#: src/dialogs.vala:31
+msgid "translator-credits"
+msgstr "Milo Ivir <mail@milotype.de>"
+
+#: src/dialogs.vala:35
+msgid "Based on"
+msgstr ""
+
+#: src/dialogs.vala:39
+msgid "Code and Design Borrowed from"
+msgstr "Kod i dizajn su posuđeni od"
+
+#: src/dialogs.vala:46
+msgid "Image Sources"
+msgstr "Izvori slika"
+
+#: src/dialogs.vala:56
+msgid "No screenshots to delete"
+msgstr "Nema snimki ekrana za brisanje"
+
+#: src/dialogs.vala:72
+msgid "Trash Screenshot?"
+msgstr "Baciti snimku ekrana u smeće?"
+
+#: src/dialogs.vala:72
+msgid "Trash Screenshots?"
+msgstr "Baciti snimke ekrana u smeće?"
+
+#: src/dialogs.vala:73
+msgid "Are you sure you want to trash the following file?"
+msgstr "Stvarno želiš baciti sljedeću datoteku u smeće?"
+
+#: src/dialogs.vala:73
+msgid "Are you sure you want to trash the following files?"
+msgstr "Stvarno želiš baciti sljedeće datoteke u smeće?"
+
+#: src/dialogs.vala:78
+msgid "Trash"
+msgstr "Smeće"
+
+#: src/dialogs.vala:83
+msgid "Screenshot moved to trash"
+msgstr "Snimka ekrana je premještena u smeće"
+
+#: src/dialogs.vala:83
+msgid "Screenshots moved to trash"
+msgstr "Snimke ekrana su premještene u smeće"
+
+#: src/drawing_tools_group.blp:7
+msgid "Annotation Tools"
+msgstr "Alati za bilješke"
+
+#: src/drawing_tools_group.blp:67
+msgid "Fill"
+msgstr "Ispuna"
+
+#: src/drawing_tools_group.blp:85
+msgid "Double Arrow"
+msgstr ""
+
+#: src/drawing_tools_group.blp:114
+msgid "Fill Color Picker"
+msgstr "Birač boja ispune"
+
+#: src/drawing_tools_group.blp:121
+msgid "Outline Color Picker"
+msgstr "Birač boja konture"
+
+#: src/gradia-daemon.c:78
+#, fuzzy
+msgid "Take an Interactive Screenshot"
+msgstr "Interaktivna snimka ekrana"
+
+#: src/gradia-daemon.c:80
+#, fuzzy
+msgid "Take a Full Screen Screenshot"
+msgstr "Snimi snimku cjeloerkanskog prikaza"
+
+#: src/gradia-daemon.c:84
+#, fuzzy
+msgid "Annotate the Screen"
+msgstr "Dodaj bilješke tvojim snimkama ekrana"
+
+#: src/gradient-editor.vala:259
+#, c-format
+msgid "Color %d of %d"
+msgstr ""
+
+#: src/gradient_selector.blp:6
+msgid "Gradient Background"
+msgstr "Gradijent pozadine"
+
+#: src/gradient_selector.blp:11
+msgid "Open Step Dialog"
+msgstr "Otvori dijalog koraka"
+
+#: src/gradient_selector.blp:14
+#, fuzzy
+msgid "Gradient Presets"
+msgstr "Predlošci gradijenta …"
+
+#: src/gradient_selector.blp:34 src/gradient_selector.blp:88
+msgid "Angle"
+msgstr ""
+
+#: src/gradient_selector.blp:54
+msgid "Linear"
+msgstr "Linearno"
+
+#: src/gradient_selector.blp:60
+msgid "Radial"
+msgstr "Kružno"
+
+#: src/gradient_selector.blp:66
+msgid "Conic"
+msgstr "Konično"
+
+#: src/gradient_selector.blp:72
+msgid "Mesh"
+msgstr ""
+
+#: src/gradient_selector.blp:113
+msgid "Remove Selected Color Step"
+msgstr "Ukloni odabrani korak boje"
+
+#: src/gradient_selector.blp:127
+#, fuzzy
+msgid "Gradient Colors"
+msgstr "Gradijent"
+
+#: src/gradient_selector.blp:139 src/selectors.vala:122
+#, fuzzy
+msgid "Edit Mesh Gradient"
+msgstr "Uredi korake gradijenta"
+
+#: src/gradient_step_dialog.blp:8
+msgid "Edit Gradient Steps"
+msgstr "Uredi korake gradijenta"
+
+#: src/gradient_step_dialog.blp:45
+msgid "Gradient Steps"
+msgstr "Koraci gradijenta"
+
+#: src/gradient_step_dialog.blp:46
+msgid "You can add up to five steps"
+msgstr "Možeš dodati do pet koraka"
+
+#: src/gradient_step_dialog.blp:50
+msgid "Add Step"
+msgstr "Dodaj korak"
+
+#: src/image-exporters.vala:74
+msgid "Edit"
+msgstr "Uredi"
+
+#: src/image-exporters.vala:100
+msgid "Image Saved"
+msgstr "Slika je spremljena"
+
+#: src/image-exporters.vala:100
+msgid "Show in Files"
+msgstr ""
+
+#: src/image-exporters.vala:114
+msgid "Save Image As"
+msgstr "Spremi sliku kao"
+
+#: src/image-exporters.vala:135 src/image-exporters.vala:236
+msgid "Image Copied"
+msgstr "Slika je kopirana"
+
+#: src/image-exporters.vala:181
+#, fuzzy
+msgid "Uploading…"
+msgstr "Prenesi"
+
+#: src/image-exporters.vala:194
+msgid "Custom command failed: "
+msgstr "Prilagođena naredba nije uspjela: "
+
+#: src/image-exporters.vala:198
+msgid "Warning: "
+msgstr "Upozorenje: "
+
+#: src/image-exporters.vala:201
+msgid "No output from command"
+msgstr "Nema rezultata od naredbe"
+
+#: src/image-exporters.vala:208
+msgid "Link generated successfully"
+msgstr "Poveznica je uspješno generirana"
+
+#: src/image-exporters.vala:208 src/ocr_dialog.blp:151 src/ocr-dialog.vala:211
+msgid "Open Link"
+msgstr "Otvori poveznicu"
+
+#: src/image-exporters.vala:212
+msgid "Result copied to clipboard"
+msgstr "Rezultat je kopiran u međuspremnik"
+
+#: src/image-exporters.vala:215
+msgid "Failed to run custom export command"
+msgstr "Neuspjelo pokretanje prilagođene naredbe za izvoz"
+
+#: src/image-exporters.vala:236
+msgid "You can now paste it from the clipboard."
+msgstr "Sada ga možeš zalijepiti iz međuspremnika."
+
+#: src/image-exporters.vala:267
+msgid "Close Operation Failed"
+msgstr "Operacija zatvaranja nije uspjela"
+
+#: src/image-exporters.vala:267
+msgid "Failed to export image"
+msgstr "Neuspio izvoz slike"
+
+#: src/image_generator_window.blp:5 src/source-image-generator.vala:113
+#: src/welcome_page.blp:42
+msgid "Source Snippets"
+msgstr "Isječci izvora"
+
+#: src/image_generator_window.blp:35
+msgid "Language"
+msgstr "Jezik"
+
+#: src/image_generator_window.blp:50
+msgid "Style"
+msgstr "Stil"
+
+#: src/image_generator_window.blp:72
+msgid "Default"
+msgstr "Zadano"
+
+#: src/image_generator_window.blp:93
+msgid "Window Frame"
+msgstr "Okvir prozora"
+
+#: src/image_generator_window.blp:99
+msgid "Add a window frame around the code"
+msgstr "Dodaj okvira prozora oko koda"
+
+#: src/image_generator_window.blp:108
+msgid "Line Numbers"
+msgstr "Brojevi redaka"
+
+#: src/image_generator_window.blp:114
+msgid "Add a number before each new line of code"
+msgstr "Dodaj broj prije svakog novog retka koda"
+
+#: src/image_generator_window.blp:145
+msgid "Export"
+msgstr "Izvezi"
+
+#: src/image-loaders.vala:29
+msgid "Screenshot captured!"
+msgstr "Snimka ekrana je snimljena!"
+
+#: src/image-loaders.vala:31
+msgid "Source snippet Generated!"
+msgstr "Isječak izvora je generiran!"
+
+#: src/image-loaders.vala:48
+msgid "Image Files"
+msgstr "Datoteke slika"
+
+#: src/image-loaders.vala:58 src/image_sidebar.blp:17
+#: src/shortcuts-dialog.blp:9
+msgid "Open Image"
+msgstr "Otvori sliku"
+
+#: src/image-loaders.vala:95
+#, fuzzy
+msgid "Dropped Image"
+msgstr "Ispusti sliku ovdje"
+
+#: src/image_selector.blp:5
+msgid "Image Background"
+msgstr "Slika pozadine"
+
+#: src/image_selector.blp:9
+#, fuzzy
+msgid "Image Presets"
+msgstr "Predlošci slika …"
+
+#: src/image_selector.blp:13
+msgid "Select Image"
+msgstr "Odaberi sliku"
+
+#: src/image_selector.blp:42
+msgid "Select an Image"
+msgstr "Odaberi sliku"
+
+#: src/image_selector.blp:47
+msgid "Supported Image Formats"
+msgstr "Podržani formati slika"
+
+#: src/image_sidebar.blp:31 src/welcome_page.blp:34
+msgid "Main Menu"
+msgstr "Glavni izbornik"
+
+#: src/image_sidebar.blp:54
+msgid "Preview of the finished image"
+msgstr ""
+
+#: src/image_sidebar.blp:66
+msgid "Image Options"
+msgstr "Opcije za slike"
+
+#: src/image_sidebar.blp:81
+#, fuzzy
+msgid "_Corner Radius"
+msgstr "Polumjer kuta"
+
+#: src/image_sidebar.blp:119
+#, fuzzy
+msgid "_Shadow"
+msgstr "Sjena"
+
+#: src/image_sidebar.blp:154
+#, fuzzy
+msgid "_Auto Balance"
+msgstr "Automatsko usklađivanje"
+
+#: src/image_sidebar.blp:161
+#, fuzzy
+msgid "Canvas Options"
+msgstr "Opcije za spremanje"
+
+#: src/image_sidebar.blp:164
+#, fuzzy
+msgid "_Padding"
+msgstr "Unutarnji odmak"
+
+#: src/image_sidebar.blp:208
+msgid "Current File"
+msgstr "Trenutačna datoteka"
+
+#: src/image_sidebar.blp:211
+msgid "Name"
+msgstr "Ime"
+
+#: src/image_sidebar.blp:212 src/image_sidebar.blp:222
+#: src/image_sidebar.blp:245
+msgid "N/A"
+msgstr "--"
+
+#: src/image_sidebar.blp:220
+#, fuzzy
+msgid "_Location"
+msgstr "Mjesto"
+
+#: src/image_sidebar.blp:235
+msgid "Open Folder"
+msgstr "Otvori mapu"
+
+#: src/image_sidebar.blp:244
+msgid "Modified image size"
+msgstr "Promijenjena veličina slike"
+
+#: src/image_sidebar.blp:329
+#, fuzzy
+msgid "_Source Snippets"
+msgstr "Isječci izvora"
+
+#: src/image_sidebar.blp:334
+#, fuzzy
+msgid "_Delete Taken Screenshot(s)"
+msgstr "Izbriši snimljene snimke ekrana"
+
+#: src/image_sidebar.blp:341 src/welcome_page.blp:115
+#, fuzzy
+msgid "_Preferences"
+msgstr "Postavke"
+
+#: src/image_sidebar.blp:346 src/welcome_page.blp:120
+#, fuzzy
+msgid "_Keyboard Shortcuts"
+msgstr "Tipkovni prečaci"
+
+#: src/image_sidebar.blp:351 src/welcome_page.blp:125
+#, fuzzy
+msgid "_About FlameGradia"
+msgstr "O aplikaciji FlameGradia"
+
+#: src/image-stack.vala:60
+msgid "Scan Text and QR Codes"
+msgstr ""
+
+#: src/image_stack.blp:24
+msgid "Back"
+msgstr ""
+
+#: src/image_stack.blp:92
+msgid "Open Sidebar"
+msgstr "Otvori bočnu traku"
+
+#: src/image_stack.blp:108
+#, fuzzy
+msgid "Crop Image"
+msgstr "Ispusti sliku ovdje"
+
+#: src/image_stack.blp:140 src/shortcuts-dialog.blp:53
+msgid "Erase Selected"
+msgstr "Izbriši odabrano"
+
+#: src/image_stack.blp:158
+#, fuzzy
+msgid "Disable Crop"
+msgstr "Resetiraj obrezivanje"
+
+#: src/image_stack.blp:187
+msgid "Confirm"
+msgstr "Potvrdi"
+
+#: src/image_stack.blp:188
+msgid "Confirm Crop Selection"
+msgstr "Potvrdi odabir obrezivanja"
+
+#: src/image_stack.blp:229 src/shortcuts-dialog.blp:190
+msgid "Reset Zoom"
+msgstr "Resetiraj zumiranje"
+
+#: src/image_stack.blp:253 src/shortcuts-dialog.blp:185
+msgid "Zoom Out"
+msgstr "Umanji prikaz"
+
+#: src/image_stack.blp:263 src/shortcuts-dialog.blp:180
+msgid "Zoom In"
+msgstr "Uvećaj prikaz"
+
+#: src/image_stack.blp:299
+msgid "Clear All"
+msgstr "Izbriši sve"
+
+#: src/loaded-image.vala:241
+#, fuzzy
+msgid "Clipboard Image"
+msgstr "Dijeli sliku"
+
+#: src/loaded-image.vala:243
+#, fuzzy
+msgid "Screenshot From %Y-%m-%d %H-%M-%S"
+msgstr "Uređena snimka ekrana od %Y-%m-%d %H-%M-%S"
+
+#: src/loaded-image.vala:245
+#, fuzzy
+msgid "Snippet From %Y-%m-%d %H-%M-%S"
+msgstr "Isječak izvora od %Y-%m-%d %H-%M-%S"
+
+#: src/loaded-image.vala:255
+#, fuzzy
+msgid "From clipboard"
+msgstr "Umetni iz međuspremnika"
+
+#: src/loaded-image.vala:259
+#, fuzzy
+msgid "Source"
+msgstr "Izvori slika"
+
+#: src/mesh-gradient-dialog.vala:264
+#, fuzzy
+msgid "Mesh Gradient"
+msgstr "Gradijent"
+
+#: src/mesh-gradient-dialog.vala:289
+msgid "Remove Point"
+msgstr ""
+
+#: src/mesh-gradient-dialog.vala:295
+#, fuzzy
+msgid "Point Color"
+msgstr "Odaberi boju"
+
+#: src/mesh-gradient-dialog.vala:306
+msgid "Grain"
+msgstr ""
+
+#: src/mesh-gradient-dialog.vala:310
+msgid ""
+"Click to add a point, drag to move it and press Delete to remove it. Up to "
+"eight points."
+msgstr ""
+
+#: src/ocr_dialog.blp:19
+msgid "Crop image to adjust OCR area"
+msgstr "Obreži sliku za podešavanje OCR područja"
+
+#: src/ocr_dialog.blp:24
+msgid "Select Language"
+msgstr "Odaberi jezik"
+
+#: src/ocr_dialog.blp:54
+msgid "No Text Found"
+msgstr "Nije pronađen nijedan tekst"
+
+#: src/ocr_dialog.blp:55
+msgid "Please make a new selection"
+msgstr "Napravi novi odabir"
+
+#: src/ocr_dialog.blp:64
+#, fuzzy
+msgid "Text Extraction Failed"
+msgstr "Izdvajanje teksta"
+
+#: src/ocr_dialog.blp:116
+msgid "Scan QR"
+msgstr ""
+
+#: src/ocr_dialog.blp:135 src/ocr-dialog.vala:194
+msgid "QR Code"
+msgid_plural "QR Codes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/ocr-dialog.vala:40
+#, fuzzy
+msgid "OCR Language Models"
+msgstr "Jezični modeli"
+
+#: src/ocr-dialog.vala:72
+msgid "Delete Model"
+msgstr ""
+
+#: src/ocr-dialog.vala:72
+msgid "Download Model"
+msgstr ""
+
+#: src/ocr-dialog.vala:81
+#, fuzzy, c-format
+msgid "Downloaded '%s' Successfully"
+msgstr "Poveznica je uspješno generirana"
+
+#: src/ocr-dialog.vala:84
+#, fuzzy, c-format
+msgid "Failed to Download '%s'"
+msgstr "Neuspjelo učitavanje snimke ekrana"
+
+#: src/ocr-dialog.vala:149
+#, fuzzy
+msgid "No Text or QR Codes Found"
+msgstr "Nije pronađen nijedan tekst"
+
+#: src/ocr-dialog.vala:249
+msgid "Copied!"
+msgstr "Kopirano!"
+
+#: src/ocr_model_page.blp:5
 msgid "Language Models"
 msgstr "Jezični modeli"
 
-#: data/ui/preferences/ocr_model_page.blp:29
-msgid "Using the correct language model can improve OCR accuracy."
+#: src/ocr_model_page.blp:21
+#, fuzzy
+msgid "Search languages…"
+msgstr "Odaberi jezik"
+
+#: src/ocr_model_page.blp:50
+#, fuzzy
+msgid ""
+"A Language Model is required to use the OCR feature.\n"
+"Using the correct language model improves OCR accuracy."
 msgstr "Korištenje ispravnog jezičnog modela može poboljšati točnost OCR-a."
 
-#: data/ui/preferences/provider_detail_page.blp:56
-#: gradia/overlay/drawing_actions.py:54 gradia/ui/ui_parts.py:109
-msgid "Select"
-msgstr "Odaberi"
+#: src/ocr_model_page.blp:68
+#, fuzzy
+msgid "No Results Found"
+msgstr "Nije pronađen nijedan tekst"
 
-#: data/ui/preferences/provider_detail_page.blp:63
+#: src/ocr_model_page.blp:69
+msgid "Try a different search term"
+msgstr ""
+
+#: src/preferences_window.blp:7 src/shortcuts-dialog.blp:229
+msgid "Preferences"
+msgstr "Postavke"
+
+#: src/preferences_window.blp:11 src/shortcuts-dialog.blp:216
+msgid "General"
+msgstr "Opće"
+
+#: src/preferences_window.blp:14
+#, fuzzy
+msgid "Global Shortcuts"
+msgstr "Tipkovni prečaci"
+
+#: src/preferences_window.blp:15
+msgid "Set the key combinations in system settings, under “Apps”"
+msgstr ""
+
+#: src/preferences_window.blp:18
+msgid "_Print Screen Key"
+msgstr ""
+
+#: src/preferences_window.blp:19
+msgid "Open the capture overlay with Print Screen"
+msgstr ""
+
+#: src/preferences_window.blp:24
+#, fuzzy
+msgid "Screens_hot"
+msgstr "Snimke ekrana"
+
+#: src/preferences_window.blp:25
+msgid "Open the capture overlay with a global shortcut"
+msgstr ""
+
+#: src/preferences_window.blp:32
+msgid "Overla_y"
+msgstr ""
+
+#: src/preferences_window.blp:33
+msgid "Select and annotate an area directly on the screen"
+msgstr ""
+
+#: src/preferences_window.blp:39
+msgid "Screenshots"
+msgstr "Snimke ekrana"
+
+#: src/preferences_window.blp:42
+#, fuzzy
+msgid "_Recent Directory"
+msgstr "Nedavni direktorij"
+
+#: src/preferences_window.blp:44
+msgid "Used for home screen"
+msgstr "Koristi se za početni ekran"
+
+#: src/preferences_window.blp:67
+#, fuzzy
+msgid "_Save Format"
+msgstr "Format slika"
+
+#: src/preferences_window.blp:69
+msgid "Default format for saved screenshots"
+msgstr "Zadani format za spremljene snimke ekrana"
+
+#: src/preferences_window.blp:74
+msgid "Closing"
+msgstr "Zatvaranje"
+
+#: src/preferences_window.blp:77
+#, fuzzy
+msgid "_When Exiting"
+msgstr "Prilikom zatvaranja ačlikacije"
+
+#: src/preferences_window.blp:82
+#, fuzzy
+msgid "Ask for Confirmation"
+msgstr "Zatraži potvrdu"
+
+#: src/preferences_window.blp:83 src/shortcuts-dialog.blp:117
+#, fuzzy
+msgid "Copy and Close"
+msgstr "Kopiraj i zatvori "
+
+#: src/preferences_window.blp:84
+msgid "Close Instantly"
+msgstr "Zatvori trenutno"
+
+#: src/preferences_window.blp:90
+msgid "Close _After Copying"
+msgstr ""
+
+#: src/preferences_window.blp:92
+msgid "Close the window once the image is copied"
+msgstr ""
+
+#: src/preferences_window.blp:96
+#, fuzzy
+msgid "_Overwrite Last Screenshot on Close"
+msgstr "Prepiši zadnju snimku ekrana pri zatvaranju"
+
+#: src/preferences_window.blp:98
+msgid "Replace it with the annotated version"
+msgstr "Zamijeni je s verzijom s bilješkama"
+
+#: src/preferences_window.blp:99
+msgid "Replace last screenshot file with annotated version on close"
+msgstr ""
+"Zamijeni zadnju snimku ekrana s verzijom s bilješkama prilikom zatvaranja"
+
+#: src/preferences_window.blp:104
+#, fuzzy
+msgid "_Trash Screenshots on Close"
+msgstr "Baci snimke ekrana u smeće prilikom zatvaranja"
+
+#: src/preferences_window.blp:106
+msgid "Automatically move screenshots taken from within the app to trash"
+msgstr ""
+"Automatski premjesti snimke ekrana snimljenih unutar aplikacije u smeće"
+
+#: src/preferences_window.blp:107
+msgid "Trash screenshots on app close"
+msgstr "Baci snimke ekrana u smeće prilikom zatvaranja aplikacije"
+
+#: src/preferences_window.blp:113
+msgid "Image Upload Providers"
+msgstr "Pružatelji usluga prijenosa slika"
+
+#: src/preferences_window.blp:114
+msgid "Connect to your favorite upload providers, or create a link yourself"
+msgstr ""
+"Poveži se sa svojim omiljenim pružateljem usluge prijenosa ili stvori "
+"poveznicu"
+
+#: src/preferences_window.blp:117
+#, fuzzy
+msgid "_Provider"
+msgstr "Pružatelj usluge"
+
+#: src/preferences_window.blp:128 src/preferences-window.vala:88
+msgid "None Selected"
+msgstr "Ništa nije odabrano"
+
+#: src/preferences_window.blp:142
+#, fuzzy
+msgid "_Confirm on Upload"
+msgstr "Potvrdi prilikom prijenosa"
+
+#: src/preferences_window.blp:144 src/preferences_window.blp:145
+msgid "Ask for confirmation before running the upload command"
+msgstr "Zatraži potvrdu prije pokretanja naredbe za prijenos"
+
+#: src/preferences_window.blp:155
+#, fuzzy
+msgid "_Language Models"
+msgstr "Jezični modeli"
+
+#: src/preferences_window.blp:157
+msgid "Download Models to improve per-language accuracy"
+msgstr "Preuzmi modele za poboljšanje točnosti po jeziku"
+
+#: src/preferences-window.vala:114
+#, fuzzy
+msgid "Replace Print Screen Shortcut?"
+msgstr "Prečac za snimanje snimke ekrana"
+
+#: src/preferences-window.vala:115
+#, c-format
+msgid ""
+"Print Screen is currently used by “%s”. Turning this switch off again brings "
+"that back."
+msgstr ""
+
+#: src/preferences-window.vala:120
+msgid "Replace"
+msgstr ""
+
+#: src/preferences-window.vala:157
+msgid "Take screenshots with a keyboard shortcut"
+msgstr ""
+
+#: src/print-shortcut.vala:37
+#, fuzzy
+msgid "GNOME’s screenshot tool"
+msgstr "Nema snimki ekrana za brisanje"
+
+#: src/provider_detail_page.blp:63
 msgid "About"
 msgstr "Informacije"
 
-#: data/ui/preferences/provider_detail_page.blp:66
+#: src/provider_detail_page.blp:66
 msgid "Homepage"
 msgstr "Početna web-stranica"
 
-#: data/ui/preferences/provider_detail_page.blp:83
+#: src/provider_detail_page.blp:82
 msgid "Terms of Service"
 msgstr "Uvjeti usluge"
 
-#: data/ui/preferences/provider_detail_page.blp:101
+#: src/provider_detail_page.blp:99
 msgid "Features"
 msgstr "Funkcije"
 
-#: data/ui/preferences/provider_list_page.blp:5
+#: src/provider_list_page.blp:5
 msgid "Choose a Provider"
 msgstr "Odaberi pružatelja usluge"
 
-#: data/ui/preferences/provider_list_page.blp:12
-msgid "Loading"
-msgstr "Učitavanje"
-
-#: data/ui/preferences/provider_list_page.blp:26
-msgid "Error"
-msgstr "Greška"
-
-#: data/ui/preferences/provider_list_page.blp:40
-msgid "An error occurred"
-msgstr "Dogodila se greška"
-
-#: data/ui/preferences/provider_list_page.blp:41
-msgid "Please try again later"
-msgstr "Pokušaj ponovo kasnije"
-
-#: data/ui/preferences/provider_list_page.blp:50
-msgid "Providers"
-msgstr "Pružatelji usluge"
-
-#: data/ui/preferences/provider_list_page.blp:57
+#: src/provider_list_page.blp:14
 msgid ""
 "Select a third party image upload provider. These have their own terms and "
 "conditions."
@@ -473,732 +1266,448 @@ msgstr ""
 "Odaberi pružatelja usluge prijenosa slika. Oni imaju vlastite uvjete i "
 "odredbe."
 
-#: data/ui/preferences/screenshot_guide_page.blp:6
-msgid "Screenshot Shortcut Guide"
-msgstr "Vodič za prečace snimki ekrana"
+#: src/provider-pages.vala:16
+msgid "Free file sharing without an account"
+msgstr ""
 
-#: data/ui/preferences/screenshot_guide_page.blp:32
-msgid "Shortcut Setup Instructions"
-msgstr "Upute za postavljanje prečaca"
-
-#: data/ui/preferences/screenshot_guide_page.blp:44
+#: src/provider-pages.vala:17
 msgid ""
-"If you'd like the app to <b>open automatically</b> after taking a "
-"screenshot, you can set up a custom keyboard shortcut:\n"
-"\n"
-"<b>Steps:</b>\n"
-"1. Go to <b>Settings</b> → <b>Keyboard</b> → <b>View and Customize "
-"Shortcuts</b> → <b>Custom Shortcuts</b>.\n"
-"2. Click the <b>+</b> button to create a new shortcut.\n"
-"3. Set the <b>Name</b> to something like <i>Open FlameGradia with Screenshot</"
-"i>.\n"
-"4. For the <b>Command</b>, copy one of the commands below:"
+"GoFile is a file sharing service. Anyone with the link can see an uploaded "
+"image."
 msgstr ""
-"Ako želiš da se aplikacija <b>automatski otvara</b> nakon snimanja snimke "
-"ekrana, možeš postaviti prilagođeni tipkovni prečac:\n"
-"\n"
-"<b>Koraci:</b>\n"
-"1. Idi na <b>Postavke</b> → <b>Tipkovnica</b> → <b>Prikaži i prilagodi "
-"prečace</b> → <b>Prilagođeni prečaci</b>.\n"
-"2. Pritisni <b>gumb +</b> za stvaranje novog prečaca.\n"
-"3. <b>Postavi ime</b> na nešto poput <i>Otvori FlameGradia sa snimkom ekrana</"
-"i>.\n"
-"4. Za <b>naredbu</b> kopiraj jednu od naredbi u nastavku:"
 
-#: data/ui/preferences/screenshot_guide_page.blp:59
-msgid "Interactive Screenshot"
-msgstr "Interaktivna snimka ekrana"
-
-#: data/ui/preferences/screenshot_guide_page.blp:65
-msgid "Allows you to select an area to screenshot"
-msgstr "Omogućuje biranje područja za snimanje snimke ekrana"
-
-#: data/ui/preferences/screenshot_guide_page.blp:75
-#: data/ui/preferences/screenshot_guide_page.blp:100
-#: data/ui/preferences/screenshot_guide_page.blp:137
-msgid "Copy to clipboard"
-msgstr "Kopiraj u međuspremnik"
-
-#: data/ui/preferences/screenshot_guide_page.blp:84
-msgid "Full Screen Screenshot"
-msgstr "Snimka ekrana cjeloekranskog prikaza"
-
-#: data/ui/preferences/screenshot_guide_page.blp:90
-msgid "Takes a screenshot of all screens instantly"
-msgstr "Snimi snimke ekrana svih ekrana trenutno"
-
-#: data/ui/preferences/screenshot_guide_page.blp:104
-msgid ""
-"5. Assign a keyboard shortcut of your choice (<tt>Ctrl + Print</tt> should "
-"be free by default)."
+#: src/provider-pages.vala:22
+msgid "No registration or account required"
 msgstr ""
-"5. Dodijeli tipkovni prečac po tvom izboru (<tt>Ctrl + Print</tt> bi "
-"standardno trebao biti sloboadan."
 
-#: data/ui/preferences/screenshot_guide_page.blp:121
-msgid "Delayed Screenshot"
-msgstr "Odgođena snimka ekrana"
-
-#: data/ui/preferences/screenshot_guide_page.blp:127
-msgid "Delay the capture by a given duration (in milliseconds)."
-msgstr "Odgodi snimanje sa zadanim trajanjem (u milisekundama)."
-
-#: data/ui/preferences_window.blp:9 gradia/ui/ui_parts.py:129
-msgid "General"
-msgstr "Opće"
-
-#: data/ui/preferences_window.blp:11
-msgid "Screenshots"
-msgstr "Snimke ekrana"
-
-#: data/ui/preferences_window.blp:14
-msgid "Recent Directory"
-msgstr "Nedavni direktorij"
-
-#: data/ui/preferences_window.blp:15
-msgid "Used for home screen"
-msgstr "Koristi se za početni ekran"
-
-#: data/ui/preferences_window.blp:35
-msgid "Screenshot Shortcut"
-msgstr "Prečac za snimanje snimke ekrana"
-
-#: data/ui/preferences_window.blp:39
-msgid "Save Options"
-msgstr "Opcije za spremanje"
-
-#: data/ui/preferences_window.blp:41
-msgid "Image Format"
-msgstr "Format slika"
-
-#: data/ui/preferences_window.blp:42
-msgid "Default format for saved screenshots"
-msgstr "Zadani format za spremljene snimke ekrana"
-
-#: data/ui/preferences_window.blp:46
-msgid "Closing"
-msgstr "Zatvaranje"
-
-#: data/ui/preferences_window.blp:48
-msgid "When Exiting"
-msgstr "Prilikom zatvaranja ačlikacije"
-
-#: data/ui/preferences_window.blp:51
-msgid "Overwrite last screenshot on close"
-msgstr "Prepiši zadnju snimku ekrana pri zatvaranju"
-
-#: data/ui/preferences_window.blp:52
-msgid "Replace it with the annotated version"
-msgstr "Zamijeni je s verzijom s bilješkama"
-
-#: data/ui/preferences_window.blp:53
-msgid "Replace last screenshot file with annotated version on close"
-msgstr ""
-"Zamijeni zadnju snimku ekrana s verzijom s bilješkama prilikom zatvaranja"
-
-#: data/ui/preferences_window.blp:57
-msgid "Trash Screenshots on Close"
-msgstr "Baci snimke ekrana u smeće prilikom zatvaranja"
-
-#: data/ui/preferences_window.blp:58
-msgid "Automatically move screenshots taken from within the app to trash"
-msgstr ""
-"Automatski premjesti snimke ekrana snimljenih unutar aplikacije u smeće"
-
-#: data/ui/preferences_window.blp:59
-msgid "Trash screenshots on app close"
-msgstr "Baci snimke ekrana u smeće prilikom zatvaranja aplikacije"
-
-#: data/ui/preferences_window.blp:64
-msgid "Image Upload Providers"
-msgstr "Pružatelji usluga prijenosa slika"
-
-#: data/ui/preferences_window.blp:65
-msgid "Connect to your favorite upload providers, or create a link yourself"
-msgstr ""
-"Poveži se sa svojim omiljenim pružateljem usluge prijenosa ili stvori "
-"poveznicu"
-
-#: data/ui/preferences_window.blp:67
-msgid "Provider"
-msgstr "Pružatelj usluge"
-
-#: data/ui/preferences_window.blp:75
-#: gradia/ui/preferences/preferences_window.py:78
-msgid "None Selected"
-msgstr "Ništa nije odabrano"
-
-#: data/ui/preferences_window.blp:84
-msgid "Confirm on Upload"
-msgstr "Potvrdi prilikom prijenosa"
-
-#: data/ui/preferences_window.blp:85 data/ui/preferences_window.blp:86
-msgid "Ask for confirmation before running the upload command"
-msgstr "Zatraži potvrdu prije pokretanja naredbe za prijenos"
-
-#: data/ui/preferences_window.blp:94
-msgid "Download Models to improve per-language accuracy"
-msgstr "Preuzmi modele za poboljšanje točnosti po jeziku"
-
-#: data/ui/recent_picker.blp:24
-msgid "Screenshot Folder Not Found"
-msgstr "Mapa snimki ekrana nije pronađena"
-
-#: data/ui/recent_picker.blp:31
-msgid "Please set it in the Preferences menu"
-msgstr "Postavi je u izborniku postavki"
-
-#: data/ui/selectors/gradient_selector.blp:6
-msgid "Gradient Background"
-msgstr "Gradijent pozadine"
-
-#: data/ui/selectors/gradient_selector.blp:11
-msgid "Open Step Dialog"
-msgstr "Otvori dijalog koraka"
-
-#: data/ui/selectors/gradient_selector.blp:14
-msgid "Gradient Presets…"
-msgstr "Predlošci gradijenta …"
-
-#: data/ui/selectors/gradient_selector.blp:50
-msgid "Linear"
-msgstr "Linearno"
-
-#: data/ui/selectors/gradient_selector.blp:55
-msgid "Radial"
-msgstr "Kružno"
-
-#: data/ui/selectors/gradient_selector.blp:60
-msgid "Conic"
-msgstr "Konično"
-
-#: data/ui/selectors/gradient_selector.blp:103
-msgid "Remove Selected Color Step"
-msgstr "Ukloni odabrani korak boje"
-
-#: data/ui/selectors/image_selector.blp:5
-msgid "Image Background"
-msgstr "Slika pozadine"
-
-#: data/ui/selectors/image_selector.blp:9
-msgid "Image Presets…"
-msgstr "Predlošci slika …"
-
-#: data/ui/selectors/image_selector.blp:13
-msgid "Select Image"
-msgstr "Odaberi sliku"
-
-#: data/ui/selectors/image_selector.blp:42
-msgid "Select an Image"
-msgstr "Odaberi sliku"
-
-#: data/ui/selectors/image_selector.blp:47
-msgid "Supported Image Formats"
-msgstr "Podržani formati slika"
-
-#: data/ui/selectors/solid_selector.blp:5
-msgid "Solid Color Background"
-msgstr "Jednobojna pozadina"
-
-#: data/ui/welcome_page.blp:31
-msgid "Enhance an Image"
-msgstr "Poboljšaj sliku"
-
-#: data/ui/welcome_page.blp:32
-msgid "Drag and drop one here"
-msgstr "Povuci i ispusti jednu sliku ovdje"
-
-#: gradia/app_constants.py:68
-msgid "PNG Image (*.png)"
-msgstr "PNG slika (*.png)"
-
-#: gradia/app_constants.py:75
-msgid "JPEG Image (*.jpg)"
-msgstr "JPEG slika (*.jpg)"
-
-#: gradia/app_constants.py:82
-msgid "WebP Image (*.webp)"
-msgstr "WebP slika (*.webp)"
-
-#: gradia/backend/tool_config.py:214 gradia/backend/tool_config.py:223
-#: gradia/backend/tool_config.py:334 gradia/graphics/solid.py:190
-#: gradia/ui/widget/quick_color_picker.py:24
-msgid "Red"
-msgstr "Crvena"
-
-#: gradia/backend/tool_config.py:215 gradia/backend/tool_config.py:224
-#: gradia/backend/tool_config.py:335 gradia/graphics/solid.py:193
-#: gradia/ui/widget/quick_color_picker.py:25
-msgid "Green"
-msgstr "Zelena"
-
-#: gradia/backend/tool_config.py:216 gradia/backend/tool_config.py:225
-#: gradia/backend/tool_config.py:336 gradia/graphics/solid.py:194
-#: gradia/ui/widget/quick_color_picker.py:26
-msgid "Blue"
-msgstr "Plava"
-
-#: gradia/backend/tool_config.py:217 gradia/backend/tool_config.py:226
-#: gradia/backend/tool_config.py:337 gradia/graphics/solid.py:192
-#: gradia/ui/widget/quick_color_picker.py:27
-msgid "Yellow"
-msgstr "Žuta"
-
-#: gradia/backend/tool_config.py:218 gradia/backend/tool_config.py:228
-#: gradia/graphics/solid.py:201 gradia/ui/widget/quick_color_picker.py:28
-msgid "Black"
-msgstr "Crna"
-
-#: gradia/backend/tool_config.py:219 gradia/backend/tool_config.py:227
-#: gradia/backend/tool_config.py:339 gradia/graphics/solid.py:200
-#: gradia/ui/widget/quick_color_picker.py:29
-msgid "White"
-msgstr "Bijela"
-
-#: gradia/backend/tool_config.py:229 gradia/graphics/solid.py:203
-#: gradia/ui/widget/quick_color_picker.py:33
-msgid "Transparent"
-msgstr "Prozirna"
-
-#: gradia/backend/tool_config.py:338 gradia/graphics/solid.py:195
-msgid "Purple"
-msgstr "Ljubičasta"
-
-#: gradia/backend/ocr.py:42
-msgid "English"
-msgstr "Engleski"
-
-#: gradia/backend/ocr.py:43
-msgid "Chinese Simplified"
-msgstr "Kineski pojednostavljeni"
-
-#: gradia/backend/ocr.py:44
-msgid "Chinese Traditional"
-msgstr "Kineski tradicionalni"
-
-#: gradia/backend/ocr.py:45
-msgid "Spanish"
-msgstr "Španjolski"
-
-#: gradia/backend/ocr.py:46
-msgid "French"
-msgstr "Francuski"
-
-#: gradia/backend/ocr.py:47
-msgid "German"
-msgstr "Njemački"
-
-#: gradia/backend/ocr.py:48
-msgid "Japanese"
-msgstr "Japanski"
-
-#: gradia/backend/ocr.py:49
-msgid "Arabic"
-msgstr "Arapski"
-
-#: gradia/backend/ocr.py:50
-msgid "Russian"
-msgstr "Ruski"
-
-#: gradia/backend/ocr.py:51
-msgid "Portuguese"
-msgstr "Portugalski"
-
-#: gradia/backend/ocr.py:52
-msgid "Italian"
-msgstr "Talijanski"
-
-#: gradia/backend/ocr.py:53
-msgid "Korean"
-msgstr "Korejski"
-
-#: gradia/backend/ocr.py:54
-msgid "Hindi"
-msgstr "Hindski"
-
-#: gradia/backend/ocr.py:55
-msgid "Dutch"
-msgstr "Nizozemski"
-
-#: gradia/backend/ocr.py:56
-msgid "Turkish"
-msgstr "Turski"
-
-#: gradia/backend/ocr.py:57
-msgid "Kazakh"
-msgstr "Kazački"
-
-#: gradia/backend/ocr.py:58
-msgid "Occitan"
-msgstr "Okcitanski"
-
-#: gradia/backend/ocr.py:59
-msgid "Polish"
-msgstr "Poljski"
-
-#: gradia/backend/ocr.py:60
-msgid "Ukrainian"
-msgstr "Ukrajinski"
-
-#: gradia/backend/ocr.py:61
-msgid "Telugu"
-msgstr "Teluški"
-
-#: gradia/graphics/solid.py:130
-msgid "More Colors..."
-msgstr "Više boja …"
-
-#: gradia/graphics/solid.py:191
-msgid "Orange"
-msgstr "Narančasta"
-
-#: gradia/graphics/solid.py:196
-msgid "Pastel Pink"
-msgstr "Pastelno ružičasta"
-
-#: gradia/graphics/solid.py:197
-msgid "Pastel Yellow"
-msgstr "Pastelno žuta"
-
-#: gradia/graphics/solid.py:198
-msgid "Pastel Green"
-msgstr "Pastelno zelena"
-
-#: gradia/graphics/solid.py:199
-msgid "Pastel Cyan"
-msgstr "Pastelno cijan"
-
-#: gradia/graphics/solid.py:202
-msgid "Gray"
-msgstr "Siva"
-
-#: gradia/overlay/drawing_actions.py:48 gradia/ui/ui_parts.py:110
-msgid "Pen"
-msgstr "Pisaljka"
-
-#: gradia/overlay/drawing_actions.py:49 gradia/ui/ui_parts.py:113
-msgid "Arrow"
-msgstr "Strelica"
-
-#: gradia/overlay/drawing_actions.py:50 gradia/ui/ui_parts.py:112
-msgid "Line"
-msgstr "Linija"
-
-#: gradia/overlay/drawing_actions.py:51 gradia/ui/ui_parts.py:114
-msgid "Rectangle"
-msgstr "Pravokutnik"
-
-#: gradia/overlay/drawing_actions.py:52 gradia/ui/ui_parts.py:115
-msgid "Oval"
-msgstr "Oval"
-
-#: gradia/overlay/drawing_actions.py:53 gradia/ui/ui_parts.py:111
-msgid "Text"
-msgstr "Tekst"
-
-#: gradia/overlay/drawing_actions.py:55 gradia/ui/ui_parts.py:116
-msgid "Highlighter"
-msgstr "Isticanje"
-
-#: gradia/overlay/drawing_actions.py:56 gradia/ui/ui_parts.py:117
-msgid "Censor"
-msgstr "Cenzura"
-
-#: gradia/overlay/drawing_actions.py:57 gradia/ui/ui_parts.py:118
-msgid "Number"
-msgstr "Broj"
-
-#: gradia/ui/dialog/delete_screenshots_dialog.py:33
-msgid "No screenshots to delete"
-msgstr "Nema snimki ekrana za brisanje"
-
-#: gradia/ui/dialog/delete_screenshots_dialog.py:55
-msgid "Trash"
-msgstr "Smeće"
-
-#: gradia/ui/dialog/delete_screenshots_dialog.py:87
-msgid "Trash Screenshot?"
-msgstr "Baciti snimku ekrana u smeće?"
-
-#: gradia/ui/dialog/delete_screenshots_dialog.py:88
-msgid "Are you sure you want to trash the following file?"
-msgstr "Stvarno želiš baciti sljedeću datoteku u smeće?"
-
-#: gradia/ui/dialog/delete_screenshots_dialog.py:90
-msgid "Trash Screenshots?"
-msgstr "Baciti snimke ekrana u smeće?"
-
-#: gradia/ui/dialog/delete_screenshots_dialog.py:91
-msgid "Are you sure you want to trash the following files?"
-msgstr "Stvarno želiš baciti sljedeće datoteke u smeće?"
-
-#: gradia/ui/dialog/delete_screenshots_dialog.py:101
-msgid "Screenshot moved to trash"
-msgstr "Snimka ekrana je premještena u smeće"
-
-#: gradia/ui/dialog/delete_screenshots_dialog.py:103
-msgid "Screenshots moved to trash"
-msgstr "Snimke ekrana su premještene u smeće"
-
-#: gradia/ui/dialog/ocr_dialog.py:118
-#: gradia/ui/preferences/preferences_window.py:150
-#: gradia/ui/preferences/preferences_window.py:243
-msgid "Copied!"
-msgstr "Kopirano!"
-
-#: gradia/ui/image_creation/source_image_generator.py:554
-msgid "Source Snippet From %Y-%m-%d %H-%M-%S"
-msgstr "Isječak izvora od %Y-%m-%d %H-%M-%S"
-
-#: gradia/ui/image_exporters.py:103
-msgid "Edit"
-msgstr "Uredi"
-
-#: gradia/ui/image_exporters.py:106
-msgid "Enhanced Screenshot"
-msgstr "Poboljšana snimka ekrana"
-
-#: gradia/ui/image_exporters.py:145
-msgid "Save Image As"
-msgstr "Spremi sliku kao"
-
-#: gradia/ui/image_exporters.py:174
-msgid "Unsupported image file extension"
+#: src/provider-pages.vala:23
+#, fuzzy
+msgid "Supports large files"
 msgstr "Nepodržana ekstenzija slikovne datoteke"
 
-#: gradia/ui/image_exporters.py:183
-msgid "Image Saved"
-msgstr "Slika je spremljena"
+#: src/provider-pages.vala:26
+msgid "Files are kept for a limited time"
+msgstr ""
 
-#: gradia/ui/image_exporters.py:185
-msgid "Export Failed"
-msgstr "Izvoz nije uspio"
+#: src/provider-pages.vala:27
+msgid "The number of uploads is limited"
+msgstr ""
 
-#: gradia/ui/image_exporters.py:252
-msgid "No processed image available"
-msgstr "Nije dostupna nijedna obrađena slika"
+#: src/provider-pages.vala:28
+msgid "May not be available in some countries"
+msgstr ""
 
-#: gradia/ui/image_exporters.py:278 gradia/ui/image_exporters.py:460
-msgid "Image Copied"
-msgstr "Slika je kopirana"
+#: src/provider-pages.vala:71
+#, fuzzy
+msgid "_Custom Provider"
+msgstr "Prilagođeni pružatelj usluga"
 
-#: gradia/ui/image_exporters.py:281 gradia/ui/image_exporters.py:288
-msgid "Failed to copy image to clipboard"
-msgstr "Neuspjelo kopiranje slike u međuspremnik"
-
-#: gradia/ui/image_exporters.py:302
-msgid "Link generated successfully"
-msgstr "Poveznica je uspješno generirana"
-
-#: gradia/ui/image_exporters.py:303
-msgid "Open Link"
-msgstr "Otvori poveznicu"
-
-#: gradia/ui/image_exporters.py:340
-msgid "Custom command failed: "
-msgstr "Prilagođena naredba nije uspjela: "
-
-#: gradia/ui/image_exporters.py:346
-msgid "Warning: "
-msgstr "Upozorenje: "
-
-#: gradia/ui/image_exporters.py:357
-msgid "Result copied to clipboard"
-msgstr "Rezultat je kopiran u međuspremnik"
-
-#: gradia/ui/image_exporters.py:359
-msgid "No output from command"
-msgstr "Nema rezultata od naredbe"
-
-#: gradia/ui/image_exporters.py:362
-msgid "Failed to run custom export command"
-msgstr "Neuspjelo pokretanje prilagođene naredbe za izvoz"
-
-#: gradia/ui/image_exporters.py:408 gradia/ui/image_exporters.py:435
-msgid "Close Operation Failed"
-msgstr "Operacija zatvaranja nije uspjela"
-
-#: gradia/ui/image_exporters.py:408 gradia/ui/image_exporters.py:435
-msgid "Failed to export image"
-msgstr "Neuspio izvoz slike"
-
-#: gradia/ui/image_exporters.py:461
-msgid "You can now paste it from the clipboard."
-msgstr "Sada ga možeš zalijepiti iz međuspremnika."
-
-#: gradia/ui/image_loaders.py:87 gradia/ui/image_loaders.py:98
-#: gradia/ui/image_loaders.py:111
-msgid "Not a supported image format"
-msgstr "Nije podržan format slika"
-
-#: gradia/ui/image_loaders.py:122
-msgid "URL is not a supported image format"
-msgstr "URL nije podržan format slika"
-
-#: gradia/ui/image_loaders.py:131
-msgid "Failed to load image from URL."
-msgstr "Neuspjelo učitavanje slike iz URL-a."
-
-#: gradia/ui/image_loaders.py:140
-msgid "Open Image"
-msgstr "Otvori sliku"
-
-#: gradia/ui/image_loaders.py:143
-msgid "Image Files"
-msgstr "Datoteke slika"
-
-#: gradia/ui/image_loaders.py:248 gradia/ui/image_loaders.py:263
-msgid "Failed to take screenshot"
-msgstr "Neuspjelo snimanje slike ekrana"
-
-#: gradia/ui/image_loaders.py:278
-msgid "Screenshot cancelled"
-msgstr "Snimka ekrana je prekinuta"
-
-#: gradia/ui/image_loaders.py:293 gradia/ui/image_loaders.py:316
-msgid "Edited Screenshot From %Y-%m-%d %H-%M-%S"
-msgstr "Uređena snimka ekrana od %Y-%m-%d %H-%M-%S"
-
-#: gradia/ui/image_loaders.py:300 gradia/ui/image_loaders.py:323
-msgid "Screenshot captured!"
-msgstr "Snimka ekrana je snimljena!"
-
-#: gradia/ui/image_loaders.py:307
-msgid "Failed to process screenshot"
-msgstr "Neuspjela obrada snimke ekrana"
-
-#: gradia/ui/image_loaders.py:327
-msgid "Failed to load screenshot"
-msgstr "Neuspjelo učitavanje snimke ekrana"
-
-#: gradia/ui/image_loaders.py:391
-msgid "Source snippet Generated!"
-msgstr "Isječak izvora je generiran!"
-
-#: gradia/ui/preferences/preferences_window.py:112
-msgid "Ask For Confirmation"
-msgstr "Zatraži potvrdu"
-
-#: gradia/ui/preferences/preferences_window.py:113
-msgid "Copy and Close "
-msgstr "Kopiraj i zatvori "
-
-#: gradia/ui/preferences/preferences_window.py:114
-msgid "Close Instantly"
-msgstr "Zatvori trenutno"
-
-#: gradia/ui/preferences/provider_selection_window.py:133
-#: gradia/ui/provider_selection_window.py:134
+#: src/provider-pages.vala:72
 msgid "Create your own custom upload command"
 msgstr "Stvori vlastitu prilagođenu naredbu za prijenos"
 
-#: gradia/ui/preferences/provider_selection_window.py:301
-#: gradia/ui/provider_selection_window.py:302
+#: src/provider-pages.vala:159
 msgid "Custom"
 msgstr "Prilagođeno"
 
-#: gradia/ui/ui_parts.py:32
-msgid "Make your images ready for all"
-msgstr "Pripremi svoje slike za sve"
+#: src/quick-color-picker.vala:17 src/selectors.vala:32 src/tool-layout.vala:34
+msgid "Transparent"
+msgstr "Prozirna"
 
-#. Translators: This is a place to put your credits (formats: "Name https://example.com" or "Name <email@example.com>", no quotes) and is not meant to be translated literally.
-#: gradia/ui/ui_parts.py:45
-msgid "translator-credits"
-msgstr "Milo Ivir <mail@milotype.de>"
-
-#: gradia/ui/ui_parts.py:51
-msgid "Code and Design Borrowed from"
-msgstr "Kod i dizajn su posuđeni od"
-
-#: gradia/ui/ui_parts.py:63
-msgid "Image Sources"
-msgstr "Izvori slika"
-
-#: gradia/ui/ui_parts.py:98
-msgid "File Actions"
-msgstr "Radnje datoteka"
-
-#: gradia/ui/ui_parts.py:99
-msgid "Open File"
-msgstr "Otvori datoteku"
-
-#: gradia/ui/ui_parts.py:100
-msgid "Save to File"
-msgstr "Spremi u datoteku"
-
-#: gradia/ui/ui_parts.py:101
-msgid "Copy Image to Clipboard"
-msgstr "Kopiraj sliku u međuspremnik"
-
-#: gradia/ui/ui_parts.py:102
-msgid "Paste From Clipboard"
-msgstr "Umetni iz međuspremnika"
-
-#: gradia/ui/ui_parts.py:105
-msgid "Annotations"
-msgstr "Bilješke"
-
-#: gradia/ui/ui_parts.py:120
-msgid "Cropping"
-msgstr "Obrezivanje"
-
-#: gradia/ui/ui_parts.py:121
-msgid "Toggle Crop Mode"
-msgstr "Uključi/Isključi modus obrezivanja"
-
-#: gradia/ui/ui_parts.py:122
-msgid "Reset Crop"
-msgstr "Resetiraj obrezivanje"
-
-#: gradia/ui/ui_parts.py:124
-msgid "Zooming"
-msgstr "Zumiranje"
-
-#: gradia/ui/ui_parts.py:132
-msgid "Open Source Snippets"
-msgstr "Isječci otvorenog koda"
-
-#: gradia/ui/widget/aspect_ratio_button.py:26
-#: gradia/ui/widget/background_aspect_ratio_selector.py:52
-msgid "Aspect Ratio"
-msgstr "Omjer"
-
-#: gradia/ui/widget/aspect_ratio_button.py:38
-msgid "Free"
-msgstr "Slobodno"
-
-#: gradia/ui/widget/aspect_ratio_button.py:39
-msgid "Square"
-msgstr "Kvadrat"
-
-#: gradia/ui/widget/background_aspect_ratio_selector.py:113
-msgid "Custom Ratio"
-msgstr "Prilagođeni omjer"
-
-#: gradia/ui/widget/background_aspect_ratio_selector.py:121
-msgid "Width"
-msgstr "Širina"
-
-#: gradia/ui/widget/background_aspect_ratio_selector.py:137
-msgid "Height"
-msgstr "Visina"
-
-#: gradia/ui/widget/background_aspect_ratio_selector.py:153
-msgid "Set"
-msgstr "Postavi"
-
-#: gradia/ui/widget/quick_color_picker.py:103
-msgid "More Colors…"
-msgstr "Više boja …"
-
-#: gradia/ui/widget/quick_color_picker.py:108
+#: src/quick-color-picker.vala:22
 msgid "Choose Color"
 msgstr "Odaberi boju"
 
-#: gradia/ui/window.py:476
+#: src/recent_picker.blp:27
+msgid "Screenshot Folder Not Found"
+msgstr "Mapa snimki ekrana nije pronađena"
+
+#: src/recent_picker.blp:35
+msgid "Please set it in the Preferences menu"
+msgstr "Postavi je u izborniku postavki"
+
+#: src/recent_picker.blp:40
+#, fuzzy
+msgid "Open Preferences"
+msgstr "Postavke"
+
+#: src/selectors.vala:25
+msgid "Pastel Pink"
+msgstr "Pastelno ružičasta"
+
+#: src/selectors.vala:26
+msgid "Pastel Yellow"
+msgstr "Pastelno žuta"
+
+#: src/selectors.vala:27
+msgid "Pastel Green"
+msgstr "Pastelno zelena"
+
+#: src/selectors.vala:28
+msgid "Pastel Cyan"
+msgstr "Pastelno cijan"
+
+#: src/selectors.vala:31
+msgid "Gray"
+msgstr "Siva"
+
+#: src/shortcuts-dialog.blp:6
+msgid "File Actions"
+msgstr "Radnje datoteka"
+
+#: src/shortcuts-dialog.blp:19
+msgid "Save to File"
+msgstr "Spremi u datoteku"
+
+#: src/shortcuts-dialog.blp:24
+msgid "Copy Image to Clipboard"
+msgstr "Kopiraj sliku u međuspremnik"
+
+#: src/shortcuts-dialog.blp:29
+msgid "Paste From Clipboard"
+msgstr "Umetni iz međuspremnika"
+
+#: src/shortcuts-dialog.blp:40
+msgid "Annotations"
+msgstr "Bilješke"
+
+#: src/shortcuts-dialog.blp:114
+#, fuzzy
+msgid "Screen Capture"
+msgstr "Snimka ekrana je snimljena!"
+
+#: src/shortcuts-dialog.blp:127
+msgid "Toggle Tool Settings"
+msgstr ""
+
+#: src/shortcuts-dialog.blp:137
+msgid "Select Whole Screen"
+msgstr ""
+
+#: src/shortcuts-dialog.blp:142
+#, fuzzy
+msgid "Clear Selection"
+msgstr "Resetiraj odabir obrezivanja"
+
+#: src/shortcuts-dialog.blp:147
+#, fuzzy
+msgid "Move Selection"
+msgstr "Ništa nije odabrano"
+
+#: src/shortcuts-dialog.blp:152
+#, fuzzy
+msgid "Resize Selection"
+msgstr "Resetiraj odabir obrezivanja"
+
+#: src/shortcuts-dialog.blp:157
+msgid "Resize Selection Symmetrically"
+msgstr ""
+
+#: src/shortcuts-dialog.blp:163
+msgid "Cropping"
+msgstr "Obrezivanje"
+
+#: src/shortcuts-dialog.blp:166
+msgid "Toggle Crop Mode"
+msgstr "Uključi/Isključi modus obrezivanja"
+
+#: src/shortcuts-dialog.blp:171
+msgid "Reset Crop"
+msgstr "Resetiraj obrezivanje"
+
+#: src/shortcuts-dialog.blp:177
+msgid "Zooming"
+msgstr "Zumiranje"
+
+#: src/shortcuts-dialog.blp:195
+msgid "Pan Left"
+msgstr ""
+
+#: src/shortcuts-dialog.blp:200
+msgid "Pan Right"
+msgstr ""
+
+#: src/shortcuts-dialog.blp:205
+msgid "Pan Up"
+msgstr ""
+
+#: src/shortcuts-dialog.blp:210
+msgid "Pan Down"
+msgstr ""
+
+#: src/shortcuts-dialog.blp:219
+#, fuzzy
+msgid "Toggle Sidebar"
+msgstr "Otvori bočnu traku"
+
+#: src/shortcuts-dialog.blp:224
+msgid "Keyboard Shortcuts"
+msgstr "Tipkovni prečaci"
+
+#: src/shortcuts-dialog.blp:234
+msgid "Open Source Snippets"
+msgstr "Isječci otvorenog koda"
+
+#: src/shortcuts-dialog.blp:239
+#, fuzzy
+msgid "Delete Taken Screenshots"
+msgstr "Izbriši snimljene snimke ekrana"
+
+#: src/solid_selector.blp:5
+msgid "Solid Color Background"
+msgstr "Jednobojna pozadina"
+
+#: src/tool-config.vala:85
+msgid "Rainbow pen"
+msgstr ""
+
+#: src/tool-config.vala:86
+msgid "Neon pen"
+msgstr ""
+
+#: src/tool-config.vala:87
+msgid "Pepper pen"
+msgstr ""
+
+#: src/tool-config.vala:88
+msgid "Heart pen"
+msgstr ""
+
+#: src/tool-config.vala:89
+msgid "Sparkle pen"
+msgstr ""
+
+#: src/tool-config.vala:90
+msgid "Party pen"
+msgstr ""
+
+#: src/tool-config.vala:91
+msgid "Normal pen"
+msgstr ""
+
+#: src/welcome_page.blp:48
+msgid "Enhance an Image"
+msgstr "Poboljšaj sliku"
+
+#: src/welcome_page.blp:49
+msgid "Drag and drop one here"
+msgstr "Povuci i ispusti jednu sliku ovdje"
+
+#: src/welcome_page.blp:67
+msgid "Take a Screenshot…"
+msgstr "Snimi sliku ekrana …"
+
+#: src/welcome_page.blp:80
+msgid "Open Image…"
+msgstr "Otvori sliku …"
+
+#: src/welcome_page.blp:102
+msgid "Drop Image Here"
+msgstr "Ispusti sliku ovdje"
+
+#: src/window.vala:477
+#, fuzzy
+msgid "Select Provider"
+msgstr "Pružatelj usluge"
+
+#: src/window.vala:492
 msgid "Confirm Upload"
 msgstr "Potvrdi prijenos"
 
-#: gradia/ui/window.py:480
+#: src/window.vala:493
+#, fuzzy, c-format
+msgid "Are you sure you want to upload this image to %s?"
+msgstr "Stvarno želiš baciti sljedeće datoteke u smeće?"
+
+#: src/window.vala:495
 msgid "Upload"
 msgstr "Prenesi"
+
+#~ msgid "Alexander Vanhee"
+#~ msgstr "Alexander Vanhee"
+
+#~ msgid "Edited screenshot"
+#~ msgstr "Uređena snimka ekrana"
+
+#~ msgid "Startup view"
+#~ msgstr "Početni prikaz"
+
+#~ msgid "UI element showcase"
+#~ msgstr "Demonstracija UI elemenata"
+
+#~ msgid "Border"
+#~ msgstr "Rub"
+
+#~ msgid "Rotation"
+#~ msgstr "Okretanje"
+
+#~ msgid "Rotate Anticlockwise"
+#~ msgstr "Okreni nalijevo"
+
+#~ msgid "Rotate Clockwise"
+#~ msgstr "Okreni nadesno"
+
+#~ msgid "Save As…"
+#~ msgstr "Spremi kao …"
+
+#~ msgid "Crop…"
+#~ msgstr "Obreži …"
+
+#~ msgid "Loading"
+#~ msgstr "Učitavanje"
+
+#~ msgid "Error"
+#~ msgstr "Greška"
+
+#~ msgid "An error occurred"
+#~ msgstr "Dogodila se greška"
+
+#~ msgid "Please try again later"
+#~ msgstr "Pokušaj ponovo kasnije"
+
+#~ msgid "Providers"
+#~ msgstr "Pružatelji usluge"
+
+#~ msgid "Screenshot Shortcut Guide"
+#~ msgstr "Vodič za prečace snimki ekrana"
+
+#~ msgid "Shortcut Setup Instructions"
+#~ msgstr "Upute za postavljanje prečaca"
+
+#~ msgid ""
+#~ "If you'd like the app to <b>open automatically</b> after taking a "
+#~ "screenshot, you can set up a custom keyboard shortcut:\n"
+#~ "\n"
+#~ "<b>Steps:</b>\n"
+#~ "1. Go to <b>Settings</b> → <b>Keyboard</b> → <b>View and Customize "
+#~ "Shortcuts</b> → <b>Custom Shortcuts</b>.\n"
+#~ "2. Click the <b>+</b> button to create a new shortcut.\n"
+#~ "3. Set the <b>Name</b> to something like <i>Open FlameGradia with "
+#~ "Screenshot</i>.\n"
+#~ "4. For the <b>Command</b>, copy one of the commands below:"
+#~ msgstr ""
+#~ "Ako želiš da se aplikacija <b>automatski otvara</b> nakon snimanja snimke "
+#~ "ekrana, možeš postaviti prilagođeni tipkovni prečac:\n"
+#~ "\n"
+#~ "<b>Koraci:</b>\n"
+#~ "1. Idi na <b>Postavke</b> → <b>Tipkovnica</b> → <b>Prikaži i prilagodi "
+#~ "prečace</b> → <b>Prilagođeni prečaci</b>.\n"
+#~ "2. Pritisni <b>gumb +</b> za stvaranje novog prečaca.\n"
+#~ "3. <b>Postavi ime</b> na nešto poput <i>Otvori FlameGradia sa snimkom "
+#~ "ekrana</i>.\n"
+#~ "4. Za <b>naredbu</b> kopiraj jednu od naredbi u nastavku:"
+
+#~ msgid "Allows you to select an area to screenshot"
+#~ msgstr "Omogućuje biranje područja za snimanje snimke ekrana"
+
+#~ msgid "Copy to clipboard"
+#~ msgstr "Kopiraj u međuspremnik"
+
+#~ msgid "Full Screen Screenshot"
+#~ msgstr "Snimka ekrana cjeloekranskog prikaza"
+
+#~ msgid "Takes a screenshot of all screens instantly"
+#~ msgstr "Snimi snimke ekrana svih ekrana trenutno"
+
+#~ msgid ""
+#~ "5. Assign a keyboard shortcut of your choice (<tt>Ctrl + Print</tt> "
+#~ "should be free by default)."
+#~ msgstr ""
+#~ "5. Dodijeli tipkovni prečac po tvom izboru (<tt>Ctrl + Print</tt> bi "
+#~ "standardno trebao biti sloboadan."
+
+#~ msgid "Delayed Screenshot"
+#~ msgstr "Odgođena snimka ekrana"
+
+#~ msgid "Delay the capture by a given duration (in milliseconds)."
+#~ msgstr "Odgodi snimanje sa zadanim trajanjem (u milisekundama)."
+
+#~ msgid "English"
+#~ msgstr "Engleski"
+
+#~ msgid "Chinese Simplified"
+#~ msgstr "Kineski pojednostavljeni"
+
+#~ msgid "Chinese Traditional"
+#~ msgstr "Kineski tradicionalni"
+
+#~ msgid "Spanish"
+#~ msgstr "Španjolski"
+
+#~ msgid "French"
+#~ msgstr "Francuski"
+
+#~ msgid "German"
+#~ msgstr "Njemački"
+
+#~ msgid "Japanese"
+#~ msgstr "Japanski"
+
+#~ msgid "Arabic"
+#~ msgstr "Arapski"
+
+#~ msgid "Russian"
+#~ msgstr "Ruski"
+
+#~ msgid "Portuguese"
+#~ msgstr "Portugalski"
+
+#~ msgid "Italian"
+#~ msgstr "Talijanski"
+
+#~ msgid "Korean"
+#~ msgstr "Korejski"
+
+#~ msgid "Hindi"
+#~ msgstr "Hindski"
+
+#~ msgid "Dutch"
+#~ msgstr "Nizozemski"
+
+#~ msgid "Turkish"
+#~ msgstr "Turski"
+
+#~ msgid "Kazakh"
+#~ msgstr "Kazački"
+
+#~ msgid "Occitan"
+#~ msgstr "Okcitanski"
+
+#~ msgid "Polish"
+#~ msgstr "Poljski"
+
+#~ msgid "Ukrainian"
+#~ msgstr "Ukrajinski"
+
+#~ msgid "Telugu"
+#~ msgstr "Teluški"
+
+#~ msgid "More Colors..."
+#~ msgstr "Više boja …"
+
+#~ msgid "Enhanced Screenshot"
+#~ msgstr "Poboljšana snimka ekrana"
+
+#~ msgid "No processed image available"
+#~ msgstr "Nije dostupna nijedna obrađena slika"
+
+#~ msgid "Not a supported image format"
+#~ msgstr "Nije podržan format slika"
+
+#~ msgid "URL is not a supported image format"
+#~ msgstr "URL nije podržan format slika"
+
+#~ msgid "Failed to take screenshot"
+#~ msgstr "Neuspjelo snimanje slike ekrana"
+
+#~ msgid "Screenshot cancelled"
+#~ msgstr "Snimka ekrana je prekinuta"
+
+#~ msgid "Failed to process screenshot"
+#~ msgstr "Neuspjela obrada snimke ekrana"
+
+#~ msgid "Make your images ready for all"
+#~ msgstr "Pripremi svoje slike za sve"
+
+#~ msgid "Open File"
+#~ msgstr "Otvori datoteku"
