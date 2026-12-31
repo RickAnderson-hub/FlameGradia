@@ -16,9 +16,11 @@ Gradia is no longer merged in. The last merge was its commit `72aeff0` of 31 Dec
 - **Copy a fix or feature from Gradia only when it is wanted**, in a commit of its own that names Gradia's
   commit and its author.
 - **Keep the credit** to Gradia and its contributors in the README and the About dialog, and the license.
-- **Old names are fine**: the `Gd` namespace, `gradia-*` files and the `/be/alexandervanhee/gradia` resource and
-  D-Bus paths come from Gradia, and users do not see them. What users see is FlameGradia, with app ID
-  `io.github.rickanderson_hub.FlameGradia`.
+- **Do not add new `gradia` names.** The remaining ones, such as `gradia-*` files and the
+  `/be/alexandervanhee/gradia` resource path, are leftovers. The `Gd` namespace stays.
+- **Keep what installed copies rely on**: the app ID `io.github.rickanderson_hub.FlameGradia`, the settings path and
+  the meaning of its keys, the command-line options, and the D-Bus name and path of the daemon. An older daemon can
+  still be running after an update. When one of these has to change, handle the old form too.
 
 ## Commands
 
@@ -41,9 +43,9 @@ XDG_DATA_DIRS="$PWD/_devenv/share:${XDG_DATA_DIRS:-/usr/local/share:/usr/share}"
 
 - `main.vala` handles startup options, then `application.vala` (`Gd.App`) opens windows and overlays.
 - **Overlay**: `CaptureSession` takes the screenshot through the desktop portal and opens one
-  `FlameCaptureWindow` per monitor. That class extends `CaptureWindow`, and its `CaptureArea`
-  extends `CropOverlay`. `CaptureLayout` places the round buttons, and `CaptureFrame` adds the background
-  and padding.
+  `FlameCaptureWindow` per monitor. Its base class `CaptureWindow` shows the screenshot, and the subclass adds the
+  interface and keys. `CaptureArea` extends the editor's `CropOverlay`. `CaptureLayout` places the round buttons,
+  and `CaptureFrame` adds the background and padding.
 - **Editor**: `MainWindow` in `window.vala`. The overlay hands its selection and annotations to it
   through `open_capture`.
 - **Drawing**, shared by both: `DrawingOverlay` handles input, `drawing-actions.vala` holds the
@@ -64,7 +66,8 @@ XDG_DATA_DIRS="$PWD/_devenv/share:${XDG_DATA_DIRS:-/usr/local/share:/usr/share}"
   `README.md`. Editor keys are also listed in `src/shortcuts-dialog.blp`.
 - **Command-line option** → `data/help.txt`
 - **Dependency** → `src/meson.build`, `README.md`, `PKGBUILD` and `.SRCINFO` in `build-aux/arch`, both
-  Flatpak manifests, and `build-aux/snap/snapcraft.yaml`
+  Flatpak manifests, and `build-aux/snap/snapcraft.yaml`. In the manifests, use a git `url` with a `tag`, because
+  Renovate only updates those.
 
 Do not run the `flamegradia-update-po` target as part of a feature: it rewrites every translation file.
 
@@ -73,8 +76,8 @@ Do not run the `flamegradia-update-po` target as part of a feature: it rewrites 
 - **Match the surrounding code**: 4 spaces, a space before `(`, and `var` when the type is obvious. Indent
   `.blp`, JSON, XML, YAML and `meson.build` by 2 (`.editorconfig`).
 - **Comments explain why**, in a short plain sentence. Skip comments that repeat the code.
-- **Prefer a functional style**: pure functions, early returns and expressions,
-  with I/O and settings at the edges.
+- **Prefer a functional style**: pure functions, early returns and expressions, with I/O and settings at the
+  edges.
 - **No deprecated GTK or libadwaita APIs**. Find the recommended replacement.
 - **Write user-facing text in plain English**, including the README and release notes.
 - **Make all commits logical commits**: one self-contained change each, so each can be reviewed or reverted
