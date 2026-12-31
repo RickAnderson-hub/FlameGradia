@@ -8,7 +8,7 @@
   <name>FlameGradia</name>
   <shortdesc xml:lang="en">Make your screenshots ready for all</shortdesc>
   <description xml:lang="en">
-    FlameGradia is a fork of Gradia with a Flameshot-style capture overlay. It is a GTK 4 app for enhancing and preparing screenshots for blogs, social media, and documentation.
+    FlameGradia started as a fork of Gradia and has a Flameshot-style capture overlay. It is a GTK 4 app for enhancing and preparing screenshots for blogs, social media, and documentation.
     It supports background customization, annotation tools (pen, arrow, text, highlight, stamp), padding, cropping,
     and various export formats.
   </description>

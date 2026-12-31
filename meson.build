@@ -18,7 +18,7 @@ HELP_URL = 'https://github.com/RickAnderson-hub/FlameGradia#readme'
 
 # Constants
 PROJECT_RDNN_NAME = 'io.github.rickanderson_hub.FlameGradia'
-# Resource paths stay the same as in Gradia, so that its changes can still be merged
+# Left over from Gradia
 ROOT_PATH = '/be/alexandervanhee/gradia'
 PKGDATA_DIR = join_paths(get_option('prefix'), get_option('datadir'), meson.project_name())
 

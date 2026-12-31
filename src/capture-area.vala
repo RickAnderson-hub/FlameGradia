@@ -1,4 +1,4 @@
-// Gradia's area selection with the looks and controls of Flameshot
+// The editor's area selection with the looks and controls of Flameshot
 public class Gd.CaptureArea : CropOverlay {
     public const Gdk.RGBA UI_COLOR = { 0.455f, 0, 0.588f, 1 };
     private const Gdk.RGBA OUTSIDE = { 0, 0, 0, 0.745f };
