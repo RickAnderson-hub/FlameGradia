@@ -56,11 +56,14 @@ msgid ""
 "quickly with friends or colleagues, or professionally with the entire world."
 msgstr ""
 
+# Machine-drafted, needs review by a native speaker.
 #: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:16
 msgid ""
 "It started as a fork of Gradia and has a capture overlay modelled on "
 "Flameshot. It is not affiliated with either project."
 msgstr ""
+"Comencèt coma una derivacion de Gradia e a una interfàcia de captura "
+"inspirada de Flameshot. Es pas afiliada a cap dels dos projèctes."
 
 #: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:17
 msgid "Key features:"
@@ -79,9 +82,11 @@ msgstr "Apondre un imatge opcional e un fons desgradat a vòstres imatges"
 msgid "Image settings like shadow, padding, and auto-balance"
 msgstr ""
 
+# Machine-drafted, needs review by a native speaker.
 #: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:22
 msgid "Quick upload flow to easily share images via services like GoFile"
 msgstr ""
+"Mandadís rapid per partejar aisidament d'imatges via de servicis coma GoFile"
 
 #: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:23
 msgid "Convert code snippets into clean high-resolution images"
@@ -89,7 +94,7 @@ msgstr ""
 
 #: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:27
 msgid "Rick Anderson"
-msgstr ""
+msgstr "Rick Anderson"
 
 #: src/app-constants.vala:26
 msgid "Red Flame"
@@ -296,9 +301,10 @@ msgstr "Enregistrar lo fichièr"
 msgid "Copy to Clipboard"
 msgstr "Copiar al quichapapièrs"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/capture-buttons.vala:29 src/shortcuts-dialog.blp:132
 msgid "Continue in the Editor"
-msgstr ""
+msgstr "Contunhar dins l'editor"
 
 #: src/capture-buttons.vala:30 src/confirm_close_dialog.blp:11
 #: src/dialogs.vala:77 src/preferences-window.vala:119
@@ -306,26 +312,33 @@ msgstr ""
 msgid "Cancel"
 msgstr "Anullar"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/capture-permission.vala:14 src/capture-permission.vala:26
-#, fuzzy
 msgid "Allow Screenshots"
-msgstr "Captura d'ecran"
+msgstr "Autorizar las capturas d'ecran"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/capture-permission.vala:20
 msgid "Continue"
-msgstr ""
+msgstr "Contunhar"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/capture-permission.vala:27
 msgid ""
 "FlameGradia needs your permission to capture the screen. You only have to "
 "allow this once."
 msgstr ""
+"FlameGradia a besonh de vòstra permission per capturar l'ecran. Vos cal pas "
+"l'autorizar qu'un còp."
 
+# Machine-drafted, needs review by a native speaker.
 #: src/capture-permission.vala:56
 msgid ""
 "The screenshot was not allowed. You can try again, or allow it for "
 "FlameGradia in the system settings."
 msgstr ""
+"La captura d'ecran es pas estada autorizada. Podètz tornar ensajar, o "
+"l'autorizar per FlameGradia dins los paramètres del sistèma."
 
 #: src/color-wheel.vala:14 src/quick-color-picker.vala:9 src/selectors.vala:19
 #: src/tool-layout.vala:17 src/tool-layout.vala:28 src/tool-layout.vala:77
@@ -347,9 +360,10 @@ msgstr ""
 msgid "Green"
 msgstr ""
 
+# Machine-drafted, needs review by a native speaker.
 #: src/color-wheel.vala:18
 msgid "Cyan"
-msgstr ""
+msgstr "Cian"
 
 #: src/color-wheel.vala:19 src/quick-color-picker.vala:11 src/selectors.vala:23
 #: src/tool-layout.vala:19 src/tool-layout.vala:30 src/tool-layout.vala:79
@@ -360,9 +374,10 @@ msgstr ""
 msgid "Purple"
 msgstr ""
 
+# Machine-drafted, needs review by a native speaker.
 #: src/color-wheel.vala:21
 msgid "Pink"
-msgstr ""
+msgstr "Ròse"
 
 #: src/color-wheel.vala:22 src/quick-color-picker.vala:13 src/selectors.vala:30
 #: src/tool-layout.vala:21 src/tool-layout.vala:33
@@ -409,19 +424,24 @@ msgstr ""
 msgid "Don't Ask Again"
 msgstr ""
 
+# Machine-drafted, needs review by a native speaker.
 #: src/flame-capture-window.vala:68
 msgid ""
 "Drag to select an area\n"
 "Enter copies the whole screen, Esc cancels"
 msgstr ""
+"Lisatz per seleccionar una zòna\n"
+"Entrada còpia tot l'ecran, Escap anulla"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/flame-capture-window.vala:79
 msgid "Open Tool Settings"
-msgstr ""
+msgstr "Dobrir los paramètres de l'aisina"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/flame-capture-window.vala:79
 msgid "Space"
-msgstr ""
+msgstr "Espaci"
 
 #: src/flame-capture-window.vala:427 src/image-exporters.vala:138
 #: src/image-exporters.vala:228
@@ -475,17 +495,19 @@ msgid ""
 "path."
 msgstr ""
 
+# Machine-drafted, needs review by a native speaker.
 #: src/dialogs.vala:20
 msgid "A Flameshot-style capture overlay, built on Gradia"
-msgstr ""
+msgstr "Una interfàcia de captura a l'estil de Flameshot, bastida sus Gradia"
 
 #: src/dialogs.vala:31
 msgid "translator-credits"
 msgstr "Quentin PAGÈS"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/dialogs.vala:35
 msgid "Based on"
-msgstr ""
+msgstr "Basat sus"
 
 #: src/dialogs.vala:39
 msgid "Code and Design Borrowed from"
@@ -796,9 +818,10 @@ msgstr "Format d'imatge suportats"
 msgid "Main Menu"
 msgstr "Menú principal"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/image_sidebar.blp:54
 msgid "Preview of the finished image"
-msgstr ""
+msgstr "Apercebut de l'imatge final"
 
 #: src/image_sidebar.blp:66
 msgid "Image Options"
@@ -878,9 +901,10 @@ msgstr "Acorchis de clavièr"
 msgid "_About FlameGradia"
 msgstr "A prepaus de FlameGradia"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/image-stack.vala:60
 msgid "Scan Text and QR Codes"
-msgstr ""
+msgstr "Detectar lo tèxte e los còdis QR"
 
 #: src/image_stack.blp:24
 msgid "Back"
@@ -1075,22 +1099,25 @@ msgstr "Acorchis de clavièr"
 msgid "Set the key combinations in system settings, under “Apps”"
 msgstr ""
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences_window.blp:18
 msgid "_Print Screen Key"
-msgstr ""
+msgstr "Tòca _Impr. ecran"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences_window.blp:19
 msgid "Open the capture overlay with Print Screen"
-msgstr ""
+msgstr "Dobrir l'interfàcia de captura amb Impr. ecran"
 
 #: src/preferences_window.blp:24
 #, fuzzy
 msgid "Screens_hot"
 msgstr "Captura d'ecran"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences_window.blp:25
 msgid "Open the capture overlay with a global shortcut"
-msgstr ""
+msgstr "Dobrir l'interfàcia de captura amb un acorchi global"
 
 #: src/preferences_window.blp:32
 msgid "Overla_y"
@@ -1211,30 +1238,34 @@ msgstr ""
 msgid "Download Models to improve per-language accuracy"
 msgstr ""
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences-window.vala:114
-#, fuzzy
 msgid "Replace Print Screen Shortcut?"
-msgstr "Suprimir la captura d'ecran ?"
+msgstr "Remplaçar l'acorchi Impr. ecran ?"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences-window.vala:115
 #, c-format
 msgid ""
 "Print Screen is currently used by “%s”. Turning this switch off again brings "
 "that back."
 msgstr ""
+"La tòca Impr. ecran es actualament utilizada per « %s ». Desactivar aquesta "
+"opcion la restablirà."
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences-window.vala:120
 msgid "Replace"
-msgstr ""
+msgstr "Remplaçar"
 
 #: src/preferences-window.vala:157
 msgid "Take screenshots with a keyboard shortcut"
 msgstr ""
 
+# Machine-drafted, needs review by a native speaker.
 #: src/print-shortcut.vala:37
-#, fuzzy
 msgid "GNOME’s screenshot tool"
-msgstr "Cap de captura d'ecran de suprimir"
+msgstr "Aisina de captura d'ecran de GNOME"
 
 #: src/provider_detail_page.blp:63
 msgid "About"
@@ -1263,36 +1294,44 @@ msgid ""
 "conditions."
 msgstr ""
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:16
 msgid "Free file sharing without an account"
-msgstr ""
+msgstr "Partiment de fichièrs gratuit e sens compte"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:17
 msgid ""
 "GoFile is a file sharing service. Anyone with the link can see an uploaded "
 "image."
 msgstr ""
+"GoFile es un servici de partiment de fichièrs. Tota persona qu'a lo ligam "
+"pòt veire un imatge mandat."
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:22
 msgid "No registration or account required"
-msgstr ""
+msgstr "Cap d'inscripcion o de compte pas requerit"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:23
-#, fuzzy
 msgid "Supports large files"
-msgstr "Format d'imatge suportats"
+msgstr "Pren en carga los fichièrs voluminoses"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:26
 msgid "Files are kept for a limited time"
-msgstr ""
+msgstr "Los fichièrs son gardats pendent un temps limitat"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:27
 msgid "The number of uploads is limited"
-msgstr ""
+msgstr "Lo nombre de mandadisses es limitat"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:28
 msgid "May not be available in some countries"
-msgstr ""
+msgstr "Pòt èsser pas disponible dins d'unes païses"
 
 #: src/provider-pages.vala:71
 msgid "_Custom Provider"
@@ -1368,38 +1407,40 @@ msgstr "Pegar a partir del quichapapièrs"
 msgid "Annotations"
 msgstr "Anotacions"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:114
-#, fuzzy
 msgid "Screen Capture"
-msgstr "Captura d'ecran efectuada !"
+msgstr "Captura d'ecran"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:127
 msgid "Toggle Tool Settings"
-msgstr ""
+msgstr "Afichar o amagar los paramètres de l'aisina"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:137
-#, fuzzy
 msgid "Select Whole Screen"
-msgstr "Suprimir la captura d'ecran ?"
+msgstr "Seleccionar tot l'ecran"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:142
-#, fuzzy
 msgid "Clear Selection"
-msgstr "Escafar totas las anotacions"
+msgstr "Escafar la seleccion"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:147
-#, fuzzy
 msgid "Move Selection"
-msgstr "Suprimir la seleccion"
+msgstr "Desplaçar la seleccion"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:152
-#, fuzzy
 msgid "Resize Selection"
-msgstr "Suprimir la seleccion"
+msgstr "Redimensionar la seleccion"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:157
 msgid "Resize Selection Symmetrically"
-msgstr ""
+msgstr "Redimensionar la seleccion simetricament"
 
 #: src/shortcuts-dialog.blp:163
 msgid "Cropping"

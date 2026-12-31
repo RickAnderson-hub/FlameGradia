@@ -56,11 +56,14 @@ msgstr ""
 "legyen szó gyors megosztásról barátokkal vagy kollégákkal, vagy "
 "professzionális publikálásról a nagyvilág felé."
 
+# Machine-drafted, needs review by a native speaker.
 #: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:16
 msgid ""
 "It started as a fork of Gradia and has a capture overlay modelled on "
 "Flameshot. It is not affiliated with either project."
 msgstr ""
+"A Gradia elágazásaként indult, rögzítőfelülete pedig a Flameshot mintájára "
+"készült. Egyik projekthez sem kapcsolódik."
 
 #: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:17
 msgid "Key features:"
@@ -78,12 +81,12 @@ msgstr "Opcionális kép- és színátmenetes háttér"
 msgid "Image settings like shadow, padding, and auto-balance"
 msgstr "Kép beállítások, mint árnyék, kitöltés és automatikus egyensúly"
 
+# Machine-drafted, needs review by a native speaker.
 #: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:22
-#, fuzzy
 msgid "Quick upload flow to easily share images via services like GoFile"
 msgstr ""
-"Gyors feltöltési lehetőség a könnyű megosztásért olyan oldalakra, mint "
-"például az Imgur"
+"Gyors feltöltés a képek egyszerű megosztásához olyan szolgáltatásokkal, mint "
+"a GoFile"
 
 #: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:23
 msgid "Convert code snippets into clean high-resolution images"
@@ -91,7 +94,7 @@ msgstr "Forráskódrészletek letisztult, nagy felbontású képpé alakítása"
 
 #: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:27
 msgid "Rick Anderson"
-msgstr ""
+msgstr "Rick Anderson"
 
 #: src/app-constants.vala:26
 msgid "Red Flame"
@@ -301,9 +304,10 @@ msgstr "Mentés fájlba"
 msgid "Copy to Clipboard"
 msgstr "Másolás vágólapra"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/capture-buttons.vala:29 src/shortcuts-dialog.blp:132
 msgid "Continue in the Editor"
-msgstr ""
+msgstr "Folytatás a szerkesztőben"
 
 #: src/capture-buttons.vala:30 src/confirm_close_dialog.blp:11
 #: src/dialogs.vala:77 src/preferences-window.vala:119
@@ -311,26 +315,33 @@ msgstr ""
 msgid "Cancel"
 msgstr "Mégse"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/capture-permission.vala:14 src/capture-permission.vala:26
-#, fuzzy
 msgid "Allow Screenshots"
-msgstr "Képernyőképek"
+msgstr "Képernyőképek engedélyezése"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/capture-permission.vala:20
 msgid "Continue"
-msgstr ""
+msgstr "Folytatás"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/capture-permission.vala:27
 msgid ""
 "FlameGradia needs your permission to capture the screen. You only have to "
 "allow this once."
 msgstr ""
+"A FlameGradia alkalmazásnak az engedélyedre van szüksége a képernyő "
+"rögzítéséhez. Ezt csak egyszer kell engedélyezned."
 
+# Machine-drafted, needs review by a native speaker.
 #: src/capture-permission.vala:56
 msgid ""
 "The screenshot was not allowed. You can try again, or allow it for "
 "FlameGradia in the system settings."
 msgstr ""
+"A képernyőkép készítése nem lett engedélyezve. Próbáld újra, vagy "
+"engedélyezd a FlameGradia számára a rendszerbeállításokban."
 
 #: src/color-wheel.vala:14 src/quick-color-picker.vala:9 src/selectors.vala:19
 #: src/tool-layout.vala:17 src/tool-layout.vala:28 src/tool-layout.vala:77
@@ -351,9 +362,10 @@ msgstr "Citromsárga"
 msgid "Green"
 msgstr "Zöld"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/color-wheel.vala:18
 msgid "Cyan"
-msgstr ""
+msgstr "Cián"
 
 #: src/color-wheel.vala:19 src/quick-color-picker.vala:11 src/selectors.vala:23
 #: src/tool-layout.vala:19 src/tool-layout.vala:30 src/tool-layout.vala:79
@@ -364,9 +376,10 @@ msgstr "Kék"
 msgid "Purple"
 msgstr "Lila"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/color-wheel.vala:21
 msgid "Pink"
-msgstr ""
+msgstr "Rózsaszín"
 
 #: src/color-wheel.vala:22 src/quick-color-picker.vala:13 src/selectors.vala:30
 #: src/tool-layout.vala:21 src/tool-layout.vala:33
@@ -411,19 +424,24 @@ msgstr "Bezárás"
 msgid "Don't Ask Again"
 msgstr "Ne kérdezd újra"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/flame-capture-window.vala:68
 msgid ""
 "Drag to select an area\n"
 "Enter copies the whole screen, Esc cancels"
 msgstr ""
+"Húzással jelölj ki egy területet\n"
+"Az Enter a teljes képernyőt másolja, az Esc megszakítja"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/flame-capture-window.vala:79
 msgid "Open Tool Settings"
-msgstr ""
+msgstr "Eszközbeállítások megnyitása"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/flame-capture-window.vala:79
 msgid "Space"
-msgstr ""
+msgstr "Szóköz"
 
 #: src/flame-capture-window.vala:427 src/image-exporters.vala:138
 #: src/image-exporters.vala:228
@@ -479,17 +497,19 @@ msgstr ""
 "Adj meg egy egyéni parancsot fájlok feltöltéséhez. A $1 a fájl útvonalát "
 "helyettesíti."
 
+# Machine-drafted, needs review by a native speaker.
 #: src/dialogs.vala:20
 msgid "A Flameshot-style capture overlay, built on Gradia"
-msgstr ""
+msgstr "Flameshot-stílusú rögzítőfelület, a Gradia alapjaira építve"
 
 #: src/dialogs.vala:31
 msgid "translator-credits"
 msgstr "Kónya Márton <konyamarci52@proton.me>"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/dialogs.vala:35
 msgid "Based on"
-msgstr ""
+msgstr "Alapja"
 
 #: src/dialogs.vala:39
 msgid "Code and Design Borrowed from"
@@ -783,9 +803,10 @@ msgstr "Támogatott képformátumok"
 msgid "Main Menu"
 msgstr "Főmenü"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/image_sidebar.blp:54
 msgid "Preview of the finished image"
-msgstr ""
+msgstr "A kész kép előnézete"
 
 #: src/image_sidebar.blp:66
 msgid "Image Options"
@@ -867,9 +888,10 @@ msgstr "Gyorsbillentyűk"
 msgid "_About FlameGradia"
 msgstr "Névjegy"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/image-stack.vala:60
 msgid "Scan Text and QR Codes"
-msgstr ""
+msgstr "Szöveg és QR-kódok felismerése"
 
 #: src/image_stack.blp:24
 msgid "Back"
@@ -1071,22 +1093,25 @@ msgstr "Gyorsbillentyűk"
 msgid "Set the key combinations in system settings, under “Apps”"
 msgstr ""
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences_window.blp:18
 msgid "_Print Screen Key"
-msgstr ""
+msgstr "_Print Screen billentyű"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences_window.blp:19
 msgid "Open the capture overlay with Print Screen"
-msgstr ""
+msgstr "A rögzítőfelület megnyitása a Print Screen billentyűvel"
 
 #: src/preferences_window.blp:24
 #, fuzzy
 msgid "Screens_hot"
 msgstr "Képernyőképek"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences_window.blp:25
 msgid "Open the capture overlay with a global shortcut"
-msgstr ""
+msgstr "A rögzítőfelület megnyitása globális gyorsbillentyűvel"
 
 #: src/preferences_window.blp:32
 msgid "Overla_y"
@@ -1211,30 +1236,34 @@ msgstr "Nyelvi modellek"
 msgid "Download Models to improve per-language accuracy"
 msgstr "Tölts le modelleket, hogy jobb legyen a nyelvenkénti pontosság"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences-window.vala:114
-#, fuzzy
 msgid "Replace Print Screen Shortcut?"
-msgstr "Képernyőkép gyorsbillentyű"
+msgstr "Lecseréled a Print Screen gyorsbillentyűt?"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences-window.vala:115
 #, c-format
 msgid ""
 "Print Screen is currently used by “%s”. Turning this switch off again brings "
 "that back."
 msgstr ""
+"A Print Screen billentyűt jelenleg ez használja: „%s”. A kapcsoló újbóli "
+"kikapcsolása ezt visszaállítja."
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences-window.vala:120
 msgid "Replace"
-msgstr ""
+msgstr "Csere"
 
 #: src/preferences-window.vala:157
 msgid "Take screenshots with a keyboard shortcut"
 msgstr ""
 
+# Machine-drafted, needs review by a native speaker.
 #: src/print-shortcut.vala:37
-#, fuzzy
 msgid "GNOME’s screenshot tool"
-msgstr "Nem lettek képernyőképek törölve"
+msgstr "A GNOME képernyőkép-készítője"
 
 #: src/provider_detail_page.blp:63
 msgid "About"
@@ -1264,36 +1293,44 @@ msgstr ""
 "Válassz egy harmadik féltől származó képfeltöltő szolgáltatót. A "
 "szolgáltatók saját felhasználási feltételekkel rendelkeznek."
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:16
 msgid "Free file sharing without an account"
-msgstr ""
+msgstr "Ingyenes fájlmegosztás fiók nélkül"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:17
 msgid ""
 "GoFile is a file sharing service. Anyone with the link can see an uploaded "
 "image."
 msgstr ""
+"A GoFile egy fájlmegosztó szolgáltatás. A feltöltött képet bárki láthatja, "
+"akinek megvan a link."
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:22
 msgid "No registration or account required"
-msgstr ""
+msgstr "Nem kell regisztráció vagy fiók"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:23
-#, fuzzy
 msgid "Supports large files"
-msgstr "Nem támogatott képfájl-kiterjesztés"
+msgstr "Támogatja a nagy fájlokat"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:26
 msgid "Files are kept for a limited time"
-msgstr ""
+msgstr "A fájlok korlátozott ideig maradnak meg"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:27
 msgid "The number of uploads is limited"
-msgstr ""
+msgstr "A feltöltések száma korlátozott"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:28
 msgid "May not be available in some countries"
-msgstr ""
+msgstr "Egyes országokban lehet, hogy nem érhető el"
 
 #: src/provider-pages.vala:71
 #, fuzzy
@@ -1369,37 +1406,40 @@ msgstr "Beillesztés vágólapról"
 msgid "Annotations"
 msgstr "Kiemelések"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:114
-#, fuzzy
 msgid "Screen Capture"
-msgstr "Képernyőkép elkészült!"
+msgstr "Képernyőrögzítés"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:127
 msgid "Toggle Tool Settings"
-msgstr ""
+msgstr "Eszközbeállítások be/ki"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:137
 msgid "Select Whole Screen"
-msgstr ""
+msgstr "Teljes képernyő kijelölése"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:142
-#, fuzzy
 msgid "Clear Selection"
-msgstr "Kivágás visszaállítása"
+msgstr "Kijelölés törlése"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:147
-#, fuzzy
 msgid "Move Selection"
-msgstr "Nincs kiválasztva"
+msgstr "Kijelölés mozgatása"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:152
-#, fuzzy
 msgid "Resize Selection"
-msgstr "Kivágás visszaállítása"
+msgstr "Kijelölés átméretezése"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:157
 msgid "Resize Selection Symmetrically"
-msgstr ""
+msgstr "Kijelölés szimmetrikus átméretezése"
 
 #: src/shortcuts-dialog.blp:163
 msgid "Cropping"

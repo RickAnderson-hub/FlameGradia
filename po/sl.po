@@ -58,11 +58,14 @@ msgstr ""
 "FlameGradia vam pomaga pripraviti posnetke zaslona za deljenje, pa naj bo to "
 "hitro s prijatelji oz. sodelavci ali pa profesionalno s celim svetom."
 
+# Machine-drafted, needs review by a native speaker.
 #: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:16
 msgid ""
 "It started as a fork of Gradia and has a capture overlay modelled on "
 "Flameshot. It is not affiliated with either project."
 msgstr ""
+"Program je nastal kot razvejitev programa Gradia in ima prekrivni vmesnik za "
+"zajem po vzoru programa Flameshot. Ni povezan z nobenim od obeh projektov."
 
 #: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:17
 msgid "Key features:"
@@ -82,12 +85,11 @@ msgstr "Izbirna ozadja s slikami in barvnimi prehodi"
 msgid "Image settings like shadow, padding, and auto-balance"
 msgstr "Nastavitve slike, kot so senca, blazinjenje in samodejno usklajevanje"
 
+# Machine-drafted, needs review by a native speaker.
 #: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:22
-#, fuzzy
 msgid "Quick upload flow to easily share images via services like GoFile"
 msgstr ""
-"Hitri postopek nalaganja za enostavno deljenje slik prek storitev, kot je "
-"Imgur"
+"Hitro nalaganje za preprosto deljenje slik prek storitev, kot je GoFile"
 
 #: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:23
 msgid "Convert code snippets into clean high-resolution images"
@@ -95,7 +97,7 @@ msgstr "Pretvorite odlomke kode v čiste slike z visoko ločljivostjo"
 
 #: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:27
 msgid "Rick Anderson"
-msgstr ""
+msgstr "Rick Anderson"
 
 #: src/app-constants.vala:26
 msgid "Red Flame"
@@ -297,9 +299,10 @@ msgstr "Shrani sliko"
 msgid "Copy to Clipboard"
 msgstr "Kopiraj na odložišče"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/capture-buttons.vala:29 src/shortcuts-dialog.blp:132
 msgid "Continue in the Editor"
-msgstr ""
+msgstr "Nadaljuj v urejevalniku"
 
 #: src/capture-buttons.vala:30 src/confirm_close_dialog.blp:11
 #: src/dialogs.vala:77 src/preferences-window.vala:119
@@ -307,26 +310,33 @@ msgstr ""
 msgid "Cancel"
 msgstr "Prekliči"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/capture-permission.vala:14 src/capture-permission.vala:26
-#, fuzzy
 msgid "Allow Screenshots"
-msgstr "Posnetki zaslona"
+msgstr "Dovoli posnetke zaslona"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/capture-permission.vala:20
 msgid "Continue"
-msgstr ""
+msgstr "Nadaljuj"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/capture-permission.vala:27
 msgid ""
 "FlameGradia needs your permission to capture the screen. You only have to "
 "allow this once."
 msgstr ""
+"FlameGradia potrebuje vaše dovoljenje za zajem zaslona. To morate dovoliti "
+"samo enkrat."
 
+# Machine-drafted, needs review by a native speaker.
 #: src/capture-permission.vala:56
 msgid ""
 "The screenshot was not allowed. You can try again, or allow it for "
 "FlameGradia in the system settings."
 msgstr ""
+"Posnetek zaslona ni bil dovoljen. Lahko poskusite znova ali pa ga za "
+"FlameGradia dovolite v sistemskih nastavitvah."
 
 #: src/color-wheel.vala:14 src/quick-color-picker.vala:9 src/selectors.vala:19
 #: src/tool-layout.vala:17 src/tool-layout.vala:28 src/tool-layout.vala:77
@@ -347,9 +357,10 @@ msgstr "Rumena"
 msgid "Green"
 msgstr "Zelena"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/color-wheel.vala:18
 msgid "Cyan"
-msgstr ""
+msgstr "Cijan"
 
 #: src/color-wheel.vala:19 src/quick-color-picker.vala:11 src/selectors.vala:23
 #: src/tool-layout.vala:19 src/tool-layout.vala:30 src/tool-layout.vala:79
@@ -360,9 +371,10 @@ msgstr "Modra"
 msgid "Purple"
 msgstr "Škrlatna"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/color-wheel.vala:21
 msgid "Pink"
-msgstr ""
+msgstr "Rožnata"
 
 #: src/color-wheel.vala:22 src/quick-color-picker.vala:13 src/selectors.vala:30
 #: src/tool-layout.vala:21 src/tool-layout.vala:33
@@ -409,19 +421,24 @@ msgstr "Zapri "
 msgid "Don't Ask Again"
 msgstr "Ne sprašuj več"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/flame-capture-window.vala:68
 msgid ""
 "Drag to select an area\n"
 "Enter copies the whole screen, Esc cancels"
 msgstr ""
+"Povlecite, da izberete območje\n"
+"Vnašalka kopira celoten zaslon, Esc prekliče"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/flame-capture-window.vala:79
 msgid "Open Tool Settings"
-msgstr ""
+msgstr "Odpri nastavitve orodja"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/flame-capture-window.vala:79
 msgid "Space"
-msgstr ""
+msgstr "Preslednica"
 
 #: src/flame-capture-window.vala:427 src/image-exporters.vala:138
 #: src/image-exporters.vala:228
@@ -478,17 +495,20 @@ msgstr ""
 "Vnesite svoj ukaz za nalaganje datotek. Kot nadomestni niz za pot do "
 "datoteke uporabite $1."
 
+# Machine-drafted, needs review by a native speaker.
 #: src/dialogs.vala:20
 msgid "A Flameshot-style capture overlay, built on Gradia"
 msgstr ""
+"Prekrivni vmesnik za zajem v slogu Flameshot, zgrajen na programu Gradia"
 
 #: src/dialogs.vala:31
 msgid "translator-credits"
 msgstr "Martin Srebotnjak <miles@filmsi.net>"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/dialogs.vala:35
 msgid "Based on"
-msgstr ""
+msgstr "Temelji na"
 
 #: src/dialogs.vala:39
 msgid "Code and Design Borrowed from"
@@ -788,9 +808,10 @@ msgstr "Podprte vrste slik"
 msgid "Main Menu"
 msgstr "Glavni meni"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/image_sidebar.blp:54
 msgid "Preview of the finished image"
-msgstr ""
+msgstr "Predogled končane slike"
 
 #: src/image_sidebar.blp:66
 msgid "Image Options"
@@ -873,10 +894,10 @@ msgstr "_Tipke za bližnjico"
 msgid "_About FlameGradia"
 msgstr "_O programu FlameGradia"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/image-stack.vala:60
-#, fuzzy
 msgid "Scan Text and QR Codes"
-msgstr "Besedilo ali QR-kode niso bile najdene"
+msgstr "Zaznaj besedilo in kode QR"
 
 #: src/image_stack.blp:24
 msgid "Back"
@@ -1076,22 +1097,25 @@ msgstr "Globalne tipkovne bližnjice"
 msgid "Set the key combinations in system settings, under “Apps”"
 msgstr "Neznana kombinacija vrste ključa/nabora parametrov PQC"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences_window.blp:18
 msgid "_Print Screen Key"
-msgstr ""
+msgstr "Tipka _Print Screen"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences_window.blp:19
 msgid "Open the capture overlay with Print Screen"
-msgstr ""
+msgstr "Odpri prekrivni vmesnik za zajem s tipko Print Screen"
 
 #: src/preferences_window.blp:24
 #, fuzzy
 msgid "Screens_hot"
 msgstr "Posnetek namizja"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences_window.blp:25
 msgid "Open the capture overlay with a global shortcut"
-msgstr ""
+msgstr "Odpri prekrivni vmesnik za zajem z globalno bližnjico"
 
 #: src/preferences_window.blp:32
 #, fuzzy
@@ -1219,30 +1243,35 @@ msgstr "_Jezikovni modeli"
 msgid "Download Models to improve per-language accuracy"
 msgstr "Prenesi modele za izboljšanje natančnosti po posameznih jezikih"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences-window.vala:114
 msgid "Replace Print Screen Shortcut?"
-msgstr ""
+msgstr "Želite zamenjati bližnjico Print Screen?"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences-window.vala:115
 #, c-format
 msgid ""
 "Print Screen is currently used by “%s”. Turning this switch off again brings "
 "that back."
 msgstr ""
+"Tipko Print Screen trenutno uporablja »%s«. Če to stikalo znova izklopite, "
+"se prejšnja raba povrne."
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences-window.vala:120
 msgid "Replace"
-msgstr ""
+msgstr "Zamenjaj"
 
 #: src/preferences-window.vala:157
 #, fuzzy
 msgid "Take screenshots with a keyboard shortcut"
 msgstr "Dovolite programom, da naredijo posnetke zaslona?"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/print-shortcut.vala:37
-#, fuzzy
 msgid "GNOME’s screenshot tool"
-msgstr "Ni posnetkov zaslona za brisanje"
+msgstr "Orodje GNOME za posnetke zaslona"
 
 #: src/provider_detail_page.blp:63
 msgid "About"
@@ -1273,36 +1302,44 @@ msgstr ""
 "Izberite zunanjega ponudnika storitev za nalaganje slik. Ti ponudniki imajo "
 "svoje pogoje uporabe."
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:16
 msgid "Free file sharing without an account"
-msgstr ""
+msgstr "Brezplačno deljenje datotek brez računa"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:17
 msgid ""
 "GoFile is a file sharing service. Anyone with the link can see an uploaded "
 "image."
 msgstr ""
+"GoFile je storitev za deljenje datotek. Naloženo sliko lahko vidi vsak, ki "
+"ima povezavo."
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:22
 msgid "No registration or account required"
-msgstr ""
+msgstr "Registracija ali račun nista potrebna"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:23
-#, fuzzy
 msgid "Supports large files"
-msgstr "Slike ni mogoče shraniti v datoteko »%s«: neznana končnica."
+msgstr "Podpira velike datoteke"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:26
 msgid "Files are kept for a limited time"
-msgstr ""
+msgstr "Datoteke se hranijo omejen čas"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:27
 msgid "The number of uploads is limited"
-msgstr ""
+msgstr "Število nalaganj je omejeno"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:28
 msgid "May not be available in some countries"
-msgstr ""
+msgstr "V nekaterih državah morda ni na voljo"
 
 #: src/provider-pages.vala:71
 msgid "_Custom Provider"
@@ -1378,38 +1415,40 @@ msgstr "Prilepi iz odložišča"
 msgid "Annotations"
 msgstr "Pripombe"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:114
-#, fuzzy
 msgid "Screen Capture"
-msgstr "Zaslonska slika je zajeta"
+msgstr "Zajem zaslona"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:127
 msgid "Toggle Tool Settings"
-msgstr ""
+msgstr "Preklopi nastavitve orodja"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:137
-#, fuzzy
 msgid "Select Whole Screen"
-msgstr "Dovoli zajemanje zaslonskih slik iz posnetkov"
+msgstr "Izberi celoten zaslon"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:142
-#, fuzzy
 msgid "Clear Selection"
-msgstr "Potrdi izbor obrezave"
+msgstr "Počisti izbor"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:147
-#, fuzzy
 msgid "Move Selection"
-msgstr "Nič ni izbrano"
+msgstr "Premakni izbor"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:152
-#, fuzzy
 msgid "Resize Selection"
-msgstr "Izbriši izbrano"
+msgstr "Spremeni velikost izbora"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:157
 msgid "Resize Selection Symmetrically"
-msgstr ""
+msgstr "Simetrično spremeni velikost izbora"
 
 #: src/shortcuts-dialog.blp:163
 #, fuzzy

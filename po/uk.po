@@ -59,11 +59,14 @@ msgstr ""
 "FlameGradia допомагає швидко підготувати знімки екрана для поширення — серед "
 "друзів, колег або й усього світу."
 
+# Machine-drafted, needs review by a native speaker.
 #: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:16
 msgid ""
 "It started as a fork of Gradia and has a capture overlay modelled on "
 "Flameshot. It is not affiliated with either project."
 msgstr ""
+"Застосунок почався як форк Gradia, а його інтерфейс захоплення створено за "
+"зразком Flameshot. Він не пов'язаний із жодним із цих проєктів."
 
 #: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:17
 msgid "Key features:"
@@ -81,10 +84,10 @@ msgstr "Додавання зображень і градієнтного тла
 msgid "Image settings like shadow, padding, and auto-balance"
 msgstr "Налаштування зображення: тінь, відступи та автобаланс"
 
+# Machine-drafted, needs review by a native speaker.
 #: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:22
-#, fuzzy
 msgid "Quick upload flow to easily share images via services like GoFile"
-msgstr "Швидке вивантаження зображень через сервіси на кшталт Imgur"
+msgstr "Швидке вивантаження зображень через сервіси на кшталт GoFile"
 
 #: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:23
 msgid "Convert code snippets into clean high-resolution images"
@@ -92,7 +95,7 @@ msgstr "Перетворення фрагментів коду у чисті з�
 
 #: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:27
 msgid "Rick Anderson"
-msgstr ""
+msgstr "Rick Anderson"
 
 #: src/app-constants.vala:26
 msgid "Red Flame"
@@ -289,9 +292,10 @@ msgstr "Зберегти файл"
 msgid "Copy to Clipboard"
 msgstr "Копіювати до буферу обміну"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/capture-buttons.vala:29 src/shortcuts-dialog.blp:132
 msgid "Continue in the Editor"
-msgstr ""
+msgstr "Продовжити в редакторі"
 
 #: src/capture-buttons.vala:30 src/confirm_close_dialog.blp:11
 #: src/dialogs.vala:77 src/preferences-window.vala:119
@@ -299,26 +303,33 @@ msgstr ""
 msgid "Cancel"
 msgstr "Скасувати"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/capture-permission.vala:14 src/capture-permission.vala:26
-#, fuzzy
 msgid "Allow Screenshots"
-msgstr "Знімки екрана"
+msgstr "Дозволити знімки екрана"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/capture-permission.vala:20
 msgid "Continue"
-msgstr ""
+msgstr "Продовжити"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/capture-permission.vala:27
 msgid ""
 "FlameGradia needs your permission to capture the screen. You only have to "
 "allow this once."
 msgstr ""
+"FlameGradia потребує вашого дозволу на захоплення екрана. Його потрібно "
+"надати лише один раз."
 
+# Machine-drafted, needs review by a native speaker.
 #: src/capture-permission.vala:56
 msgid ""
 "The screenshot was not allowed. You can try again, or allow it for "
 "FlameGradia in the system settings."
 msgstr ""
+"Знімок екрана не було дозволено. Ви можете спробувати ще раз або дозволити "
+"його для FlameGradia в налаштуваннях системи."
 
 #: src/color-wheel.vala:14 src/quick-color-picker.vala:9 src/selectors.vala:19
 #: src/tool-layout.vala:17 src/tool-layout.vala:28 src/tool-layout.vala:77
@@ -339,9 +350,10 @@ msgstr "Жовтий"
 msgid "Green"
 msgstr "Зелений"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/color-wheel.vala:18
 msgid "Cyan"
-msgstr ""
+msgstr "Блакитний"
 
 #: src/color-wheel.vala:19 src/quick-color-picker.vala:11 src/selectors.vala:23
 #: src/tool-layout.vala:19 src/tool-layout.vala:30 src/tool-layout.vala:79
@@ -352,9 +364,10 @@ msgstr "Синій"
 msgid "Purple"
 msgstr "Фіолетовий"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/color-wheel.vala:21
 msgid "Pink"
-msgstr ""
+msgstr "Рожевий"
 
 #: src/color-wheel.vala:22 src/quick-color-picker.vala:13 src/selectors.vala:30
 #: src/tool-layout.vala:21 src/tool-layout.vala:33
@@ -398,19 +411,24 @@ msgstr "Закрити"
 msgid "Don't Ask Again"
 msgstr "Не питати знову"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/flame-capture-window.vala:68
 msgid ""
 "Drag to select an area\n"
 "Enter copies the whole screen, Esc cancels"
 msgstr ""
+"Потягніть, щоб виділити область\n"
+"Enter копіює весь екран, Esc скасовує"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/flame-capture-window.vala:79
 msgid "Open Tool Settings"
-msgstr ""
+msgstr "Відкрити налаштування інструмента"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/flame-capture-window.vala:79
 msgid "Space"
-msgstr ""
+msgstr "Пробіл"
 
 #: src/flame-capture-window.vala:427 src/image-exporters.vala:138
 #: src/image-exporters.vala:228
@@ -463,9 +481,10 @@ msgstr ""
 "Введіть власну команду для вивантаження файлів. Використовуйте $1 як шаблон "
 "для шляху до файлу."
 
+# Machine-drafted, needs review by a native speaker.
 #: src/dialogs.vala:20
 msgid "A Flameshot-style capture overlay, built on Gradia"
-msgstr ""
+msgstr "Інтерфейс захоплення у стилі Flameshot, створений на основі Gradia"
 
 #: src/dialogs.vala:31
 msgid "translator-credits"
@@ -473,9 +492,10 @@ msgstr ""
 "Олексій \"Грінка\" <grinka@tuta.io>\n"
 "freeducks-debug"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/dialogs.vala:35
 msgid "Based on"
-msgstr ""
+msgstr "На основі"
 
 #: src/dialogs.vala:39
 msgid "Code and Design Borrowed from"
@@ -760,9 +780,10 @@ msgstr "Підтримувані формати зображення"
 msgid "Main Menu"
 msgstr "Головне меню"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/image_sidebar.blp:54
 msgid "Preview of the finished image"
-msgstr ""
+msgstr "Попередній перегляд готового зображення"
 
 #: src/image_sidebar.blp:66
 msgid "Image Options"
@@ -833,10 +854,10 @@ msgstr "_Клавіатурні скорочення"
 msgid "_About FlameGradia"
 msgstr "_Про FlameGradia"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/image-stack.vala:60
-#, fuzzy
 msgid "Scan Text and QR Codes"
-msgstr "Не знайдено тексту або QR-кодів"
+msgstr "Розпізнати текст і QR-коди"
 
 #: src/image_stack.blp:24
 msgid "Back"
@@ -1029,21 +1050,24 @@ msgid "Set the key combinations in system settings, under “Apps”"
 msgstr ""
 "Налаштуйте комбінації клавіш у системних параметрах, у розділі «Програми»"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences_window.blp:18
 msgid "_Print Screen Key"
-msgstr ""
+msgstr "Клавіша _Print Screen"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences_window.blp:19
 msgid "Open the capture overlay with Print Screen"
-msgstr ""
+msgstr "Відкривати інтерфейс захоплення клавішею Print Screen"
 
 #: src/preferences_window.blp:24
 msgid "Screens_hot"
 msgstr "Знім_ок екрана"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences_window.blp:25
 msgid "Open the capture overlay with a global shortcut"
-msgstr ""
+msgstr "Відкривати інтерфейс захоплення загальним клавіатурним скороченням"
 
 #: src/preferences_window.blp:32
 msgid "Overla_y"
@@ -1161,29 +1185,34 @@ msgstr "_Мовні моделі"
 msgid "Download Models to improve per-language accuracy"
 msgstr "Завантажити моделі для покращення точності розпізнавання мов"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences-window.vala:114
 msgid "Replace Print Screen Shortcut?"
-msgstr ""
+msgstr "Замінити дію клавіші Print Screen?"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences-window.vala:115
 #, c-format
 msgid ""
 "Print Screen is currently used by “%s”. Turning this switch off again brings "
 "that back."
 msgstr ""
+"Зараз клавішу Print Screen використовує «%s». Якщо знову вимкнути цей "
+"перемикач, попередня дія повернеться."
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences-window.vala:120
 msgid "Replace"
-msgstr ""
+msgstr "Замінити"
 
 #: src/preferences-window.vala:157
 msgid "Take screenshots with a keyboard shortcut"
 msgstr "Робити знімки екрана за допомогою клавіатурного скорочення"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/print-shortcut.vala:37
-#, fuzzy
 msgid "GNOME’s screenshot tool"
-msgstr "Немає знімків екрана для вилучення"
+msgstr "Інструмент GNOME для знімків екрана"
 
 #: src/provider_detail_page.blp:63
 msgid "About"
@@ -1213,36 +1242,44 @@ msgstr ""
 "Оберіть стороннього надавача послуг для вивантаження зображень. Вони мають "
 "власні умови використання."
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:16
 msgid "Free file sharing without an account"
-msgstr ""
+msgstr "Безплатний обмін файлами без облікового запису"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:17
 msgid ""
 "GoFile is a file sharing service. Anyone with the link can see an uploaded "
 "image."
 msgstr ""
+"GoFile — це сервіс обміну файлами. Вивантажене зображення може побачити "
+"кожен, хто має посилання."
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:22
 msgid "No registration or account required"
-msgstr ""
+msgstr "Не потрібні ні реєстрація, ні обліковий запис"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:23
-#, fuzzy
 msgid "Supports large files"
-msgstr "Непідтримуване розширення файлу зображення"
+msgstr "Підтримує великі файли"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:26
 msgid "Files are kept for a limited time"
-msgstr ""
+msgstr "Файли зберігаються обмежений час"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:27
 msgid "The number of uploads is limited"
-msgstr ""
+msgstr "Кількість вивантажень обмежена"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:28
 msgid "May not be available in some countries"
-msgstr ""
+msgstr "Може бути недоступно в деяких країнах"
 
 #: src/provider-pages.vala:71
 msgid "_Custom Provider"
@@ -1316,38 +1353,40 @@ msgstr "Вставити зображення"
 msgid "Annotations"
 msgstr "Анотації"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:114
-#, fuzzy
 msgid "Screen Capture"
-msgstr "Знімок зроблено!"
+msgstr "Захоплення екрана"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:127
 msgid "Toggle Tool Settings"
-msgstr ""
+msgstr "Показати або сховати налаштування інструмента"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:137
-#, fuzzy
 msgid "Select Whole Screen"
-msgstr "Вилучити зроблені знімки екрана"
+msgstr "Виділити весь екран"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:142
-#, fuzzy
 msgid "Clear Selection"
-msgstr "Підтвердити область обрізання"
+msgstr "Зняти виділення"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:147
-#, fuzzy
 msgid "Move Selection"
-msgstr "Нічого не обрано"
+msgstr "Перемістити виділення"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:152
-#, fuzzy
 msgid "Resize Selection"
-msgstr "Стерти обране"
+msgstr "Змінити розмір виділення"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:157
 msgid "Resize Selection Symmetrically"
-msgstr ""
+msgstr "Симетрично змінити розмір виділення"
 
 #: src/shortcuts-dialog.blp:163
 msgid "Cropping"

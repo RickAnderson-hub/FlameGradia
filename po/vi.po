@@ -55,11 +55,15 @@ msgstr ""
 "FlameGradia giúp bạn chuẩn bị ảnh chụp màn hình để chia sẻ, dù là nhanh "
 "chóng với bạn bè hoặc đồng nghiệp, hay chuyên nghiệp với cả thế giới."
 
+# Machine-drafted, needs review by a native speaker.
 #: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:16
 msgid ""
 "It started as a fork of Gradia and has a capture overlay modelled on "
 "Flameshot. It is not affiliated with either project."
 msgstr ""
+"Ứng dụng khởi đầu là một nhánh của Gradia và có lớp phủ chụp màn hình mô "
+"phỏng theo Flameshot. Ứng dụng không liên kết với dự án nào trong hai dự án "
+"này."
 
 #: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:17
 msgid "Key features:"
@@ -77,11 +81,10 @@ msgstr "Nền hình ảnh và gradient tùy chọn"
 msgid "Image settings like shadow, padding, and auto-balance"
 msgstr "Cài đặt hình ảnh như bóng đổ, đệm và tự động cân bằng"
 
+# Machine-drafted, needs review by a native speaker.
 #: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:22
-#, fuzzy
 msgid "Quick upload flow to easily share images via services like GoFile"
-msgstr ""
-"Quy trình tải lên nhanh để dễ dàng chia sẻ hình ảnh qua các dịch vụ như Imgur"
+msgstr "Tải lên nhanh để dễ dàng chia sẻ hình ảnh qua các dịch vụ như GoFile"
 
 #: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:23
 msgid "Convert code snippets into clean high-resolution images"
@@ -89,7 +92,7 @@ msgstr "Chuyển đổi đoạn mã thành hình ảnh độ phân giải cao s�
 
 #: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:27
 msgid "Rick Anderson"
-msgstr ""
+msgstr "Rick Anderson"
 
 #: src/app-constants.vala:26
 msgid "Red Flame"
@@ -299,9 +302,10 @@ msgstr "Lưu vào Tệp"
 msgid "Copy to Clipboard"
 msgstr "Sao Chép vào Bộ Nhớ Tạm"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/capture-buttons.vala:29 src/shortcuts-dialog.blp:132
 msgid "Continue in the Editor"
-msgstr ""
+msgstr "Tiếp Tục Trong Trình Chỉnh Sửa"
 
 #: src/capture-buttons.vala:30 src/confirm_close_dialog.blp:11
 #: src/dialogs.vala:77 src/preferences-window.vala:119
@@ -309,26 +313,32 @@ msgstr ""
 msgid "Cancel"
 msgstr "Hủy"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/capture-permission.vala:14 src/capture-permission.vala:26
-#, fuzzy
 msgid "Allow Screenshots"
-msgstr "Ảnh Chụp Màn Hình"
+msgstr "Cho Phép Chụp Màn Hình"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/capture-permission.vala:20
 msgid "Continue"
-msgstr ""
+msgstr "Tiếp Tục"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/capture-permission.vala:27
 msgid ""
 "FlameGradia needs your permission to capture the screen. You only have to "
 "allow this once."
 msgstr ""
+"FlameGradia cần bạn cho phép để chụp màn hình. Bạn chỉ cần cho phép một lần."
 
+# Machine-drafted, needs review by a native speaker.
 #: src/capture-permission.vala:56
 msgid ""
 "The screenshot was not allowed. You can try again, or allow it for "
 "FlameGradia in the system settings."
 msgstr ""
+"Việc chụp màn hình không được cho phép. Bạn có thể thử lại hoặc cho phép "
+"FlameGradia trong cài đặt hệ thống."
 
 #: src/color-wheel.vala:14 src/quick-color-picker.vala:9 src/selectors.vala:19
 #: src/tool-layout.vala:17 src/tool-layout.vala:28 src/tool-layout.vala:77
@@ -349,9 +359,10 @@ msgstr "Vàng"
 msgid "Green"
 msgstr "Xanh Lá"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/color-wheel.vala:18
 msgid "Cyan"
-msgstr ""
+msgstr "Lục Lam"
 
 #: src/color-wheel.vala:19 src/quick-color-picker.vala:11 src/selectors.vala:23
 #: src/tool-layout.vala:19 src/tool-layout.vala:30 src/tool-layout.vala:79
@@ -362,9 +373,10 @@ msgstr "Xanh Dương"
 msgid "Purple"
 msgstr "Tím"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/color-wheel.vala:21
 msgid "Pink"
-msgstr ""
+msgstr "Hồng"
 
 #: src/color-wheel.vala:22 src/quick-color-picker.vala:13 src/selectors.vala:30
 #: src/tool-layout.vala:21 src/tool-layout.vala:33
@@ -409,19 +421,24 @@ msgstr "Đóng"
 msgid "Don't Ask Again"
 msgstr "Không Hỏi Lại"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/flame-capture-window.vala:68
 msgid ""
 "Drag to select an area\n"
 "Enter copies the whole screen, Esc cancels"
 msgstr ""
+"Kéo để chọn một vùng\n"
+"Enter sao chép toàn bộ màn hình, Esc để hủy"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/flame-capture-window.vala:79
 msgid "Open Tool Settings"
-msgstr ""
+msgstr "Mở Cài Đặt Công Cụ"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/flame-capture-window.vala:79
 msgid "Space"
-msgstr ""
+msgstr "Phím Cách"
 
 #: src/flame-capture-window.vala:427 src/image-exporters.vala:138
 #: src/image-exporters.vala:228
@@ -477,17 +494,19 @@ msgstr ""
 "Nhập lệnh tùy chỉnh để tải lên tệp. Sử dụng $1 làm giá trị thay thế cho "
 "đường dẫn tệp."
 
+# Machine-drafted, needs review by a native speaker.
 #: src/dialogs.vala:20
 msgid "A Flameshot-style capture overlay, built on Gradia"
-msgstr ""
+msgstr "Lớp phủ chụp màn hình theo phong cách Flameshot, xây dựng trên Gradia"
 
 #: src/dialogs.vala:31
 msgid "translator-credits"
 msgstr "Loc Huynh <huynhloc.contact@gmail.com>"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/dialogs.vala:35
 msgid "Based on"
-msgstr ""
+msgstr "Dựa trên"
 
 #: src/dialogs.vala:39
 msgid "Code and Design Borrowed from"
@@ -781,9 +800,10 @@ msgstr "Định Dạng Hình Ảnh Được Hỗ Trợ"
 msgid "Main Menu"
 msgstr "Menu Chính"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/image_sidebar.blp:54
 msgid "Preview of the finished image"
-msgstr ""
+msgstr "Xem trước hình ảnh hoàn chỉnh"
 
 #: src/image_sidebar.blp:66
 msgid "Image Options"
@@ -865,9 +885,10 @@ msgstr "Phím Tắt"
 msgid "_About FlameGradia"
 msgstr "Giới Thiệu FlameGradia"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/image-stack.vala:60
 msgid "Scan Text and QR Codes"
-msgstr ""
+msgstr "Quét Văn Bản và Mã QR"
 
 #: src/image_stack.blp:24
 msgid "Back"
@@ -1069,22 +1090,25 @@ msgstr "Phím Tắt"
 msgid "Set the key combinations in system settings, under “Apps”"
 msgstr ""
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences_window.blp:18
 msgid "_Print Screen Key"
-msgstr ""
+msgstr "Phím _Print Screen"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences_window.blp:19
 msgid "Open the capture overlay with Print Screen"
-msgstr ""
+msgstr "Mở lớp phủ chụp màn hình bằng phím Print Screen"
 
 #: src/preferences_window.blp:24
 #, fuzzy
 msgid "Screens_hot"
 msgstr "Ảnh Chụp Màn Hình"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences_window.blp:25
 msgid "Open the capture overlay with a global shortcut"
-msgstr ""
+msgstr "Mở lớp phủ chụp màn hình bằng phím tắt toàn cục"
 
 #: src/preferences_window.blp:32
 msgid "Overla_y"
@@ -1209,30 +1233,34 @@ msgstr "Mô Hình Ngôn Ngữ"
 msgid "Download Models to improve per-language accuracy"
 msgstr "Tải xuống Mô Hình để cải thiện độ chính xác theo từng ngôn ngữ"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences-window.vala:114
-#, fuzzy
 msgid "Replace Print Screen Shortcut?"
-msgstr "Phím Tắt Chụp Màn Hình"
+msgstr "Thay Thế Phím Tắt Print Screen?"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences-window.vala:115
 #, c-format
 msgid ""
 "Print Screen is currently used by “%s”. Turning this switch off again brings "
 "that back."
 msgstr ""
+"Phím Print Screen hiện đang được “%s” sử dụng. Tắt lại công tắc này sẽ khôi "
+"phục như cũ."
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences-window.vala:120
 msgid "Replace"
-msgstr ""
+msgstr "Thay Thế"
 
 #: src/preferences-window.vala:157
 msgid "Take screenshots with a keyboard shortcut"
 msgstr ""
 
+# Machine-drafted, needs review by a native speaker.
 #: src/print-shortcut.vala:37
-#, fuzzy
 msgid "GNOME’s screenshot tool"
-msgstr "Không có ảnh chụp màn hình nào để xóa"
+msgstr "Công cụ chụp màn hình của GNOME"
 
 #: src/provider_detail_page.blp:63
 msgid "About"
@@ -1262,36 +1290,44 @@ msgstr ""
 "Chọn nhà cung cấp tải lên hình ảnh của bên thứ ba. Các nhà cung cấp này có "
 "điều khoản và điều kiện riêng."
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:16
 msgid "Free file sharing without an account"
-msgstr ""
+msgstr "Chia sẻ tệp miễn phí, không cần tài khoản"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:17
 msgid ""
 "GoFile is a file sharing service. Anyone with the link can see an uploaded "
 "image."
 msgstr ""
+"GoFile là dịch vụ chia sẻ tệp. Bất kỳ ai có liên kết đều có thể xem hình ảnh "
+"đã tải lên."
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:22
 msgid "No registration or account required"
-msgstr ""
+msgstr "Không cần đăng ký hay tài khoản"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:23
-#, fuzzy
 msgid "Supports large files"
-msgstr "Phần mở rộng tệp hình ảnh không được hỗ trợ"
+msgstr "Hỗ trợ tệp lớn"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:26
 msgid "Files are kept for a limited time"
-msgstr ""
+msgstr "Tệp chỉ được lưu trong thời gian giới hạn"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:27
 msgid "The number of uploads is limited"
-msgstr ""
+msgstr "Số lượt tải lên bị giới hạn"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:28
 msgid "May not be available in some countries"
-msgstr ""
+msgstr "Có thể không khả dụng ở một số quốc gia"
 
 #: src/provider-pages.vala:71
 #, fuzzy
@@ -1367,37 +1403,40 @@ msgstr "Dán Từ Bộ Nhớ Tạm"
 msgid "Annotations"
 msgstr "Chú Thích"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:114
-#, fuzzy
 msgid "Screen Capture"
-msgstr "Đã chụp màn hình!"
+msgstr "Chụp Màn Hình"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:127
 msgid "Toggle Tool Settings"
-msgstr ""
+msgstr "Bật/Tắt Cài Đặt Công Cụ"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:137
 msgid "Select Whole Screen"
-msgstr ""
+msgstr "Chọn Toàn Bộ Màn Hình"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:142
-#, fuzzy
 msgid "Clear Selection"
-msgstr "Đặt Lại Vùng Cắt"
+msgstr "Xóa Vùng Chọn"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:147
-#, fuzzy
 msgid "Move Selection"
-msgstr "Chưa Chọn"
+msgstr "Di Chuyển Vùng Chọn"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:152
-#, fuzzy
 msgid "Resize Selection"
-msgstr "Đặt Lại Vùng Cắt"
+msgstr "Đổi Kích Thước Vùng Chọn"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:157
 msgid "Resize Selection Symmetrically"
-msgstr ""
+msgstr "Đổi Kích Thước Vùng Chọn Đối Xứng"
 
 #: src/shortcuts-dialog.blp:163
 msgid "Cropping"

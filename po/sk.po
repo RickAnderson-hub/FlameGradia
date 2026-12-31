@@ -57,11 +57,15 @@ msgstr ""
 "FlameGradia vám pomôže pripraviť snímky obrazovky na zdieľanie, či už rýchlo "
 "s priateľmi alebo kolegmi alebo profesionálne s celým svetom."
 
+# Machine-drafted, needs review by a native speaker.
 #: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:16
 msgid ""
 "It started as a fork of Gradia and has a capture overlay modelled on "
 "Flameshot. It is not affiliated with either project."
 msgstr ""
+"Aplikácia vznikla ako odnož projektu Gradia a jej prekrytie na snímanie je "
+"inšpirované aplikáciou Flameshot. Nie je prepojená so žiadnym z týchto "
+"projektov."
 
 #: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:17
 msgid "Key features:"
@@ -79,11 +83,11 @@ msgstr "Voliteľné pozadia s obrázkom alebo prechodom"
 msgid "Image settings like shadow, padding, and auto-balance"
 msgstr "Nastavenia obrázka ako tieň, odsadenie a automatické vyváženie"
 
+# Machine-drafted, needs review by a native speaker.
 #: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:22
-#, fuzzy
 msgid "Quick upload flow to easily share images via services like GoFile"
 msgstr ""
-"Rýchle nahrávanie na jednoduché zdieľanie obrázkov cez služby ako Imgur"
+"Rýchle nahrávanie na jednoduché zdieľanie obrázkov cez služby ako GoFile"
 
 #: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:23
 msgid "Convert code snippets into clean high-resolution images"
@@ -91,7 +95,7 @@ msgstr "Konvertovanie útržkov kódu na čisté obrázky vo vysokom rozlíšen�
 
 #: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:27
 msgid "Rick Anderson"
-msgstr ""
+msgstr "Rick Anderson"
 
 #: src/app-constants.vala:26
 msgid "Red Flame"
@@ -293,9 +297,10 @@ msgstr "Uložiť súbor"
 msgid "Copy to Clipboard"
 msgstr "Kopírovať do schránky"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/capture-buttons.vala:29 src/shortcuts-dialog.blp:132
 msgid "Continue in the Editor"
-msgstr ""
+msgstr "Pokračovať v editore"
 
 #: src/capture-buttons.vala:30 src/confirm_close_dialog.blp:11
 #: src/dialogs.vala:77 src/preferences-window.vala:119
@@ -303,26 +308,33 @@ msgstr ""
 msgid "Cancel"
 msgstr "Zrušiť"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/capture-permission.vala:14 src/capture-permission.vala:26
-#, fuzzy
 msgid "Allow Screenshots"
-msgstr "Snímky obrazovky"
+msgstr "Povoliť snímky obrazovky"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/capture-permission.vala:20
 msgid "Continue"
-msgstr ""
+msgstr "Pokračovať"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/capture-permission.vala:27
 msgid ""
 "FlameGradia needs your permission to capture the screen. You only have to "
 "allow this once."
 msgstr ""
+"FlameGradia potrebuje vaše povolenie na snímanie obrazovky. Stačí ho udeliť "
+"iba raz."
 
+# Machine-drafted, needs review by a native speaker.
 #: src/capture-permission.vala:56
 msgid ""
 "The screenshot was not allowed. You can try again, or allow it for "
 "FlameGradia in the system settings."
 msgstr ""
+"Snímka obrazovky nebola povolená. Môžete to skúsiť znova alebo ju pre "
+"aplikáciu FlameGradia povoliť v nastaveniach systému."
 
 #: src/color-wheel.vala:14 src/quick-color-picker.vala:9 src/selectors.vala:19
 #: src/tool-layout.vala:17 src/tool-layout.vala:28 src/tool-layout.vala:77
@@ -343,9 +355,10 @@ msgstr "Žltá"
 msgid "Green"
 msgstr "Zelená"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/color-wheel.vala:18
 msgid "Cyan"
-msgstr ""
+msgstr "Azúrová"
 
 #: src/color-wheel.vala:19 src/quick-color-picker.vala:11 src/selectors.vala:23
 #: src/tool-layout.vala:19 src/tool-layout.vala:30 src/tool-layout.vala:79
@@ -356,9 +369,10 @@ msgstr "Modrá"
 msgid "Purple"
 msgstr "Fialová"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/color-wheel.vala:21
 msgid "Pink"
-msgstr ""
+msgstr "Ružová"
 
 #: src/color-wheel.vala:22 src/quick-color-picker.vala:13 src/selectors.vala:30
 #: src/tool-layout.vala:21 src/tool-layout.vala:33
@@ -402,19 +416,24 @@ msgstr "Zatvoriť"
 msgid "Don't Ask Again"
 msgstr "Viac sa nepýtať"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/flame-capture-window.vala:68
 msgid ""
 "Drag to select an area\n"
 "Enter copies the whole screen, Esc cancels"
 msgstr ""
+"Ťahaním vyberte oblasť\n"
+"Enter skopíruje celú obrazovku, Esc zruší snímanie"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/flame-capture-window.vala:79
 msgid "Open Tool Settings"
-msgstr ""
+msgstr "Otvoriť nastavenia nástroja"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/flame-capture-window.vala:79
 msgid "Space"
-msgstr ""
+msgstr "Medzerník"
 
 #: src/flame-capture-window.vala:427 src/image-exporters.vala:138
 #: src/image-exporters.vala:228
@@ -470,17 +489,19 @@ msgstr ""
 "Zadajte vlastný príkaz na nahrávanie súborov. Použite $1 ako zástupný znak "
 "pre cestu k súboru."
 
+# Machine-drafted, needs review by a native speaker.
 #: src/dialogs.vala:20
 msgid "A Flameshot-style capture overlay, built on Gradia"
-msgstr ""
+msgstr "Prekrytie na snímanie v štýle Flameshot, postavené na aplikácii Gradia"
 
 #: src/dialogs.vala:31
 msgid "translator-credits"
 msgstr "Jose Riha <jose1711@gmail.com>"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/dialogs.vala:35
 msgid "Based on"
-msgstr ""
+msgstr "Založené na"
 
 #: src/dialogs.vala:39
 msgid "Code and Design Borrowed from"
@@ -772,9 +793,10 @@ msgstr "Podporované formáty obrázkov"
 msgid "Main Menu"
 msgstr "Hlavná ponuka"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/image_sidebar.blp:54
 msgid "Preview of the finished image"
-msgstr ""
+msgstr "Náhľad hotového obrázka"
 
 #: src/image_sidebar.blp:66
 msgid "Image Options"
@@ -846,9 +868,10 @@ msgstr "_Klávesové skratky"
 msgid "_About FlameGradia"
 msgstr "_O aplikácii FlameGradia"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/image-stack.vala:60
 msgid "Scan Text and QR Codes"
-msgstr ""
+msgstr "Rozpoznať text a QR kódy"
 
 #: src/image_stack.blp:24
 msgid "Back"
@@ -1048,22 +1071,25 @@ msgstr "Klávesové skratky"
 msgid "Set the key combinations in system settings, under “Apps”"
 msgstr ""
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences_window.blp:18
 msgid "_Print Screen Key"
-msgstr ""
+msgstr "Kláves _Print Screen"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences_window.blp:19
 msgid "Open the capture overlay with Print Screen"
-msgstr ""
+msgstr "Otvoriť prekrytie na snímanie klávesom Print Screen"
 
 #: src/preferences_window.blp:24
 #, fuzzy
 msgid "Screens_hot"
 msgstr "Snímky obrazovky"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences_window.blp:25
 msgid "Open the capture overlay with a global shortcut"
-msgstr ""
+msgstr "Otvoriť prekrytie na snímanie globálnou skratkou"
 
 #: src/preferences_window.blp:32
 msgid "Overla_y"
@@ -1182,31 +1208,35 @@ msgstr "_Jazykové modely"
 msgid "Download Models to improve per-language accuracy"
 msgstr "Stiahnuť pre jednotlivé jazyky modely na zlepšenie presnosti"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences-window.vala:114
-#, fuzzy
 msgid "Replace Print Screen Shortcut?"
-msgstr "_Skratka na snímku obrazovky"
+msgstr "Nahradiť skratku Print Screen?"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences-window.vala:115
 #, c-format
 msgid ""
 "Print Screen is currently used by “%s”. Turning this switch off again brings "
 "that back."
 msgstr ""
+"Kláves Print Screen momentálne používa „%s“. Opätovným vypnutím tohto "
+"prepínača sa pôvodné nastavenie obnoví."
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences-window.vala:120
 msgid "Replace"
-msgstr ""
+msgstr "Nahradiť"
 
 #: src/preferences-window.vala:157
 #, fuzzy
 msgid "Take screenshots with a keyboard shortcut"
 msgstr "Režim celej obrazovky pre vlastnú klávesovú skratku"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/print-shortcut.vala:37
-#, fuzzy
 msgid "GNOME’s screenshot tool"
-msgstr "Žiadne snímky obrazovky na odstránenie"
+msgstr "Nástroj GNOME na snímky obrazovky"
 
 #: src/provider_detail_page.blp:63
 msgid "About"
@@ -1236,36 +1266,44 @@ msgstr ""
 "Vyberte poskytovateľa tretej strany na nahrávanie obrázkov. Majú vlastné "
 "podmienky a pravidlá."
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:16
 msgid "Free file sharing without an account"
-msgstr ""
+msgstr "Bezplatné zdieľanie súborov bez účtu"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:17
 msgid ""
 "GoFile is a file sharing service. Anyone with the link can see an uploaded "
 "image."
 msgstr ""
+"GoFile je služba na zdieľanie súborov. Nahraný obrázok môže vidieť každý, "
+"kto má odkaz."
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:22
 msgid "No registration or account required"
-msgstr ""
+msgstr "Nevyžaduje sa registrácia ani účet"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:23
-#, fuzzy
 msgid "Supports large files"
-msgstr "Nepodporovaná prípona súboru obrázka"
+msgstr "Podporuje veľké súbory"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:26
 msgid "Files are kept for a limited time"
-msgstr ""
+msgstr "Súbory sa uchovávajú obmedzený čas"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:27
 msgid "The number of uploads is limited"
-msgstr ""
+msgstr "Počet nahrávaní je obmedzený"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:28
 msgid "May not be available in some countries"
-msgstr ""
+msgstr "V niektorých krajinách nemusí byť dostupné"
 
 #: src/provider-pages.vala:71
 msgid "_Custom Provider"
@@ -1340,38 +1378,40 @@ msgstr "Vložiť zo schránky"
 msgid "Annotations"
 msgstr "Anotácie"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:114
-#, fuzzy
 msgid "Screen Capture"
-msgstr "Snímka obrazovky bola zachytená!"
+msgstr "Snímanie obrazovky"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:127
 msgid "Toggle Tool Settings"
-msgstr ""
+msgstr "Prepnúť nastavenia nástroja"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:137
-#, fuzzy
 msgid "Select Whole Screen"
-msgstr "Odstrániť zhotovené snímky obrazovky"
+msgstr "Vybrať celú obrazovku"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:142
-#, fuzzy
 msgid "Clear Selection"
-msgstr "Obnoviť výber orezania"
+msgstr "Zrušiť výber"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:147
-#, fuzzy
 msgid "Move Selection"
-msgstr "Žiaden výber"
+msgstr "Presunúť výber"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:152
-#, fuzzy
 msgid "Resize Selection"
-msgstr "Obnoviť výber orezania"
+msgstr "Zmeniť veľkosť výberu"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:157
 msgid "Resize Selection Symmetrically"
-msgstr ""
+msgstr "Zmeniť veľkosť výberu symetricky"
 
 #: src/shortcuts-dialog.blp:163
 msgid "Cropping"

@@ -55,11 +55,14 @@ msgstr ""
 "గ్రాడియా మీ స్క్రీన్‌షాట్‌లను స్నేహితులతో లేదా సహోద్యోగులతో త్వరగా లేదా మొత్తం ప్రపంచంతో వృత్తిపరంగా భాగస్వామ్యం "
 "చేయడానికి సిద్ధంగా ఉంచడంలో మీకు సహాయపడుతుంది."
 
+# Machine-drafted, needs review by a native speaker.
 #: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:16
 msgid ""
 "It started as a fork of Gradia and has a capture overlay modelled on "
 "Flameshot. It is not affiliated with either project."
 msgstr ""
+"ఇది Gradia యొక్క ఫోర్క్‌గా ప్రారంభమైంది, దీని క్యాప్చర్ ఓవర్‌లే Flameshot నమూనాలో రూపొందించబడింది. ఈ "
+"రెండు ప్రాజెక్ట్‌లలో దేనితోనూ దీనికి అనుబంధం లేదు."
 
 #: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:17
 msgid "Key features:"
@@ -77,10 +80,10 @@ msgstr "ఐచ్ఛిక చిత్రం మరియు ప్రవణత
 msgid "Image settings like shadow, padding, and auto-balance"
 msgstr "షాడో, ప్యాడింగ్ మరియు ఆటో-బ్యాలెన్స్ వంటి ఇమేజ్ సెట్టింగ్‌లు"
 
+# Machine-drafted, needs review by a native speaker.
 #: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:22
-#, fuzzy
 msgid "Quick upload flow to easily share images via services like GoFile"
-msgstr "Imgur వంటి సేవల ద్వారా చిత్రాలను సులభంగా పంచుకోవడానికి త్వరిత అప్‌లోడ్ ప్రవాహం"
+msgstr "GoFile వంటి సేవల ద్వారా చిత్రాలను సులభంగా భాగస్వామ్యం చేయడానికి వేగవంతమైన అప్‌లోడ్"
 
 #: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:23
 msgid "Convert code snippets into clean high-resolution images"
@@ -88,7 +91,7 @@ msgstr "కోడ్ స్నిప్పెట్‌లను క్లీన�
 
 #: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:27
 msgid "Rick Anderson"
-msgstr ""
+msgstr "Rick Anderson"
 
 #: src/app-constants.vala:26
 msgid "Red Flame"
@@ -298,9 +301,10 @@ msgstr "ఫైల్‌కి సేవ్ చేయండి"
 msgid "Copy to Clipboard"
 msgstr "క్లిప్‌బోర్డ్‌కు కాపీ చేయండి"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/capture-buttons.vala:29 src/shortcuts-dialog.blp:132
 msgid "Continue in the Editor"
-msgstr ""
+msgstr "ఎడిటర్‌లో కొనసాగించండి"
 
 #: src/capture-buttons.vala:30 src/confirm_close_dialog.blp:11
 #: src/dialogs.vala:77 src/preferences-window.vala:119
@@ -308,26 +312,32 @@ msgstr ""
 msgid "Cancel"
 msgstr "రద్దు చేయి"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/capture-permission.vala:14 src/capture-permission.vala:26
-#, fuzzy
 msgid "Allow Screenshots"
-msgstr "స్క్రీన్‌షాట్‌లు"
+msgstr "స్క్రీన్‌షాట్‌లను అనుమతించండి"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/capture-permission.vala:20
 msgid "Continue"
-msgstr ""
+msgstr "కొనసాగించండి"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/capture-permission.vala:27
 msgid ""
 "FlameGradia needs your permission to capture the screen. You only have to "
 "allow this once."
 msgstr ""
+"స్క్రీన్‌ను క్యాప్చర్ చేయడానికి FlameGradiaకు మీ అనుమతి అవసరం. మీరు దీన్ని ఒక్కసారి మాత్రమే అనుమతించాలి."
 
+# Machine-drafted, needs review by a native speaker.
 #: src/capture-permission.vala:56
 msgid ""
 "The screenshot was not allowed. You can try again, or allow it for "
 "FlameGradia in the system settings."
 msgstr ""
+"స్క్రీన్‌షాట్ అనుమతించబడలేదు. మీరు మళ్లీ ప్రయత్నించవచ్చు లేదా సిస్టమ్ సెట్టింగ్‌లలో FlameGradia కోసం "
+"అనుమతించవచ్చు."
 
 #: src/color-wheel.vala:14 src/quick-color-picker.vala:9 src/selectors.vala:19
 #: src/tool-layout.vala:17 src/tool-layout.vala:28 src/tool-layout.vala:77
@@ -348,9 +358,10 @@ msgstr "పసుపు"
 msgid "Green"
 msgstr "ఎరుపు"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/color-wheel.vala:18
 msgid "Cyan"
-msgstr ""
+msgstr "సియాన్"
 
 #: src/color-wheel.vala:19 src/quick-color-picker.vala:11 src/selectors.vala:23
 #: src/tool-layout.vala:19 src/tool-layout.vala:30 src/tool-layout.vala:79
@@ -361,9 +372,10 @@ msgstr "నీలం"
 msgid "Purple"
 msgstr "ఊదా రంగు"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/color-wheel.vala:21
 msgid "Pink"
-msgstr ""
+msgstr "గులాబీ రంగు"
 
 #: src/color-wheel.vala:22 src/quick-color-picker.vala:13 src/selectors.vala:30
 #: src/tool-layout.vala:21 src/tool-layout.vala:33
@@ -408,19 +420,24 @@ msgstr "మూసివేయి"
 msgid "Don't Ask Again"
 msgstr "మళ్ళీ అడగవద్దు"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/flame-capture-window.vala:68
 msgid ""
 "Drag to select an area\n"
 "Enter copies the whole screen, Esc cancels"
 msgstr ""
+"ప్రాంతాన్ని ఎంచుకోవడానికి లాగండి\n"
+"Enter మొత్తం స్క్రీన్‌ను కాపీ చేస్తుంది, Esc రద్దు చేస్తుంది"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/flame-capture-window.vala:79
 msgid "Open Tool Settings"
-msgstr ""
+msgstr "సాధనం సెట్టింగ్‌లను తెరవండి"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/flame-capture-window.vala:79
 msgid "Space"
-msgstr ""
+msgstr "స్పేస్"
 
 #: src/flame-capture-window.vala:427 src/image-exporters.vala:138
 #: src/image-exporters.vala:228
@@ -475,17 +492,19 @@ msgid ""
 msgstr ""
 "ఫైళ్ళను అప్‌లోడ్ చేయడానికి కస్టమ్ ఆదేశాన్ని నమోదు చేయండి. ఫైల్ పాత్ కోసం $1 ను ప్లేస్‌హోల్డర్‌గా ఉపయోగించండి."
 
+# Machine-drafted, needs review by a native speaker.
 #: src/dialogs.vala:20
 msgid "A Flameshot-style capture overlay, built on Gradia"
-msgstr ""
+msgstr "Gradiaపై నిర్మించిన, Flameshot శైలి క్యాప్చర్ ఓవర్‌లే"
 
 #: src/dialogs.vala:31
 msgid "translator-credits"
 msgstr "Aryan Karamtoth"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/dialogs.vala:35
 msgid "Based on"
-msgstr ""
+msgstr "దీని ఆధారంగా"
 
 #: src/dialogs.vala:39
 msgid "Code and Design Borrowed from"
@@ -779,9 +798,10 @@ msgstr "మద్దతు ఉన్న చిత్ర ఆకృతులు"
 msgid "Main Menu"
 msgstr "ప్రధాన మెనూ"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/image_sidebar.blp:54
 msgid "Preview of the finished image"
-msgstr ""
+msgstr "పూర్తయిన చిత్రం యొక్క ప్రివ్యూ"
 
 #: src/image_sidebar.blp:66
 msgid "Image Options"
@@ -863,9 +883,10 @@ msgstr "కీబోర్డ్ సత్వరమార్గాలు"
 msgid "_About FlameGradia"
 msgstr "గ్రాడియా గురించి"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/image-stack.vala:60
 msgid "Scan Text and QR Codes"
-msgstr ""
+msgstr "వచనం మరియు QR కోడ్‌లను స్కాన్ చేయండి"
 
 #: src/image_stack.blp:24
 msgid "Back"
@@ -1067,22 +1088,25 @@ msgstr "కీబోర్డ్ సత్వరమార్గాలు"
 msgid "Set the key combinations in system settings, under “Apps”"
 msgstr ""
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences_window.blp:18
 msgid "_Print Screen Key"
-msgstr ""
+msgstr "_Print Screen కీ"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences_window.blp:19
 msgid "Open the capture overlay with Print Screen"
-msgstr ""
+msgstr "Print Screenతో క్యాప్చర్ ఓవర్‌లేను తెరవండి"
 
 #: src/preferences_window.blp:24
 #, fuzzy
 msgid "Screens_hot"
 msgstr "స్క్రీన్‌షాట్‌లు"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences_window.blp:25
 msgid "Open the capture overlay with a global shortcut"
-msgstr ""
+msgstr "గ్లోబల్ సత్వరమార్గంతో క్యాప్చర్ ఓవర్‌లేను తెరవండి"
 
 #: src/preferences_window.blp:32
 msgid "Overla_y"
@@ -1206,30 +1230,33 @@ msgstr "భాషా నమూనాలు"
 msgid "Download Models to improve per-language accuracy"
 msgstr "ప్రతి భాష ఖచ్చితత్వాన్ని మెరుగుపరచడానికి మోడల్‌లను డౌన్‌లోడ్ చేయండి"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences-window.vala:114
-#, fuzzy
 msgid "Replace Print Screen Shortcut?"
-msgstr "స్క్రీన్‌షాట్ సత్వరమార్గం"
+msgstr "Print Screen సత్వరమార్గాన్ని భర్తీ చేయాలా?"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences-window.vala:115
 #, c-format
 msgid ""
 "Print Screen is currently used by “%s”. Turning this switch off again brings "
 "that back."
 msgstr ""
+"Print Screenను ప్రస్తుతం “%s” ఉపయోగిస్తోంది. ఈ స్విచ్‌ను మళ్లీ ఆఫ్ చేస్తే అది తిరిగి వస్తుంది."
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences-window.vala:120
 msgid "Replace"
-msgstr ""
+msgstr "భర్తీ చేయి"
 
 #: src/preferences-window.vala:157
 msgid "Take screenshots with a keyboard shortcut"
 msgstr ""
 
+# Machine-drafted, needs review by a native speaker.
 #: src/print-shortcut.vala:37
-#, fuzzy
 msgid "GNOME’s screenshot tool"
-msgstr "తొలగించడానికి స్క్రీన్‌షాట్‌లు లేవు"
+msgstr "GNOME స్క్రీన్‌షాట్ సాధనం"
 
 #: src/provider_detail_page.blp:63
 msgid "About"
@@ -1258,36 +1285,42 @@ msgid ""
 msgstr ""
 "మూడవ పక్ష ఇమేజ్ అప్‌లోడ్ ప్రొవైడర్‌ను ఎంచుకోండి. వీటికి వాటి స్వంత నిబంధనలు మరియు షరతులు ఉన్నాయి."
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:16
 msgid "Free file sharing without an account"
-msgstr ""
+msgstr "ఖాతా లేకుండా ఉచిత ఫైల్ భాగస్వామ్యం"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:17
 msgid ""
 "GoFile is a file sharing service. Anyone with the link can see an uploaded "
 "image."
-msgstr ""
+msgstr "GoFile ఒక ఫైల్ భాగస్వామ్య సేవ. లింక్ ఉన్న ఎవరైనా అప్‌లోడ్ చేసిన చిత్రాన్ని చూడగలరు."
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:22
 msgid "No registration or account required"
-msgstr ""
+msgstr "నమోదు లేదా ఖాతా అవసరం లేదు"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:23
-#, fuzzy
 msgid "Supports large files"
-msgstr "మద్దతు లేని ఇమేజ్ ఫైల్ ఎక్స్‌టెన్షన్"
+msgstr "పెద్ద ఫైల్‌లకు మద్దతు ఇస్తుంది"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:26
 msgid "Files are kept for a limited time"
-msgstr ""
+msgstr "ఫైల్‌లు పరిమిత కాలం మాత్రమే ఉంచబడతాయి"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:27
 msgid "The number of uploads is limited"
-msgstr ""
+msgstr "అప్‌లోడ్‌ల సంఖ్య పరిమితం"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:28
 msgid "May not be available in some countries"
-msgstr ""
+msgstr "కొన్ని దేశాలలో అందుబాటులో ఉండకపోవచ్చు"
 
 #: src/provider-pages.vala:71
 #, fuzzy
@@ -1363,37 +1396,40 @@ msgstr "క్లిప్‌బోర్డ్ నుండి అతికి�
 msgid "Annotations"
 msgstr "ఉల్లేఖనాలు"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:114
-#, fuzzy
 msgid "Screen Capture"
-msgstr "స్క్రీన్‌షాట్ క్యాప్చర్ చేయబడింది!"
+msgstr "స్క్రీన్ క్యాప్చర్"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:127
 msgid "Toggle Tool Settings"
-msgstr ""
+msgstr "సాధనం సెట్టింగ్‌లను చూపించు/దాచు"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:137
 msgid "Select Whole Screen"
-msgstr ""
+msgstr "మొత్తం స్క్రీన్‌ను ఎంచుకోండి"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:142
-#, fuzzy
 msgid "Clear Selection"
-msgstr "పంట ఎంపికను రీసెట్ చేయండి"
+msgstr "ఎంపికను తీసివేయండి"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:147
-#, fuzzy
 msgid "Move Selection"
-msgstr "ఏదీ ఎంచుకోబడలేదు"
+msgstr "ఎంపికను తరలించండి"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:152
-#, fuzzy
 msgid "Resize Selection"
-msgstr "పంట ఎంపికను రీసెట్ చేయండి"
+msgstr "ఎంపిక పరిమాణాన్ని మార్చండి"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:157
 msgid "Resize Selection Symmetrically"
-msgstr ""
+msgstr "ఎంపిక పరిమాణాన్ని సౌష్ఠవంగా మార్చండి"
 
 #: src/shortcuts-dialog.blp:163
 msgid "Cropping"

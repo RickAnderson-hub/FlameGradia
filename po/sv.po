@@ -55,11 +55,14 @@ msgstr ""
 "FlameGradia hjälper dig få dina skärmbilder redo för delning, oavsett om det "
 "är snabbt med vänner och kollegor, eller professionellt med hela världen."
 
+# Machine-drafted, needs review by a native speaker.
 #: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:16
 msgid ""
 "It started as a fork of Gradia and has a capture overlay modelled on "
 "Flameshot. It is not affiliated with either project."
 msgstr ""
+"Det började som en förgrening av Gradia och har ett fångstöverlägg med "
+"Flameshot som förebild. Det är inte anslutet till något av projekten."
 
 #: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:17
 msgid "Key features:"
@@ -77,11 +80,10 @@ msgstr "Valfria bild- och gradientbakgrunder"
 msgid "Image settings like shadow, padding, and auto-balance"
 msgstr "Bildinställningar som skugga, utfyllnad och autobalansering"
 
+# Machine-drafted, needs review by a native speaker.
 #: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:22
-#, fuzzy
 msgid "Quick upload flow to easily share images via services like GoFile"
-msgstr ""
-"Snabbt sändningsflöde för att enkelt dela bilder genom tjänster som Imgur"
+msgstr "Snabb sändning för att enkelt dela bilder via tjänster som GoFile"
 
 #: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:23
 msgid "Convert code snippets into clean high-resolution images"
@@ -89,7 +91,7 @@ msgstr "Konvertera kodsnuttar till rena högupplösningsbilder"
 
 #: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:27
 msgid "Rick Anderson"
-msgstr ""
+msgstr "Rick Anderson"
 
 #: src/app-constants.vala:26
 msgid "Red Flame"
@@ -286,9 +288,10 @@ msgstr "Spara fil"
 msgid "Copy to Clipboard"
 msgstr "Kopiera till urklipp"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/capture-buttons.vala:29 src/shortcuts-dialog.blp:132
 msgid "Continue in the Editor"
-msgstr ""
+msgstr "Fortsätt i redigeraren"
 
 #: src/capture-buttons.vala:30 src/confirm_close_dialog.blp:11
 #: src/dialogs.vala:77 src/preferences-window.vala:119
@@ -296,26 +299,33 @@ msgstr ""
 msgid "Cancel"
 msgstr "Avbryt"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/capture-permission.vala:14 src/capture-permission.vala:26
-#, fuzzy
 msgid "Allow Screenshots"
-msgstr "Skärmbilder"
+msgstr "Tillåt skärmbilder"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/capture-permission.vala:20
 msgid "Continue"
-msgstr ""
+msgstr "Fortsätt"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/capture-permission.vala:27
 msgid ""
 "FlameGradia needs your permission to capture the screen. You only have to "
 "allow this once."
 msgstr ""
+"FlameGradia behöver din tillåtelse för att fånga skärmen. Du behöver bara "
+"tillåta detta en gång."
 
+# Machine-drafted, needs review by a native speaker.
 #: src/capture-permission.vala:56
 msgid ""
 "The screenshot was not allowed. You can try again, or allow it for "
 "FlameGradia in the system settings."
 msgstr ""
+"Skärmbilden tilläts inte. Du kan försöka igen eller tillåta det för "
+"FlameGradia i systeminställningarna."
 
 #: src/color-wheel.vala:14 src/quick-color-picker.vala:9 src/selectors.vala:19
 #: src/tool-layout.vala:17 src/tool-layout.vala:28 src/tool-layout.vala:77
@@ -336,9 +346,10 @@ msgstr "Gul"
 msgid "Green"
 msgstr "Grön"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/color-wheel.vala:18
 msgid "Cyan"
-msgstr ""
+msgstr "Cyan"
 
 #: src/color-wheel.vala:19 src/quick-color-picker.vala:11 src/selectors.vala:23
 #: src/tool-layout.vala:19 src/tool-layout.vala:30 src/tool-layout.vala:79
@@ -349,9 +360,10 @@ msgstr "Blå"
 msgid "Purple"
 msgstr "Lila"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/color-wheel.vala:21
 msgid "Pink"
-msgstr ""
+msgstr "Rosa"
 
 #: src/color-wheel.vala:22 src/quick-color-picker.vala:13 src/selectors.vala:30
 #: src/tool-layout.vala:21 src/tool-layout.vala:33
@@ -397,19 +409,24 @@ msgstr "Stäng"
 msgid "Don't Ask Again"
 msgstr "Fråga inte igen"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/flame-capture-window.vala:68
 msgid ""
 "Drag to select an area\n"
 "Enter copies the whole screen, Esc cancels"
 msgstr ""
+"Dra för att markera ett område\n"
+"Retur kopierar hela skärmen, Esc avbryter"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/flame-capture-window.vala:79
 msgid "Open Tool Settings"
-msgstr ""
+msgstr "Öppna verktygsinställningar"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/flame-capture-window.vala:79
 msgid "Space"
-msgstr ""
+msgstr "Blanksteg"
 
 #: src/flame-capture-window.vala:427 src/image-exporters.vala:138
 #: src/image-exporters.vala:228
@@ -462,9 +479,10 @@ msgstr ""
 "Ange ett anpassat kommando för att sända filer. Använd $1 som en "
 "platshållare för filsökvägen."
 
+# Machine-drafted, needs review by a native speaker.
 #: src/dialogs.vala:20
 msgid "A Flameshot-style capture overlay, built on Gradia"
-msgstr ""
+msgstr "Ett fångstöverlägg i Flameshot-stil, byggt på Gradia"
 
 #: src/dialogs.vala:31
 msgid "translator-credits"
@@ -474,9 +492,10 @@ msgstr ""
 "Skicka synpunkter på översättningen till\n"
 "<tp-sv@listor.tp-sv.se>"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/dialogs.vala:35
 msgid "Based on"
-msgstr ""
+msgstr "Baserat på"
 
 #: src/dialogs.vala:39
 msgid "Code and Design Borrowed from"
@@ -761,9 +780,10 @@ msgstr "Bildformat som stöds"
 msgid "Main Menu"
 msgstr "Huvudmeny"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/image_sidebar.blp:54
 msgid "Preview of the finished image"
-msgstr ""
+msgstr "Förhandsvisning av den färdiga bilden"
 
 #: src/image_sidebar.blp:66
 msgid "Image Options"
@@ -834,9 +854,10 @@ msgstr "_Tangentbordsgenvägar"
 msgid "_About FlameGradia"
 msgstr "_Om FlameGradia"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/image-stack.vala:60
 msgid "Scan Text and QR Codes"
-msgstr ""
+msgstr "Hitta text och QR-koder"
 
 #: src/image_stack.blp:24
 msgid "Back"
@@ -1030,21 +1051,24 @@ msgid "Set the key combinations in system settings, under “Apps”"
 msgstr ""
 "Ställ in tangentkombinationerna i systeminställningarna, under ”Program”"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences_window.blp:18
 msgid "_Print Screen Key"
-msgstr ""
+msgstr "_Print Screen-tangenten"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences_window.blp:19
 msgid "Open the capture overlay with Print Screen"
-msgstr ""
+msgstr "Öppna fångstöverlägget med Print Screen"
 
 #: src/preferences_window.blp:24
 msgid "Screens_hot"
 msgstr "Skärm_bild"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences_window.blp:25
 msgid "Open the capture overlay with a global shortcut"
-msgstr ""
+msgstr "Öppna fångstöverlägget med ett globalt kortkommando"
 
 #: src/preferences_window.blp:32
 msgid "Overla_y"
@@ -1161,30 +1185,34 @@ msgstr "S_pråkmodeller"
 msgid "Download Models to improve per-language accuracy"
 msgstr "Hämta modeller för att förbättra noggrannheten per språk"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences-window.vala:114
-#, fuzzy
 msgid "Replace Print Screen Shortcut?"
-msgstr "_Globalt skärmbildskortkommando"
+msgstr "Ersätt kortkommandot för Print Screen?"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences-window.vala:115
 #, c-format
 msgid ""
 "Print Screen is currently used by “%s”. Turning this switch off again brings "
 "that back."
 msgstr ""
+"Print Screen används för närvarande av ”%s”. Om du stänger av detta igen "
+"återställs det."
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences-window.vala:120
 msgid "Replace"
-msgstr ""
+msgstr "Ersätt"
 
 #: src/preferences-window.vala:157
 msgid "Take screenshots with a keyboard shortcut"
 msgstr "Ta skärmbilder med en tangentbordsgenväg"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/print-shortcut.vala:37
-#, fuzzy
 msgid "GNOME’s screenshot tool"
-msgstr "Inga skärmbilder att ta bort"
+msgstr "GNOME:s skärmbildsverktyg"
 
 #: src/provider_detail_page.blp:63
 msgid "About"
@@ -1214,36 +1242,43 @@ msgstr ""
 "Välj en tredjepartsleverantör att sända bilder till. Dessa har sina egna "
 "regler och villkor."
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:16
 msgid "Free file sharing without an account"
-msgstr ""
+msgstr "Gratis fildelning utan konto"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:17
 msgid ""
 "GoFile is a file sharing service. Anyone with the link can see an uploaded "
 "image."
 msgstr ""
+"GoFile är en fildelningstjänst. Alla som har länken kan se en uppladdad bild."
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:22
 msgid "No registration or account required"
-msgstr ""
+msgstr "Ingen registrering och inget konto krävs"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:23
-#, fuzzy
 msgid "Supports large files"
-msgstr "Bildfiländelsen stöds inte"
+msgstr "Stöder stora filer"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:26
 msgid "Files are kept for a limited time"
-msgstr ""
+msgstr "Filer sparas under en begränsad tid"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:27
 msgid "The number of uploads is limited"
-msgstr ""
+msgstr "Antalet sändningar är begränsat"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:28
 msgid "May not be available in some countries"
-msgstr ""
+msgstr "Kanske inte är tillgängligt i vissa länder"
 
 #: src/provider-pages.vala:71
 msgid "_Custom Provider"
@@ -1317,38 +1352,40 @@ msgstr "Klistra in från urklipp"
 msgid "Annotations"
 msgstr "Kommentarer"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:114
-#, fuzzy
 msgid "Screen Capture"
-msgstr "Skärmbild tagen!"
+msgstr "Skärmfångst"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:127
 msgid "Toggle Tool Settings"
-msgstr ""
+msgstr "Växla verktygsinställningar"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:137
-#, fuzzy
 msgid "Select Whole Screen"
-msgstr "Ta bort tagna skärmbilder"
+msgstr "Markera hela skärmen"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:142
-#, fuzzy
 msgid "Clear Selection"
-msgstr "Bekräfta beskärningsmarkering"
+msgstr "Rensa markering"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:147
-#, fuzzy
 msgid "Move Selection"
-msgstr "Ingen vald"
+msgstr "Flytta markering"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:152
-#, fuzzy
 msgid "Resize Selection"
-msgstr "Ta bort markerade"
+msgstr "Ändra markeringens storlek"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:157
 msgid "Resize Selection Symmetrically"
-msgstr ""
+msgstr "Ändra markeringens storlek symmetriskt"
 
 #: src/shortcuts-dialog.blp:163
 msgid "Cropping"

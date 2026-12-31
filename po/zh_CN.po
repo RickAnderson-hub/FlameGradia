@@ -58,11 +58,14 @@ msgstr ""
 "FlameGradia 使您的截图易于分享，无论是快速地跟好友或同事分享，还是专业地向全"
 "世界分享，FlameGradia 都能做到。"
 
+# Machine-drafted, needs review by a native speaker.
 #: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:16
 msgid ""
 "It started as a fork of Gradia and has a capture overlay modelled on "
 "Flameshot. It is not affiliated with either project."
 msgstr ""
+"它最初是 Gradia 的一个分支，并具有仿照 Flameshot 设计的截图界面。它与这两个项"
+"目均无隶属关系。"
 
 #: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:17
 msgid "Key features:"
@@ -80,10 +83,10 @@ msgstr "可选的图像和渐变背景"
 msgid "Image settings like shadow, padding, and auto-balance"
 msgstr "阴影、衬垫、自动平衡等图像设置"
 
+# Machine-drafted, needs review by a native speaker.
 #: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:22
-#, fuzzy
 msgid "Quick upload flow to easily share images via services like GoFile"
-msgstr "快速的上传流程使得通过如 Imgur 等服务分享图像很容易"
+msgstr "快速上传流程，通过 GoFile 等服务轻松分享图像"
 
 #: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:23
 msgid "Convert code snippets into clean high-resolution images"
@@ -91,7 +94,7 @@ msgstr "将代码片段转换成干净的高分辨率图像"
 
 #: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:27
 msgid "Rick Anderson"
-msgstr ""
+msgstr "Rick Anderson"
 
 #: src/app-constants.vala:26
 msgid "Red Flame"
@@ -288,9 +291,10 @@ msgstr "保存文件"
 msgid "Copy to Clipboard"
 msgstr "复制到剪贴板"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/capture-buttons.vala:29 src/shortcuts-dialog.blp:132
 msgid "Continue in the Editor"
-msgstr ""
+msgstr "在编辑器中继续"
 
 #: src/capture-buttons.vala:30 src/confirm_close_dialog.blp:11
 #: src/dialogs.vala:77 src/preferences-window.vala:119
@@ -298,26 +302,29 @@ msgstr ""
 msgid "Cancel"
 msgstr "取消"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/capture-permission.vala:14 src/capture-permission.vala:26
-#, fuzzy
 msgid "Allow Screenshots"
-msgstr "截图"
+msgstr "允许截图"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/capture-permission.vala:20
 msgid "Continue"
-msgstr ""
+msgstr "继续"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/capture-permission.vala:27
 msgid ""
 "FlameGradia needs your permission to capture the screen. You only have to "
 "allow this once."
-msgstr ""
+msgstr "FlameGradia 需要您的许可才能截取屏幕。您只需允许一次。"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/capture-permission.vala:56
 msgid ""
 "The screenshot was not allowed. You can try again, or allow it for "
 "FlameGradia in the system settings."
-msgstr ""
+msgstr "截图未获允许。您可以重试，或在系统设置中为 FlameGradia 授予权限。"
 
 #: src/color-wheel.vala:14 src/quick-color-picker.vala:9 src/selectors.vala:19
 #: src/tool-layout.vala:17 src/tool-layout.vala:28 src/tool-layout.vala:77
@@ -338,9 +345,10 @@ msgstr "黄色"
 msgid "Green"
 msgstr "绿色"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/color-wheel.vala:18
 msgid "Cyan"
-msgstr ""
+msgstr "青色"
 
 #: src/color-wheel.vala:19 src/quick-color-picker.vala:11 src/selectors.vala:23
 #: src/tool-layout.vala:19 src/tool-layout.vala:30 src/tool-layout.vala:79
@@ -351,9 +359,10 @@ msgstr "蓝色"
 msgid "Purple"
 msgstr "紫色"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/color-wheel.vala:21
 msgid "Pink"
-msgstr ""
+msgstr "粉色"
 
 #: src/color-wheel.vala:22 src/quick-color-picker.vala:13 src/selectors.vala:30
 #: src/tool-layout.vala:21 src/tool-layout.vala:33
@@ -397,20 +406,24 @@ msgstr "关闭"
 msgid "Don't Ask Again"
 msgstr "不再询问"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/flame-capture-window.vala:68
 msgid ""
 "Drag to select an area\n"
 "Enter copies the whole screen, Esc cancels"
 msgstr ""
+"拖动以选择区域\n"
+"按 Enter 复制整个屏幕，按 Esc 取消"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/flame-capture-window.vala:79
-#, fuzzy
 msgid "Open Tool Settings"
-msgstr "保存设置"
+msgstr "打开工具设置"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/flame-capture-window.vala:79
 msgid "Space"
-msgstr ""
+msgstr "空格"
 
 #: src/flame-capture-window.vala:427 src/image-exporters.vala:138
 #: src/image-exporters.vala:228
@@ -461,9 +474,10 @@ msgid ""
 "path."
 msgstr "输入自定义命令来上传文件。使用 $1 作为文件路径的占位符。"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/dialogs.vala:20
 msgid "A Flameshot-style capture overlay, built on Gradia"
-msgstr ""
+msgstr "Flameshot 风格的截图界面，基于 Gradia 构建"
 
 #: src/dialogs.vala:31
 msgid "translator-credits"
@@ -471,9 +485,10 @@ msgstr ""
 "G-Src <gsrc@fsfans.club>, 2025\n"
 "lumingzh <lumingzh@qq.com>, 2026"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/dialogs.vala:35
 msgid "Based on"
-msgstr ""
+msgstr "基于"
 
 #: src/dialogs.vala:39
 msgid "Code and Design Borrowed from"
@@ -759,9 +774,10 @@ msgstr "支持的图像格式"
 msgid "Main Menu"
 msgstr "主菜单"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/image_sidebar.blp:54
 msgid "Preview of the finished image"
-msgstr ""
+msgstr "最终图像预览"
 
 #: src/image_sidebar.blp:66
 msgid "Image Options"
@@ -832,9 +848,10 @@ msgstr "键盘快捷键(_K)"
 msgid "_About FlameGradia"
 msgstr "关于 FlameGradia(_A)"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/image-stack.vala:60
 msgid "Scan Text and QR Codes"
-msgstr ""
+msgstr "扫描文本和二维码"
 
 #: src/image_stack.blp:24
 msgid "Back"
@@ -1026,22 +1043,25 @@ msgstr "键盘快捷键"
 msgid "Set the key combinations in system settings, under “Apps”"
 msgstr "在系统设置中设定按键组合"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences_window.blp:18
 msgid "_Print Screen Key"
-msgstr ""
+msgstr "Print Screen 键(_P)"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences_window.blp:19
 msgid "Open the capture overlay with Print Screen"
-msgstr ""
+msgstr "使用 Print Screen 键打开截图界面"
 
 #: src/preferences_window.blp:24
 #, fuzzy
 msgid "Screens_hot"
 msgstr "截图"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences_window.blp:25
 msgid "Open the capture overlay with a global shortcut"
-msgstr ""
+msgstr "使用全局快捷键打开截图界面"
 
 #: src/preferences_window.blp:32
 msgid "Overla_y"
@@ -1155,30 +1175,32 @@ msgstr "语言模型(_L)"
 msgid "Download Models to improve per-language accuracy"
 msgstr "下载模型来提高各语言的准确性"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences-window.vala:114
-#, fuzzy
 msgid "Replace Print Screen Shortcut?"
-msgstr "最近截图"
+msgstr "替换 Print Screen 快捷键？"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences-window.vala:115
 #, c-format
 msgid ""
 "Print Screen is currently used by “%s”. Turning this switch off again brings "
 "that back."
-msgstr ""
+msgstr "Print Screen 键目前由“%s”使用。再次关闭此开关即可恢复。"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/preferences-window.vala:120
 msgid "Replace"
-msgstr ""
+msgstr "替换"
 
 #: src/preferences-window.vala:157
 msgid "Take screenshots with a keyboard shortcut"
 msgstr "用键盘快捷键截图"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/print-shortcut.vala:37
-#, fuzzy
 msgid "GNOME’s screenshot tool"
-msgstr "没有可删除的截图"
+msgstr "GNOME 截图工具"
 
 #: src/provider_detail_page.blp:63
 msgid "About"
@@ -1206,36 +1228,42 @@ msgid ""
 "conditions."
 msgstr "选择第三方图像上传提供商。它们有各自不同的条款。"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:16
 msgid "Free file sharing without an account"
-msgstr ""
+msgstr "无需账号的免费文件分享"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:17
 msgid ""
 "GoFile is a file sharing service. Anyone with the link can see an uploaded "
 "image."
-msgstr ""
+msgstr "GoFile 是一项文件分享服务。任何拥有链接的人都可以看到上传的图像。"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:22
 msgid "No registration or account required"
-msgstr ""
+msgstr "无需注册或账号"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:23
-#, fuzzy
 msgid "Supports large files"
-msgstr "不支持的图像文件扩展名"
+msgstr "支持大文件"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:26
 msgid "Files are kept for a limited time"
-msgstr ""
+msgstr "文件仅保留有限时间"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:27
 msgid "The number of uploads is limited"
-msgstr ""
+msgstr "上传次数有限"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/provider-pages.vala:28
 msgid "May not be available in some countries"
-msgstr ""
+msgstr "在某些国家/地区可能无法使用"
 
 #: src/provider-pages.vala:71
 msgid "_Custom Provider"
@@ -1309,39 +1337,40 @@ msgstr "从剪贴板粘贴"
 msgid "Annotations"
 msgstr "批注"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:114
-#, fuzzy
 msgid "Screen Capture"
-msgstr "已捕获截图！"
+msgstr "屏幕截图"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:127
-#, fuzzy
 msgid "Toggle Tool Settings"
-msgstr "保存设置"
+msgstr "切换工具设置"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:137
-#, fuzzy
 msgid "Select Whole Screen"
-msgstr "删除截图"
+msgstr "选择整个屏幕"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:142
-#, fuzzy
 msgid "Clear Selection"
-msgstr "重置裁剪选择"
+msgstr "清除选区"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:147
-#, fuzzy
 msgid "Move Selection"
-msgstr "未选择"
+msgstr "移动选区"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:152
-#, fuzzy
 msgid "Resize Selection"
-msgstr "重置裁剪选择"
+msgstr "调整选区大小"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/shortcuts-dialog.blp:157
 msgid "Resize Selection Symmetrically"
-msgstr ""
+msgstr "对称调整选区大小"
 
 #: src/shortcuts-dialog.blp:163
 msgid "Cropping"
