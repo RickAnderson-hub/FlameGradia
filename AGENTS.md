@@ -112,7 +112,7 @@ say what you did not test.
 
 ## CI and releases
 
-- `.github/workflows/build.yml` runs codespell and builds the Flatpak, on pull requests and on pushes to
+- `.github/workflows/build.yml` runs codespell, builds the Flatpak and runs `meson test`, on pull requests and pushes to
   `main`. Renovate proposes dependency updates.
 - **The version is in five files**: `meson.build`, the metainfo file in `data/` (with release notes),
   `PKGBUILD` and `.SRCINFO` in `build-aux/arch`, and `build-aux/snap/snapcraft.yaml`.

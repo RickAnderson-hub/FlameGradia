@@ -28,3 +28,4 @@ jobs:
           bundle: flamegradia.flatpak
           manifest-path: build-aux/flatpak/io.github.rickanderson_hub.FlameGradia.json
           cache-key: flatpak-builder-${{ github.sha }}
+          run-tests: true
