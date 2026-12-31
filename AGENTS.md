@@ -13,6 +13,8 @@ Gradia's changes are merged in regularly, so every needless difference becomes a
 
 - **Keep edits to Gradia's files small.** Prefer a subclass, a `virtual` method or a new file. Do not
   reformat, rename or tidy code there.
+- **Fix Gradia's code when it is wrong.** Do that where the problem is, even if it makes a merge harder,
+  instead of working around it or making tests accept it.
 - **Keep Gradia's internal names**: the `Gd` namespace, `gradia-*` files and the `/be/alexandervanhee/gradia`
   resource and D-Bus paths. What users see is FlameGradia, with app ID `io.github.rickanderson_hub.FlameGradia`.
 - **Land upstream merges with a merge commit, never a squash or rebase.** Losing the ancestry brings the
