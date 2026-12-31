@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gradia\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-06-16 00:21+0200\n"
+"POT-Creation-Date: 2027-01-01 10:51+1300\n"
 "PO-Revision-Date: 2025-06-20 21:22+1000\n"
 "Last-Translator: Quentin PAGÈS\n"
 "Language-Team: \n"
@@ -18,551 +18,1680 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Poedit 3.6\n"
 
-#: data/be.alexandervanhee.gradia.desktop.in.in:2
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:11
+#: data/io.github.rickanderson_hub.FlameGradia.desktop.in.in:2
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:11
 msgid "FlameGradia"
 msgstr "FlameGradia"
 
-#: data/be.alexandervanhee.gradia.desktop.in.in:3 gradia/ui/ui_parts.py:147
+#: data/io.github.rickanderson_hub.FlameGradia.desktop.in.in:3
 msgid "Make your images ready for the world"
 msgstr "Fasètz venir vòstres imatges lèstes pel monde"
 
-#: data/be.alexandervanhee.gradia.desktop.in.in:9
+#: data/io.github.rickanderson_hub.FlameGradia.desktop.in.in:11
 msgid "Image;Gradient;Background;Screenshot;Edit;"
 msgstr "Imatge;FlameGradiant;Rèireplan;Fons;Captura;Ecran;Modificar;Editar;"
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:12
-msgid "Make your screenshots ready for all"
+#: data/io.github.rickanderson_hub.FlameGradia.desktop.in.in:17
+msgid "New Window"
+msgstr ""
+
+#: data/io.github.rickanderson_hub.FlameGradia.desktop.in.in:22
+#, fuzzy
+msgid "Take Screenshot"
+msgstr "Prendre una captura d'ecran"
+
+#: data/io.github.rickanderson_hub.FlameGradia.desktop.in.in:27
+#, fuzzy
+msgid "Take Fullscreen Screenshot"
+msgstr "Prendre una captura d'ecran"
+
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:12
+#, fuzzy
+msgid "Annotate your screenshots"
 msgstr "Arrengatz vòstras capturas d’ecran"
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:15
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:15
 msgid ""
-"FlameGradia helps you quickly prepare your screenshots for sharing by fixing "
-"common issues like transparency and awkward sizing. With simple tools to add "
-"backgrounds, adjust aspect ratios, and annotate images, you can enhance your "
-"screenshots to look professional and consistent across social media, blogs, "
-"and other platforms on the internet."
+"FlameGradia helps you get your screenshots ready for sharing, whether "
+"quickly with friends or colleagues, or professionally with the entire world."
 msgstr ""
-"FlameGradia vos ajuda a preparar rapidament vòstras capturas d'ecran per las "
-"partejar en corregissent de problèmas comunas coma la transparéncia e las "
-"dimensions malaisidas. Amb d'aisinas simplas per ajustar los fonzes, "
-"modificar los racios d'aspecte e anotar los imatges, podètz melhorar vòstras "
-"capturas per qu'ajan un aspècte professional e coerent sus las rets "
-"socialas, los blògs e d'autras platafòrmas sus l’internet."
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:16
+# Machine-drafted, needs review by a native speaker.
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:16
+msgid ""
+"It started as a fork of Gradia and has a capture overlay modelled on "
+"Flameshot. It is not affiliated with either project."
+msgstr ""
+"Comencèt coma una derivacion de Gradia e a una interfàcia de captura "
+"inspirada de Flameshot. Es pas afiliada a cap dels dos projèctes."
+
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:17
 msgid "Key features:"
 msgstr "Foncionalitats clau :"
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:18
-msgid "Add optional image and gradient backgrounds to your images"
-msgstr "Apondre un imatge opcional e un fons desgradat a vòstres imatges"
-
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:19
-msgid "Adjust aspect ratios and padding to fit different platforms"
-msgstr ""
-"Ajustar los racios d’aparéncia e los marges per quadrar amb diferentas "
-"platafòrmas"
-
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:20
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:19
 msgid "Ten annotation modes, including text, arrow, and censor"
 msgstr "Dètz mòdes d’anotacion, amb tèxt, sageta e censor"
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:21
-msgid "Multiple ways to import and export screenshots"
-msgstr "Mantuna manièra d’importar e exportar de capturas d’ecran"
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:20
+#, fuzzy
+msgid "Optional image and gradient backgrounds"
+msgstr "Apondre un imatge opcional e un fons desgradat a vòstres imatges"
 
-#. Package maintainers, please replace with correct command
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:24
-msgid ""
-"Want a keyboard shortcut on GNOME? Simply go to Settings → Keyboard → View "
-"and Customize Shortcuts → Custom Shortcuts. Then create a shortcut that runs "
-"<code>flatpak run be.alexandervanhee.gradia --screenshot=INTERACTIVE</code>."
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:21
+msgid "Image settings like shadow, padding, and auto-balance"
 msgstr ""
-"Volètz un acorchi cavièr sus GNOME ? Anatz simplament dins Paramètres → "
-"Clavièr → Vista e Personalizar los acorchis → Acorchis personalizats. Puèi "
-"creatz un acorchi que lança <code>flatpak run be.alexandervanhee.gradia --"
-"screenshot=INTERACTIVE</code>."
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:30
-msgid "Alexander Vanhee"
-msgstr "Alexander Vanhee"
+# Machine-drafted, needs review by a native speaker.
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:22
+msgid "Quick upload flow to easily share images via services like GoFile"
+msgstr ""
+"Mandadís rapid per partejar aisidament d'imatges via de servicis coma GoFile"
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:142
-msgid "Edited screenshot"
-msgstr "Captura d'ecran modificada"
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:23
+msgid "Convert code snippets into clean high-resolution images"
+msgstr ""
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:146
-msgid "Edited picture"
-msgstr "Imatge modificat"
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:27
+msgid "Rick Anderson"
+msgstr "Rick Anderson"
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:150
-msgid "Startup view"
-msgstr "Vista d'aviada"
+#: src/app-constants.vala:26
+msgid "Red Flame"
+msgstr ""
 
-#: data/be.alexandervanhee.gradia.gschema.xml:6
-msgid "Current drawing mode"
-msgstr "Mòde de dessenh actual"
+#: src/app-constants.vala:27
+msgid "Sunset Orange"
+msgstr ""
 
-#: data/be.alexandervanhee.gradia.gschema.xml:10
-msgid "Pen color in rgba"
-msgstr "Color de l’estilo en rgba"
+#: src/app-constants.vala:28
+msgid "Golden Hour"
+msgstr ""
 
-#: data/be.alexandervanhee.gradia.gschema.xml:14
-msgid "Highlighter color in rgba"
-msgstr "Color del suslinhador en rgba"
+#: src/app-constants.vala:29
+msgid "Mint Fresh"
+msgstr ""
 
-#: data/be.alexandervanhee.gradia.gschema.xml:18
-msgid "Fill color in rgba"
-msgstr "Color d'emplenatge en rgba"
+#: src/app-constants.vala:30
+msgid "Ocean Breeze"
+msgstr ""
 
-#: data/be.alexandervanhee.gradia.gschema.xml:22
-msgid "Pen size"
-msgstr "Talha estilo"
+#: src/app-constants.vala:31
+msgid "Purple Dream"
+msgstr ""
 
-#: data/be.alexandervanhee.gradia.gschema.xml:26
-msgid "Number radius size"
-msgstr "Talha rai"
+#: src/app-constants.vala:32
+#, fuzzy
+msgid "Meadow"
+msgstr "Ombra"
 
-#: data/be.alexandervanhee.gradia.gschema.xml:30
-msgid "Selected font name"
-msgstr "Nom de la polissa seleccionada"
+#: src/app-constants.vala:33
+msgid "Peach Sorbet"
+msgstr ""
 
-#: data/be.alexandervanhee.gradia.gschema.xml:35
-msgid "Screenshot subdirectory"
-msgstr "Sosdossièr de captura d’ecran"
+#: src/app-constants.vala:34
+msgid "Lagoon"
+msgstr ""
 
-#. Translators: This is a place to put your credits (formats: "Name https://example.com" or "Name <email@example.com>", no quotes) and is not meant to be translated literally.
-#: gradia/ui/ui_parts.py:160
-msgid "translator-credits"
-msgstr "Quentin PAGÈS"
+#: src/app-constants.vala:35
+msgid "Berry"
+msgstr ""
 
-#: gradia/ui/ui_parts.py:170
-msgid "File Actions"
-msgstr "Accions fichièr"
+#: src/app-constants.vala:36
+msgid "Candy"
+msgstr ""
 
-#: gradia/ui/ui_parts.py:172
-msgid "Open File"
-msgstr "Dobrir fichièr"
+#: src/app-constants.vala:37
+#, fuzzy
+msgid "Ember"
+msgstr "Nombre"
 
-#: gradia/ui/ui_parts.py:173
-msgid "Save to File"
-msgstr "Enregistrar lo fichièr"
-
-#: gradia/ui/ui_parts.py:174
-msgid "Copy Image to Clipboard"
-msgstr "Copiar l’imatge al quichapapièrs"
-
-#: gradia/ui/ui_parts.py:175
-msgid "Paste From Clipboard"
-msgstr "Pegar a partir del quichapapièrs"
-
-#: gradia/ui/ui_parts.py:179
-msgid "Annotations"
-msgstr "Anotacions"
-
-#: gradia/ui/ui_parts.py:181
-msgid "Undo"
-msgstr "Desfar"
-
-#: gradia/ui/ui_parts.py:182
-msgid "Redo"
-msgstr "Refar"
-
-#: gradia/ui/ui_parts.py:183
-msgid "Remove Selected"
-msgstr "Suprimir la seleccion"
-
-#: gradia/ui/ui_parts.py:187
-msgid "General"
-msgstr "General"
-
-#: gradia/ui/ui_parts.py:189 data/ui/image_sidebar.blp:187
-#: data/ui/welcome_page.blp:72
-msgid "Keyboard Shortcuts"
-msgstr "Acorchis de clavièr"
-
-#: gradia/ui/window.py:351
-msgid "Unknown"
-msgstr "Desconegut"
-
-#: gradia/ui/window.py:353
-msgid "Error"
-msgstr "Error"
-
-#: gradia/ui/window.py:390
-msgid "No screenshots to delete"
-msgstr "Cap de captura d'ecran de suprimir"
-
-#: gradia/ui/window.py:419
-msgid "Delete Screenshot?"
-msgstr "Suprimir la captura d'ecran ?"
-
-#: gradia/ui/window.py:420
-msgid "Are you sure you want to delete the following file?"
-msgstr "Volètz vertadièrament suprimir lo fichièr seguent ?"
-
-#: gradia/ui/window.py:422
-msgid "Delete Screenshots?"
-msgstr "Suprimir las capturas d'ecran ?"
-
-#: gradia/ui/window.py:423
-msgid "Are you sure you want to delete the following files?"
-msgstr "Volètz vertadièrament suprimir los fichièrs seguents ?"
-
-#: gradia/ui/window.py:432 gradia/ui/image_exporters.py:120
-msgid "Cancel"
-msgstr "Anullar"
-
-#: gradia/ui/window.py:433
-msgid "Delete"
-msgstr "Suprimir"
-
-#: gradia/ui/window.py:441
-msgid "Screenshot deleted"
-msgstr "Captura d’ecran suprimida"
-
-#: gradia/ui/window.py:443
-msgid "Screenshots deleted"
-msgstr "Capturas d’ecran suprimidas"
-
-#: gradia/ui/image_exporters.py:75
-msgid "Edit"
-msgstr "Editar"
-
-#: gradia/ui/image_exporters.py:76
-msgid "Enhanced Screenshot"
-msgstr "Captura d'ecran modificada"
-
-#: gradia/ui/image_exporters.py:87
+#: src/app-constants.vala:43
 msgid "PNG Image (*.png)"
 msgstr "Imatge PNG (*.png)"
 
-#: gradia/ui/image_exporters.py:93
+#: src/app-constants.vala:44
 msgid "JPEG Image (*.jpg)"
 msgstr "Imatge JPEG (*.jpg)"
 
-#: gradia/ui/image_exporters.py:99
+#: src/app-constants.vala:45
 msgid "WebP Image (*.webp)"
 msgstr "Imatge WebP (*.webp)"
 
-#: gradia/ui/image_exporters.py:116
-msgid "Save Image As"
-msgstr "Enregistrar l'imatge"
+#: src/application.vala:16
+msgid "Edited Image From %Y-%m-%d %H-%M-%S"
+msgstr ""
 
-#: gradia/ui/image_exporters.py:119
-msgid "Save"
-msgstr "Enregistrar"
-
-#: gradia/ui/image_exporters.py:142
-msgid "Unsupported image file extension."
-msgstr "L'extension del fichièr imatge es pas presa en carga."
-
-#: gradia/ui/image_exporters.py:149
-msgid "Image saved successfully"
-msgstr "Imatge enregistrat"
-
-#: gradia/ui/image_exporters.py:195
-msgid "No processed image available"
-msgstr "Cap d’imatge pas tractat a enregistrar"
-
-#: gradia/ui/image_exporters.py:216
-msgid "Image copied to clipboard"
-msgstr "Imatge copiat al quichapapièrs"
-
-#: gradia/ui/image_exporters.py:219
-msgid "Failed to copy image to clipboard"
-msgstr "Impossible de copiar l'imatge al quichapapièrs"
-
-#: gradia/ui/image_loaders.py:63 data/ui/image_sidebar.blp:17
-msgid "Open Image"
-msgstr "Dobrir un imatge"
-
-#: gradia/ui/image_loaders.py:66
-msgid "Image Files"
-msgstr "Fichièrs imatge"
-
-#: gradia/ui/image_loaders.py:120
-msgid "Not a supported image format."
-msgstr "Format d’imatge pas pres en carga."
-
-#: gradia/ui/image_loaders.py:150
-msgid "No image found in clipboard"
-msgstr "Cap d’imatge al quichapapièrs"
-
-#: gradia/ui/image_loaders.py:157
-msgid "Clipboard Image"
-msgstr "Imatge del quichapapièrs"
-
-#: gradia/ui/image_loaders.py:158
-msgid "From clipboard"
-msgstr "Dempuèi lo quichapapièrs"
-
-#: gradia/ui/image_loaders.py:165
-msgid "Clipboard does not contain an image."
-msgstr "Lo quichapapièrs conten pas cap d’imatge."
-
-#: gradia/ui/image_loaders.py:167
-msgid "Failed to load image from clipboard."
-msgstr "Cargament impossible d’un imatge a partir del quichapapièrs."
-
-#: gradia/ui/image_loaders.py:203 gradia/ui/image_loaders.py:218
-msgid "Failed to take screenshot"
-msgstr "Captura d’ecran impossibla"
-
-#: gradia/ui/image_loaders.py:234
-msgid "Screenshot cancelled"
-msgstr "Captura d’ecran anullada"
-
-#: gradia/ui/image_loaders.py:255 gradia/ui/image_loaders.py:256
-msgid "Screenshot"
-msgstr "Captura d'ecran"
-
-#: gradia/ui/image_loaders.py:259
-msgid "Screenshot captured!"
-msgstr "Captura d'ecran efectuada !"
-
-#: gradia/ui/image_loaders.py:266
-msgid "Failed to process screenshot"
-msgstr "Fracàs del tractament de la captura d’ecran"
-
-#: gradia/overlay/drawing_actions.py:45
-msgid "Pen"
-msgstr "Estilo"
-
-#: gradia/overlay/drawing_actions.py:46
-msgid "Arrow"
-msgstr "Sageta"
-
-#: gradia/overlay/drawing_actions.py:47
-msgid "Line"
-msgstr "Linha"
-
-#: gradia/overlay/drawing_actions.py:48
-msgid "Square"
-msgstr "Carrat"
-
-#: gradia/overlay/drawing_actions.py:49
-msgid "Circle"
-msgstr "Cercle"
-
-#: gradia/overlay/drawing_actions.py:50
-msgid "Text"
-msgstr "Tèxte"
-
-#: gradia/overlay/drawing_actions.py:51
-msgid "Select"
-msgstr "Seleccionar"
-
-#: gradia/overlay/drawing_actions.py:52
-msgid "Highlighter"
-msgstr "Suslinhador"
-
-#: gradia/overlay/drawing_actions.py:53
-msgid "Censor"
-msgstr "Censor"
-
-#: gradia/overlay/drawing_actions.py:54
-msgid "Number"
-msgstr "Nombre"
-
-#: data/ui/selectors/gradient_selector.blp:5
-msgid "Gradient Background"
-msgstr "Fons degradat"
-
-#: data/ui/selectors/gradient_selector.blp:10
-msgid "Gradient Presets"
-msgstr "Prereglatges del degradat"
-
-#: data/ui/selectors/gradient_selector.blp:20
-msgid "Start Color"
-msgstr "Color de despart"
-
-#: data/ui/selectors/gradient_selector.blp:32
-msgid "End Color"
-msgstr "Color finala"
-
-#: data/ui/selectors/gradient_selector.blp:44
-msgid "Angle"
-msgstr "Angle"
-
-#: data/ui/selectors/image_selector.blp:5
-msgid "Image Background"
-msgstr "Imatge de fons"
-
-#: data/ui/selectors/image_selector.blp:10
-msgid "Image Presets"
-msgstr "Prereglatges de l’imatge"
-
-#: data/ui/selectors/image_selector.blp:22
-msgid "Select Image"
-msgstr "Seleccionar l'imatge"
-
-#: data/ui/selectors/image_selector.blp:51
-msgid "Select an Image"
-msgstr "Seleccionar un imatge"
-
-#: data/ui/selectors/image_selector.blp:56
-msgid "Supported Image Formats"
-msgstr "Format d'imatge suportats"
-
-#: data/ui/selectors/solid_selector.blp:5
-msgid "Solid Color Background"
-msgstr "Fons de color unida"
-
-#: data/ui/selectors/solid_selector.blp:8 data/ui/drawing_tools_group.blp:38
-msgid "Color"
-msgstr "Color"
-
-#: data/ui/background_selector.blp:16
-msgid "Solid"
-msgstr "Unit"
-
-#: data/ui/background_selector.blp:21
-msgid "Gradient"
-msgstr "Degradat"
-
-#: data/ui/background_selector.blp:26
-msgid "Image"
-msgstr "Imatge"
-
-#: data/ui/controls_overlay.blp:24
-msgid "Erase selected"
-msgstr "Suprimir la seleccion"
-
-#: data/ui/controls_overlay.blp:42
-msgid "Undo the last action"
-msgstr "Anullar la darrièra accion"
-
-#: data/ui/controls_overlay.blp:53
-msgid "Redo the last undone action"
-msgstr "Restablir la darrièra accion anullada"
-
-#: data/ui/controls_overlay.blp:64
-msgid "Clear all annotations"
-msgstr "Escafar totas las anotacions"
-
-#: data/ui/drawing_tools_group.blp:5
-msgid "Annotation Tools"
-msgstr "Aisinas d’anotacion"
-
-#: data/ui/drawing_tools_group.blp:65
-msgid "Highlighter Color"
-msgstr "Color del suslinhador"
-
-#: data/ui/drawing_tools_group.blp:105
-msgid "Fill Color"
-msgstr "Color d'emplenatge"
-
-#: data/ui/drawing_tools_group.blp:117
-msgid "Reset Fill"
-msgstr "Reïnicializar emplenatge"
-
-#: data/ui/drawing_tools_group.blp:143
-msgid "Font"
-msgstr "Polissa"
-
-#: data/ui/drawing_tools_group.blp:177
-msgid "Size"
-msgstr "Talha"
-
-#: data/ui/drawing_tools_group.blp:217
-msgid "Radius"
-msgstr "Rai"
-
-#: data/ui/image_sidebar.blp:24
-msgid "Take a Screenshot"
-msgstr "Prendre una captura d'ecran"
-
-#: data/ui/image_sidebar.blp:31 data/ui/welcome_page.blp:18
-msgid "Main Menu"
-msgstr "Menú principal"
-
-#: data/ui/image_sidebar.blp:43
-msgid "Image Options"
-msgstr "Opcions de l'imatge"
-
-#: data/ui/image_sidebar.blp:46
-msgid "Padding"
-msgstr "Espaçament"
-
-#: data/ui/image_sidebar.blp:58
-msgid "Corner Radius"
-msgstr "Rai d'angle"
-
-#: data/ui/image_sidebar.blp:70
+#: src/aspect-ratio-button.vala:6
 msgid "Aspect Ratio"
 msgstr "Proporcions"
 
-#: data/ui/image_sidebar.blp:81
-msgid "Shadow"
-msgstr "Ombra"
+#: src/aspect-ratio-button.vala:18
+msgid "Free"
+msgstr ""
 
-#: data/ui/image_sidebar.blp:103
-msgid "Current File"
-msgstr "Fichièr actual"
+#: src/aspect-ratio-button.vala:19
+msgid "Square"
+msgstr "Carrat"
 
-#: data/ui/image_sidebar.blp:106
-msgid "Name"
-msgstr "Nom"
+#: src/background-aspect-ratio-selector.vala:30
+#, fuzzy
+msgid "_Aspect Ratio"
+msgstr "Proporcions"
 
-#: data/ui/image_sidebar.blp:107 data/ui/image_sidebar.blp:112
-msgid "No file loaded"
-msgstr "Cap de fichièr pas cargat"
+#: src/background-aspect-ratio-selector.vala:87
+msgid "Custom Resolution"
+msgstr ""
 
-#: data/ui/image_sidebar.blp:111
-msgid "Location"
-msgstr "Emplaçament"
+#: src/background-aspect-ratio-selector.vala:92
+msgid "Width"
+msgstr ""
 
-#: data/ui/image_sidebar.blp:116
-msgid "Modified image size"
-msgstr "Talha de l’imatge modificat"
+#: src/background-aspect-ratio-selector.vala:94
+msgid "Height"
+msgstr ""
 
-#: data/ui/image_sidebar.blp:117
-msgid "N/A"
-msgstr "N/D"
+#: src/background-aspect-ratio-selector.vala:97
+#, fuzzy
+msgid "Set"
+msgstr "Seleccionar"
 
-#: data/ui/image_sidebar.blp:132
-msgid "Save Image"
+#: src/background_selector.blp:20
+msgid "_None"
+msgstr ""
+
+#: src/background_selector.blp:27
+#, fuzzy
+msgid "_Solid"
+msgstr "Unit"
+
+#: src/background_selector.blp:34
+#, fuzzy
+msgid "_Gradient"
+msgstr "Degradat"
+
+#: src/background_selector.blp:41
+#, fuzzy
+msgid "_Image"
+msgstr "Imatge"
+
+#: src/capture-buttons.vala:11 src/provider_detail_page.blp:56
+#: src/shortcuts-dialog.blp:58 src/tool-config.vala:44
+msgid "Select"
+msgstr "Seleccionar"
+
+#: src/capture-buttons.vala:12 src/shortcuts-dialog.blp:63
+#: src/tool-config.vala:39
+msgid "Pen"
+msgstr "Estilo"
+
+#: src/capture-buttons.vala:13 src/drawing_tools_group.blp:83
+#: src/shortcuts-dialog.blp:78
+msgid "Line"
+msgstr "Linha"
+
+#: src/capture-buttons.vala:14 src/drawing_tools_group.blp:84
+#: src/shortcuts-dialog.blp:73 src/tool-config.vala:40
+msgid "Arrow"
+msgstr "Sageta"
+
+#: src/capture-buttons.vala:15 src/shortcuts-dialog.blp:83
+#: src/tool-config.vala:41
+msgid "Rectangle"
+msgstr ""
+
+#: src/capture-buttons.vala:16 src/shortcuts-dialog.blp:88
+#: src/tool-config.vala:42
+msgid "Oval"
+msgstr ""
+
+#: src/capture-buttons.vala:17 src/shortcuts-dialog.blp:93
+#: src/tool-config.vala:45
+#, fuzzy
+msgid "Smart Highlighter"
+msgstr "Suslinhador"
+
+#: src/capture-buttons.vala:18 src/shortcuts-dialog.blp:68
+#: src/tool-config.vala:43
+msgid "Text"
+msgstr "Tèxte"
+
+#: src/capture-buttons.vala:19 src/shortcuts-dialog.blp:103
+#: src/tool-config.vala:48
+msgid "Number"
+msgstr "Nombre"
+
+#: src/capture-buttons.vala:20 src/shortcuts-dialog.blp:98
+#: src/tool-config.vala:46
+msgid "Censor"
+msgstr "Censor"
+
+#: src/capture-buttons.vala:21 src/shortcuts-dialog.blp:108
+#: src/tool-config.vala:47
+msgid "Spotlight"
+msgstr ""
+
+#: src/capture-buttons.vala:22 src/image_stack.blp:279
+#: src/shortcuts-dialog.blp:43
+msgid "Undo"
+msgstr "Desfar"
+
+#: src/capture-buttons.vala:23 src/image_stack.blp:289
+#: src/shortcuts-dialog.blp:48
+msgid "Redo"
+msgstr "Refar"
+
+#: src/capture-buttons.vala:25 src/image_stack.blp:124 src/ocr_dialog.blp:5
+#: src/ocr_dialog.blp:12 src/ocr_dialog.blp:18 src/preferences_window.blp:151
+msgid "Text Extraction"
+msgstr ""
+
+#: src/capture-buttons.vala:26 src/image_sidebar.blp:286
+#: src/shortcuts-dialog.blp:34
+#, fuzzy
+msgid "Share Image"
 msgstr "Enregistrar l'imatge"
 
-#: data/ui/image_sidebar.blp:143
+#: src/capture-buttons.vala:27 src/image_sidebar.blp:265
+#, fuzzy
+msgid "Save File"
+msgstr "Enregistrar lo fichièr"
+
+#: src/capture-buttons.vala:28 src/image_sidebar.blp:276
 msgid "Copy to Clipboard"
 msgstr "Copiar al quichapapièrs"
 
-#: data/ui/image_sidebar.blp:181
-msgid "Delete Taken Screenshot(s)"
+# Machine-drafted, needs review by a native speaker.
+#: src/capture-buttons.vala:29 src/shortcuts-dialog.blp:132
+msgid "Continue in the Editor"
+msgstr "Contunhar dins l'editor"
+
+#: src/capture-buttons.vala:30 src/confirm_close_dialog.blp:11
+#: src/dialogs.vala:77 src/preferences-window.vala:119
+#: src/shortcuts-dialog.blp:122 src/window.vala:494
+msgid "Cancel"
+msgstr "Anullar"
+
+# Machine-drafted, needs review by a native speaker.
+#: src/capture-permission.vala:14 src/capture-permission.vala:26
+msgid "Allow Screenshots"
+msgstr "Autorizar las capturas d'ecran"
+
+# Machine-drafted, needs review by a native speaker.
+#: src/capture-permission.vala:20
+msgid "Continue"
+msgstr "Contunhar"
+
+# Machine-drafted, needs review by a native speaker.
+#: src/capture-permission.vala:27
+msgid ""
+"FlameGradia needs your permission to capture the screen. You only have to "
+"allow this once."
+msgstr ""
+"FlameGradia a besonh de vòstra permission per capturar l'ecran. Vos cal pas "
+"l'autorizar qu'un còp."
+
+# Machine-drafted, needs review by a native speaker.
+#: src/capture-permission.vala:56
+msgid ""
+"The screenshot was not allowed. You can try again, or allow it for "
+"FlameGradia in the system settings."
+msgstr ""
+"La captura d'ecran es pas estada autorizada. Podètz tornar ensajar, o "
+"l'autorizar per FlameGradia dins los paramètres del sistèma."
+
+#: src/color-wheel.vala:14 src/quick-color-picker.vala:9 src/selectors.vala:19
+#: src/tool-layout.vala:17 src/tool-layout.vala:28 src/tool-layout.vala:77
+#, fuzzy
+msgid "Red"
+msgstr "Refar"
+
+#: src/color-wheel.vala:15 src/selectors.vala:20
+msgid "Orange"
+msgstr ""
+
+#: src/color-wheel.vala:16 src/quick-color-picker.vala:12 src/selectors.vala:21
+#: src/tool-layout.vala:20 src/tool-layout.vala:31 src/tool-layout.vala:80
+msgid "Yellow"
+msgstr ""
+
+#: src/color-wheel.vala:17 src/quick-color-picker.vala:10 src/selectors.vala:22
+#: src/tool-layout.vala:18 src/tool-layout.vala:29 src/tool-layout.vala:78
+msgid "Green"
+msgstr ""
+
+# Machine-drafted, needs review by a native speaker.
+#: src/color-wheel.vala:18
+msgid "Cyan"
+msgstr "Cian"
+
+#: src/color-wheel.vala:19 src/quick-color-picker.vala:11 src/selectors.vala:23
+#: src/tool-layout.vala:19 src/tool-layout.vala:30 src/tool-layout.vala:79
+msgid "Blue"
+msgstr ""
+
+#: src/color-wheel.vala:20 src/selectors.vala:24 src/tool-layout.vala:81
+msgid "Purple"
+msgstr ""
+
+# Machine-drafted, needs review by a native speaker.
+#: src/color-wheel.vala:21
+msgid "Pink"
+msgstr "Ròse"
+
+#: src/color-wheel.vala:22 src/quick-color-picker.vala:13 src/selectors.vala:30
+#: src/tool-layout.vala:21 src/tool-layout.vala:33
+msgid "Black"
+msgstr ""
+
+#: src/color-wheel.vala:23 src/quick-color-picker.vala:14 src/selectors.vala:29
+#: src/tool-layout.vala:22 src/tool-layout.vala:32 src/tool-layout.vala:82
+msgid "White"
+msgstr ""
+
+#. A tooltip here would cover the colors around it
+#: src/color-wheel.vala:41 src/quick-color-picker.vala:141
+#: src/selectors.vala:44
+#, fuzzy
+msgid "More Colors…"
+msgstr "Color del trach"
+
+#: src/capture-session.vala:113 src/capture-window.vala:24
+#: src/image_sidebar.blp:24 src/shortcuts-dialog.blp:14
+msgid "Take a Screenshot"
+msgstr "Prendre una captura d'ecran"
+
+#: src/confirm_close_dialog.blp:5
+#, fuzzy
+msgid "Close FlameGradia?"
+msgstr "FlameGradia"
+
+#: src/confirm_close_dialog.blp:6
+#, fuzzy
+msgid "Are you sure you want to exit? All unsaved changes will be lost."
+msgstr "Volètz vertadièrament suprimir los fichièrs seguents ?"
+
+#: src/confirm_close_dialog.blp:12 src/ocr_dialog.blp:100
+#: src/ocr_dialog.blp:161 src/ocr-dialog.vala:209
+msgid "Copy"
+msgstr ""
+
+#: src/confirm_close_dialog.blp:13
+msgid "Close"
+msgstr ""
+
+#: src/confirm_close_dialog.blp:20
+msgid "Don't Ask Again"
+msgstr ""
+
+# Machine-drafted, needs review by a native speaker.
+#: src/flame-capture-window.vala:68
+msgid ""
+"Drag to select an area\n"
+"Enter copies the whole screen, Esc cancels"
+msgstr ""
+"Lisatz per seleccionar una zòna\n"
+"Entrada còpia tot l'ecran, Escap anulla"
+
+# Machine-drafted, needs review by a native speaker.
+#: src/flame-capture-window.vala:79
+msgid "Open Tool Settings"
+msgstr "Dobrir los paramètres de l'aisina"
+
+# Machine-drafted, needs review by a native speaker.
+#: src/flame-capture-window.vala:79
+msgid "Space"
+msgstr "Espaci"
+
+#: src/flame-capture-window.vala:427 src/image-exporters.vala:138
+#: src/image-exporters.vala:228
+msgid "Failed to copy image to clipboard"
+msgstr "Impossible de copiar l'imatge al quichapapièrs"
+
+#: src/flame-capture-window.vala:437 src/loaded-image.vala:257
+msgid "Screenshot"
+msgstr "Captura d'ecran"
+
+#: src/flame-capture-window.vala:445 src/image-exporters.vala:104
+#, fuzzy
+msgid "Unsupported image file extension"
+msgstr "L'extension del fichièr imatge es pas presa en carga."
+
+#: src/flame-capture-window.vala:448 src/image-exporters.vala:106
+msgid "Export Failed"
+msgstr ""
+
+#: src/flame-capture-window.vala:478 src/image-loaders.vala:67
+#: src/image_sidebar.blp:72
+#, fuzzy
+msgid "Add Image"
+msgstr "Imatge"
+
+#: src/flame-capture-window.vala:481 src/image-loaders.vala:70
+#, fuzzy
+msgid "Failed to add image"
+msgstr "Impossible d'enregistrar l'imatge"
+
+#: src/flame-capture-window.vala:509 src/image-loaders.vala:35
+#, fuzzy, c-format
+msgid "Failed to load image: %s"
+msgstr "Impossible d'enregistrar l'imatge"
+
+#: src/custom_provider_page.blp:6
+msgid "Custom Provider"
+msgstr ""
+
+#: src/custom_provider_page.blp:13
+msgid "Save"
+msgstr "Enregistrar"
+
+#: src/custom_provider_page.blp:37 src/provider_detail_page.blp:103
+msgid "Upload Command"
+msgstr ""
+
+#: src/custom_provider_page.blp:38
+msgid ""
+"Enter a custom command to upload files. Use $1 as a placeholder for the file "
+"path."
+msgstr ""
+
+# Machine-drafted, needs review by a native speaker.
+#: src/dialogs.vala:20
+msgid "A Flameshot-style capture overlay, built on Gradia"
+msgstr "Una interfàcia de captura a l'estil de Flameshot, bastida sus Gradia"
+
+#: src/dialogs.vala:31
+msgid "translator-credits"
+msgstr "Quentin PAGÈS"
+
+# Machine-drafted, needs review by a native speaker.
+#: src/dialogs.vala:35
+msgid "Based on"
+msgstr "Basat sus"
+
+#: src/dialogs.vala:39
+msgid "Code and Design Borrowed from"
+msgstr ""
+
+#: src/dialogs.vala:46
+#, fuzzy
+msgid "Image Sources"
+msgstr "Prereglatges de l’imatge"
+
+#: src/dialogs.vala:56
+msgid "No screenshots to delete"
+msgstr "Cap de captura d'ecran de suprimir"
+
+#: src/dialogs.vala:72
+#, fuzzy
+msgid "Trash Screenshot?"
+msgstr "Prendre una captura d'ecran"
+
+#: src/dialogs.vala:72
+#, fuzzy
+msgid "Trash Screenshots?"
+msgstr "Prendre una captura d'ecran"
+
+#: src/dialogs.vala:73
+#, fuzzy
+msgid "Are you sure you want to trash the following file?"
+msgstr "Volètz vertadièrament suprimir lo fichièr seguent ?"
+
+#: src/dialogs.vala:73
+#, fuzzy
+msgid "Are you sure you want to trash the following files?"
+msgstr "Volètz vertadièrament suprimir los fichièrs seguents ?"
+
+#: src/dialogs.vala:78
+msgid "Trash"
+msgstr ""
+
+#: src/dialogs.vala:83
+#, fuzzy
+msgid "Screenshot moved to trash"
+msgstr "Sosdossièr de captura d’ecran"
+
+#: src/dialogs.vala:83
+#, fuzzy
+msgid "Screenshots moved to trash"
+msgstr "Capturas d’ecran suprimidas"
+
+#: src/drawing_tools_group.blp:7
+msgid "Annotation Tools"
+msgstr "Aisinas d’anotacion"
+
+#: src/drawing_tools_group.blp:67
+msgid "Fill"
+msgstr ""
+
+#: src/drawing_tools_group.blp:85
+msgid "Double Arrow"
+msgstr ""
+
+#: src/drawing_tools_group.blp:114
+#, fuzzy
+msgid "Fill Color Picker"
+msgstr "Color d'emplenatge"
+
+#: src/drawing_tools_group.blp:121
+msgid "Outline Color Picker"
+msgstr ""
+
+#: src/gradia-daemon.c:78
+#, fuzzy
+msgid "Take an Interactive Screenshot"
+msgstr "Prendre una captura d'ecran"
+
+#: src/gradia-daemon.c:80
+#, fuzzy
+msgid "Take a Full Screen Screenshot"
+msgstr "Prendre una captura d'ecran"
+
+#: src/gradia-daemon.c:84
+msgid "Annotate the Screen"
+msgstr ""
+
+#: src/gradient-editor.vala:259
+#, c-format
+msgid "Color %d of %d"
+msgstr ""
+
+#: src/gradient_selector.blp:6
+msgid "Gradient Background"
+msgstr "Fons degradat"
+
+#: src/gradient_selector.blp:11
+msgid "Open Step Dialog"
+msgstr ""
+
+#: src/gradient_selector.blp:14
+msgid "Gradient Presets"
+msgstr "Prereglatges del degradat"
+
+#: src/gradient_selector.blp:34 src/gradient_selector.blp:88
+msgid "Angle"
+msgstr "Angle"
+
+#: src/gradient_selector.blp:54
+#, fuzzy
+msgid "Linear"
+msgstr "Linha"
+
+#: src/gradient_selector.blp:60
+#, fuzzy
+msgid "Radial"
+msgstr "Rai"
+
+#: src/gradient_selector.blp:66
+msgid "Conic"
+msgstr ""
+
+#: src/gradient_selector.blp:72
+msgid "Mesh"
+msgstr ""
+
+#: src/gradient_selector.blp:113
+#, fuzzy
+msgid "Remove Selected Color Step"
+msgstr "Suprimir la seleccion"
+
+#: src/gradient_selector.blp:127
+#, fuzzy
+msgid "Gradient Colors"
+msgstr "Prereglatges del degradat"
+
+#: src/gradient_selector.blp:139 src/selectors.vala:122
+#, fuzzy
+msgid "Edit Mesh Gradient"
+msgstr "Degradat"
+
+#: src/gradient_step_dialog.blp:8
+#, fuzzy
+msgid "Edit Gradient Steps"
+msgstr "Prereglatges del degradat"
+
+#: src/gradient_step_dialog.blp:45
+#, fuzzy
+msgid "Gradient Steps"
+msgstr "Prereglatges del degradat"
+
+#: src/gradient_step_dialog.blp:46
+msgid "You can add up to five steps"
+msgstr ""
+
+#: src/gradient_step_dialog.blp:50
+msgid "Add Step"
+msgstr ""
+
+#: src/image-exporters.vala:74
+msgid "Edit"
+msgstr "Editar"
+
+#: src/image-exporters.vala:100
+#, fuzzy
+msgid "Image Saved"
+msgstr "Pas cap d'imatge de cargat"
+
+#: src/image-exporters.vala:100
+msgid "Show in Files"
+msgstr ""
+
+#: src/image-exporters.vala:114
+msgid "Save Image As"
+msgstr "Enregistrar l'imatge"
+
+#: src/image-exporters.vala:135 src/image-exporters.vala:236
+#, fuzzy
+msgid "Image Copied"
+msgstr "Fichièrs imatge"
+
+#: src/image-exporters.vala:181
+msgid "Uploading…"
+msgstr ""
+
+#: src/image-exporters.vala:194
+msgid "Custom command failed: "
+msgstr ""
+
+#: src/image-exporters.vala:198
+msgid "Warning: "
+msgstr ""
+
+#: src/image-exporters.vala:201
+msgid "No output from command"
+msgstr ""
+
+#: src/image-exporters.vala:208
+#, fuzzy
+msgid "Link generated successfully"
+msgstr "Imatge enregistrat"
+
+#: src/image-exporters.vala:208 src/ocr_dialog.blp:151 src/ocr-dialog.vala:211
+#, fuzzy
+msgid "Open Link"
+msgstr "Dobrir fichièr"
+
+#: src/image-exporters.vala:212
+#, fuzzy
+msgid "Result copied to clipboard"
+msgstr "Imatge copiat al quichapapièrs"
+
+#: src/image-exporters.vala:215
+msgid "Failed to run custom export command"
+msgstr ""
+
+#: src/image-exporters.vala:236
+#, fuzzy
+msgid "You can now paste it from the clipboard."
+msgstr "Cargament impossible d’un imatge a partir del quichapapièrs."
+
+#: src/image-exporters.vala:267
+msgid "Close Operation Failed"
+msgstr ""
+
+#: src/image-exporters.vala:267
+#, fuzzy
+msgid "Failed to export image"
+msgstr "Impossible d'enregistrar l'imatge"
+
+#: src/image_generator_window.blp:5 src/source-image-generator.vala:113
+#: src/welcome_page.blp:42
+msgid "Source Snippets"
+msgstr ""
+
+#: src/image_generator_window.blp:35
+msgid "Language"
+msgstr ""
+
+#: src/image_generator_window.blp:50
+msgid "Style"
+msgstr ""
+
+#: src/image_generator_window.blp:72
+msgid "Default"
+msgstr ""
+
+#: src/image_generator_window.blp:93
+msgid "Window Frame"
+msgstr ""
+
+#: src/image_generator_window.blp:99
+msgid "Add a window frame around the code"
+msgstr ""
+
+#: src/image_generator_window.blp:108
+#, fuzzy
+msgid "Line Numbers"
+msgstr "Nombre"
+
+#: src/image_generator_window.blp:114
+msgid "Add a number before each new line of code"
+msgstr ""
+
+#: src/image_generator_window.blp:145
+msgid "Export"
+msgstr ""
+
+#: src/image-loaders.vala:29
+msgid "Screenshot captured!"
+msgstr "Captura d'ecran efectuada !"
+
+#: src/image-loaders.vala:31
+msgid "Source snippet Generated!"
+msgstr ""
+
+#: src/image-loaders.vala:48
+msgid "Image Files"
+msgstr "Fichièrs imatge"
+
+#: src/image-loaders.vala:58 src/image_sidebar.blp:17
+#: src/shortcuts-dialog.blp:9
+msgid "Open Image"
+msgstr "Dobrir un imatge"
+
+#: src/image-loaders.vala:95
+#, fuzzy
+msgid "Dropped Image"
+msgstr "Dobrir un imatge"
+
+#: src/image_selector.blp:5
+msgid "Image Background"
+msgstr "Imatge de fons"
+
+#: src/image_selector.blp:9
+msgid "Image Presets"
+msgstr "Prereglatges de l’imatge"
+
+#: src/image_selector.blp:13
+msgid "Select Image"
+msgstr "Seleccionar l'imatge"
+
+#: src/image_selector.blp:42
+msgid "Select an Image"
+msgstr "Seleccionar un imatge"
+
+#: src/image_selector.blp:47
+msgid "Supported Image Formats"
+msgstr "Format d'imatge suportats"
+
+#: src/image_sidebar.blp:31 src/welcome_page.blp:34
+msgid "Main Menu"
+msgstr "Menú principal"
+
+# Machine-drafted, needs review by a native speaker.
+#: src/image_sidebar.blp:54
+msgid "Preview of the finished image"
+msgstr "Apercebut de l'imatge final"
+
+#: src/image_sidebar.blp:66
+msgid "Image Options"
+msgstr "Opcions de l'imatge"
+
+#: src/image_sidebar.blp:81
+#, fuzzy
+msgid "_Corner Radius"
+msgstr "Rai d'angle"
+
+#: src/image_sidebar.blp:119
+#, fuzzy
+msgid "_Shadow"
+msgstr "Ombra"
+
+#: src/image_sidebar.blp:154
+msgid "_Auto Balance"
+msgstr ""
+
+#: src/image_sidebar.blp:161
+#, fuzzy
+msgid "Canvas Options"
+msgstr "Opcions de l'imatge"
+
+#: src/image_sidebar.blp:164
+#, fuzzy
+msgid "_Padding"
+msgstr "Espaçament"
+
+#: src/image_sidebar.blp:208
+msgid "Current File"
+msgstr "Fichièr actual"
+
+#: src/image_sidebar.blp:211
+msgid "Name"
+msgstr "Nom"
+
+#: src/image_sidebar.blp:212 src/image_sidebar.blp:222
+#: src/image_sidebar.blp:245
+msgid "N/A"
+msgstr "N/D"
+
+#: src/image_sidebar.blp:220
+#, fuzzy
+msgid "_Location"
+msgstr "Emplaçament"
+
+#: src/image_sidebar.blp:235
+#, fuzzy
+msgid "Open Folder"
+msgstr "Dobrir fichièr"
+
+#: src/image_sidebar.blp:244
+msgid "Modified image size"
+msgstr "Talha de l’imatge modificat"
+
+#: src/image_sidebar.blp:329
+msgid "_Source Snippets"
+msgstr ""
+
+#: src/image_sidebar.blp:334
+#, fuzzy
+msgid "_Delete Taken Screenshot(s)"
 msgstr "Suprimir las capturas d'ecran presas"
 
-#: data/ui/image_sidebar.blp:191 data/ui/welcome_page.blp:76
-msgid "About FlameGradia"
+#: src/image_sidebar.blp:341 src/welcome_page.blp:115
+msgid "_Preferences"
+msgstr ""
+
+#: src/image_sidebar.blp:346 src/welcome_page.blp:120
+#, fuzzy
+msgid "_Keyboard Shortcuts"
+msgstr "Acorchis de clavièr"
+
+#: src/image_sidebar.blp:351 src/welcome_page.blp:125
+#, fuzzy
+msgid "_About FlameGradia"
 msgstr "A prepaus de FlameGradia"
 
-#: data/ui/text_entry_popover.blp:12
-msgid "Enter text…"
-msgstr "Picar de tèxte…"
+# Machine-drafted, needs review by a native speaker.
+#: src/image-stack.vala:60
+msgid "Scan Text and QR Codes"
+msgstr "Detectar lo tèxte e los còdis QR"
 
-#: data/ui/welcome_page.blp:25
+#: src/image_stack.blp:24
+msgid "Back"
+msgstr ""
+
+#: src/image_stack.blp:92
+#, fuzzy
+msgid "Open Sidebar"
+msgstr "Dobrir fichièr"
+
+#: src/image_stack.blp:108
+#, fuzzy
+msgid "Crop Image"
+msgstr "Dobrir un imatge"
+
+#: src/image_stack.blp:140 src/shortcuts-dialog.blp:53
+#, fuzzy
+msgid "Erase Selected"
+msgstr "Suprimir la seleccion"
+
+#: src/image_stack.blp:158
+msgid "Disable Crop"
+msgstr ""
+
+#: src/image_stack.blp:187
+msgid "Confirm"
+msgstr ""
+
+#: src/image_stack.blp:188
+msgid "Confirm Crop Selection"
+msgstr ""
+
+#: src/image_stack.blp:229 src/shortcuts-dialog.blp:190
+#, fuzzy
+msgid "Reset Zoom"
+msgstr "Reïnicializar emplenatge"
+
+#: src/image_stack.blp:253 src/shortcuts-dialog.blp:185
+msgid "Zoom Out"
+msgstr ""
+
+#: src/image_stack.blp:263 src/shortcuts-dialog.blp:180
+msgid "Zoom In"
+msgstr ""
+
+#: src/image_stack.blp:299
+msgid "Clear All"
+msgstr ""
+
+#: src/loaded-image.vala:241
+msgid "Clipboard Image"
+msgstr "Imatge del quichapapièrs"
+
+#: src/loaded-image.vala:243
+msgid "Screenshot From %Y-%m-%d %H-%M-%S"
+msgstr ""
+
+#: src/loaded-image.vala:245
+msgid "Snippet From %Y-%m-%d %H-%M-%S"
+msgstr ""
+
+#: src/loaded-image.vala:255
+msgid "From clipboard"
+msgstr "Dempuèi lo quichapapièrs"
+
+#: src/loaded-image.vala:259
+msgid "Source"
+msgstr ""
+
+#: src/mesh-gradient-dialog.vala:264
+#, fuzzy
+msgid "Mesh Gradient"
+msgstr "Degradat"
+
+#: src/mesh-gradient-dialog.vala:289
+msgid "Remove Point"
+msgstr ""
+
+#: src/mesh-gradient-dialog.vala:295
+#, fuzzy
+msgid "Point Color"
+msgstr "Color finala"
+
+#: src/mesh-gradient-dialog.vala:306
+msgid "Grain"
+msgstr ""
+
+#: src/mesh-gradient-dialog.vala:310
+msgid ""
+"Click to add a point, drag to move it and press Delete to remove it. Up to "
+"eight points."
+msgstr ""
+
+#: src/ocr_dialog.blp:19
+msgid "Crop image to adjust OCR area"
+msgstr ""
+
+#: src/ocr_dialog.blp:24
+#, fuzzy
+msgid "Select Language"
+msgstr "Seleccionar un imatge"
+
+#: src/ocr_dialog.blp:54
+msgid "No Text Found"
+msgstr ""
+
+#: src/ocr_dialog.blp:55
+msgid "Please make a new selection"
+msgstr ""
+
+#: src/ocr_dialog.blp:64
+msgid "Text Extraction Failed"
+msgstr ""
+
+#: src/ocr_dialog.blp:116
+msgid "Scan QR"
+msgstr ""
+
+#: src/ocr_dialog.blp:135 src/ocr-dialog.vala:194
+msgid "QR Code"
+msgid_plural "QR Codes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/ocr-dialog.vala:40
+msgid "OCR Language Models"
+msgstr ""
+
+#: src/ocr-dialog.vala:72
+#, fuzzy
+msgid "Delete Model"
+msgstr "Suprimir"
+
+#: src/ocr-dialog.vala:72
+msgid "Download Model"
+msgstr ""
+
+#: src/ocr-dialog.vala:81
+#, fuzzy, c-format
+msgid "Downloaded '%s' Successfully"
+msgstr "Imatge enregistrat"
+
+#: src/ocr-dialog.vala:84
+#, c-format
+msgid "Failed to Download '%s'"
+msgstr ""
+
+#: src/ocr-dialog.vala:149
+msgid "No Text or QR Codes Found"
+msgstr ""
+
+#: src/ocr-dialog.vala:249
+msgid "Copied!"
+msgstr ""
+
+#: src/ocr_model_page.blp:5
+msgid "Language Models"
+msgstr ""
+
+#: src/ocr_model_page.blp:21
+msgid "Search languages…"
+msgstr ""
+
+#: src/ocr_model_page.blp:50
+msgid ""
+"A Language Model is required to use the OCR feature.\n"
+"Using the correct language model improves OCR accuracy."
+msgstr ""
+
+#: src/ocr_model_page.blp:68
+msgid "No Results Found"
+msgstr ""
+
+#: src/ocr_model_page.blp:69
+msgid "Try a different search term"
+msgstr ""
+
+#: src/preferences_window.blp:7 src/shortcuts-dialog.blp:229
+msgid "Preferences"
+msgstr ""
+
+#: src/preferences_window.blp:11 src/shortcuts-dialog.blp:216
+msgid "General"
+msgstr "General"
+
+#: src/preferences_window.blp:14
+#, fuzzy
+msgid "Global Shortcuts"
+msgstr "Acorchis de clavièr"
+
+#: src/preferences_window.blp:15
+msgid "Set the key combinations in system settings, under “Apps”"
+msgstr ""
+
+# Machine-drafted, needs review by a native speaker.
+#: src/preferences_window.blp:18
+msgid "_Print Screen Key"
+msgstr "Tòca _Impr. ecran"
+
+# Machine-drafted, needs review by a native speaker.
+#: src/preferences_window.blp:19
+msgid "Open the capture overlay with Print Screen"
+msgstr "Dobrir l'interfàcia de captura amb Impr. ecran"
+
+#: src/preferences_window.blp:24
+#, fuzzy
+msgid "Screens_hot"
+msgstr "Captura d'ecran"
+
+# Machine-drafted, needs review by a native speaker.
+#: src/preferences_window.blp:25
+msgid "Open the capture overlay with a global shortcut"
+msgstr "Dobrir l'interfàcia de captura amb un acorchi global"
+
+#: src/preferences_window.blp:32
+msgid "Overla_y"
+msgstr ""
+
+#: src/preferences_window.blp:33
+msgid "Select and annotate an area directly on the screen"
+msgstr ""
+
+#: src/preferences_window.blp:39
+#, fuzzy
+msgid "Screenshots"
+msgstr "Captura d'ecran"
+
+#: src/preferences_window.blp:42
+#, fuzzy
+msgid "_Recent Directory"
+msgstr "Sosdossièr de captura d’ecran"
+
+#: src/preferences_window.blp:44
+msgid "Used for home screen"
+msgstr ""
+
+#: src/preferences_window.blp:67
+#, fuzzy
+msgid "_Save Format"
+msgstr "Enregistrar l'imatge"
+
+#: src/preferences_window.blp:69
+#, fuzzy
+msgid "Default format for saved screenshots"
+msgstr "Captura d’ecran impossibla"
+
+#: src/preferences_window.blp:74
+msgid "Closing"
+msgstr ""
+
+#: src/preferences_window.blp:77
+msgid "_When Exiting"
+msgstr ""
+
+#: src/preferences_window.blp:82
+msgid "Ask for Confirmation"
+msgstr ""
+
+#: src/preferences_window.blp:83 src/shortcuts-dialog.blp:117
+msgid "Copy and Close"
+msgstr ""
+
+#: src/preferences_window.blp:84
+msgid "Close Instantly"
+msgstr ""
+
+#: src/preferences_window.blp:90
+msgid "Close _After Copying"
+msgstr ""
+
+#: src/preferences_window.blp:92
+msgid "Close the window once the image is copied"
+msgstr ""
+
+#: src/preferences_window.blp:96
+msgid "_Overwrite Last Screenshot on Close"
+msgstr ""
+
+#: src/preferences_window.blp:98
+msgid "Replace it with the annotated version"
+msgstr ""
+
+#: src/preferences_window.blp:99
+msgid "Replace last screenshot file with annotated version on close"
+msgstr ""
+
+#: src/preferences_window.blp:104
+#, fuzzy
+msgid "_Trash Screenshots on Close"
+msgstr "Cap de captura d'ecran de suprimir"
+
+#: src/preferences_window.blp:106
+msgid "Automatically move screenshots taken from within the app to trash"
+msgstr ""
+
+#: src/preferences_window.blp:107
+#, fuzzy
+msgid "Trash screenshots on app close"
+msgstr "Cap de captura d'ecran de suprimir"
+
+#: src/preferences_window.blp:113
+msgid "Image Upload Providers"
+msgstr ""
+
+#: src/preferences_window.blp:114
+msgid "Connect to your favorite upload providers, or create a link yourself"
+msgstr ""
+
+#: src/preferences_window.blp:117
+msgid "_Provider"
+msgstr ""
+
+#: src/preferences_window.blp:128 src/preferences-window.vala:88
+#, fuzzy
+msgid "None Selected"
+msgstr "Suprimir la seleccion"
+
+#: src/preferences_window.blp:142
+msgid "_Confirm on Upload"
+msgstr ""
+
+#: src/preferences_window.blp:144 src/preferences_window.blp:145
+msgid "Ask for confirmation before running the upload command"
+msgstr ""
+
+#: src/preferences_window.blp:155
+msgid "_Language Models"
+msgstr ""
+
+#: src/preferences_window.blp:157
+msgid "Download Models to improve per-language accuracy"
+msgstr ""
+
+# Machine-drafted, needs review by a native speaker.
+#: src/preferences-window.vala:114
+msgid "Replace Print Screen Shortcut?"
+msgstr "Remplaçar l'acorchi Impr. ecran ?"
+
+# Machine-drafted, needs review by a native speaker.
+#: src/preferences-window.vala:115
+#, c-format
+msgid ""
+"Print Screen is currently used by “%s”. Turning this switch off again brings "
+"that back."
+msgstr ""
+"La tòca Impr. ecran es actualament utilizada per « %s ». Desactivar aquesta "
+"opcion la restablirà."
+
+# Machine-drafted, needs review by a native speaker.
+#: src/preferences-window.vala:120
+msgid "Replace"
+msgstr "Remplaçar"
+
+#: src/preferences-window.vala:157
+msgid "Take screenshots with a keyboard shortcut"
+msgstr ""
+
+# Machine-drafted, needs review by a native speaker.
+#: src/print-shortcut.vala:37
+msgid "GNOME’s screenshot tool"
+msgstr "Aisina de captura d'ecran de GNOME"
+
+#: src/provider_detail_page.blp:63
+msgid "About"
+msgstr ""
+
+#: src/provider_detail_page.blp:66
+msgid "Homepage"
+msgstr ""
+
+#: src/provider_detail_page.blp:82
+msgid "Terms of Service"
+msgstr ""
+
+#: src/provider_detail_page.blp:99
+#, fuzzy
+msgid "Features"
+msgstr "Foncionalitats clau :"
+
+#: src/provider_list_page.blp:5
+msgid "Choose a Provider"
+msgstr ""
+
+#: src/provider_list_page.blp:14
+msgid ""
+"Select a third party image upload provider. These have their own terms and "
+"conditions."
+msgstr ""
+
+# Machine-drafted, needs review by a native speaker.
+#: src/provider-pages.vala:16
+msgid "Free file sharing without an account"
+msgstr "Partiment de fichièrs gratuit e sens compte"
+
+# Machine-drafted, needs review by a native speaker.
+#: src/provider-pages.vala:17
+msgid ""
+"GoFile is a file sharing service. Anyone with the link can see an uploaded "
+"image."
+msgstr ""
+"GoFile es un servici de partiment de fichièrs. Tota persona qu'a lo ligam "
+"pòt veire un imatge mandat."
+
+# Machine-drafted, needs review by a native speaker.
+#: src/provider-pages.vala:22
+msgid "No registration or account required"
+msgstr "Cap d'inscripcion o de compte pas requerit"
+
+# Machine-drafted, needs review by a native speaker.
+#: src/provider-pages.vala:23
+msgid "Supports large files"
+msgstr "Pren en carga los fichièrs voluminoses"
+
+# Machine-drafted, needs review by a native speaker.
+#: src/provider-pages.vala:26
+msgid "Files are kept for a limited time"
+msgstr "Los fichièrs son gardats pendent un temps limitat"
+
+# Machine-drafted, needs review by a native speaker.
+#: src/provider-pages.vala:27
+msgid "The number of uploads is limited"
+msgstr "Lo nombre de mandadisses es limitat"
+
+# Machine-drafted, needs review by a native speaker.
+#: src/provider-pages.vala:28
+msgid "May not be available in some countries"
+msgstr "Pòt èsser pas disponible dins d'unes païses"
+
+#: src/provider-pages.vala:71
+msgid "_Custom Provider"
+msgstr ""
+
+#: src/provider-pages.vala:72
+msgid "Create your own custom upload command"
+msgstr ""
+
+#: src/provider-pages.vala:159
+msgid "Custom"
+msgstr ""
+
+#: src/quick-color-picker.vala:17 src/selectors.vala:32 src/tool-layout.vala:34
+msgid "Transparent"
+msgstr ""
+
+#: src/quick-color-picker.vala:22
+#, fuzzy
+msgid "Choose Color"
+msgstr "Color del trach"
+
+#: src/recent_picker.blp:27
+#, fuzzy
+msgid "Screenshot Folder Not Found"
+msgstr "Captura d’ecran suprimida"
+
+#: src/recent_picker.blp:35
+msgid "Please set it in the Preferences menu"
+msgstr ""
+
+#: src/recent_picker.blp:40
+msgid "Open Preferences"
+msgstr ""
+
+#: src/selectors.vala:25
+msgid "Pastel Pink"
+msgstr ""
+
+#: src/selectors.vala:26
+msgid "Pastel Yellow"
+msgstr ""
+
+#: src/selectors.vala:27
+msgid "Pastel Green"
+msgstr ""
+
+#: src/selectors.vala:28
+msgid "Pastel Cyan"
+msgstr ""
+
+#: src/selectors.vala:31
+msgid "Gray"
+msgstr ""
+
+#: src/shortcuts-dialog.blp:6
+msgid "File Actions"
+msgstr "Accions fichièr"
+
+#: src/shortcuts-dialog.blp:19
+msgid "Save to File"
+msgstr "Enregistrar lo fichièr"
+
+#: src/shortcuts-dialog.blp:24
+msgid "Copy Image to Clipboard"
+msgstr "Copiar l’imatge al quichapapièrs"
+
+#: src/shortcuts-dialog.blp:29
+msgid "Paste From Clipboard"
+msgstr "Pegar a partir del quichapapièrs"
+
+#: src/shortcuts-dialog.blp:40
+msgid "Annotations"
+msgstr "Anotacions"
+
+# Machine-drafted, needs review by a native speaker.
+#: src/shortcuts-dialog.blp:114
+msgid "Screen Capture"
+msgstr "Captura d'ecran"
+
+# Machine-drafted, needs review by a native speaker.
+#: src/shortcuts-dialog.blp:127
+msgid "Toggle Tool Settings"
+msgstr "Afichar o amagar los paramètres de l'aisina"
+
+# Machine-drafted, needs review by a native speaker.
+#: src/shortcuts-dialog.blp:137
+msgid "Select Whole Screen"
+msgstr "Seleccionar tot l'ecran"
+
+# Machine-drafted, needs review by a native speaker.
+#: src/shortcuts-dialog.blp:142
+msgid "Clear Selection"
+msgstr "Escafar la seleccion"
+
+# Machine-drafted, needs review by a native speaker.
+#: src/shortcuts-dialog.blp:147
+msgid "Move Selection"
+msgstr "Desplaçar la seleccion"
+
+# Machine-drafted, needs review by a native speaker.
+#: src/shortcuts-dialog.blp:152
+msgid "Resize Selection"
+msgstr "Redimensionar la seleccion"
+
+# Machine-drafted, needs review by a native speaker.
+#: src/shortcuts-dialog.blp:157
+msgid "Resize Selection Symmetrically"
+msgstr "Redimensionar la seleccion simetricament"
+
+#: src/shortcuts-dialog.blp:163
+msgid "Cropping"
+msgstr ""
+
+#: src/shortcuts-dialog.blp:166
+msgid "Toggle Crop Mode"
+msgstr ""
+
+#: src/shortcuts-dialog.blp:171
+#, fuzzy
+msgid "Reset Crop"
+msgstr "Reïnicializar emplenatge"
+
+#: src/shortcuts-dialog.blp:177
+msgid "Zooming"
+msgstr ""
+
+#: src/shortcuts-dialog.blp:195
+msgid "Pan Left"
+msgstr ""
+
+#: src/shortcuts-dialog.blp:200
+msgid "Pan Right"
+msgstr ""
+
+#: src/shortcuts-dialog.blp:205
+msgid "Pan Up"
+msgstr ""
+
+#: src/shortcuts-dialog.blp:210
+msgid "Pan Down"
+msgstr ""
+
+#: src/shortcuts-dialog.blp:219
+msgid "Toggle Sidebar"
+msgstr ""
+
+#: src/shortcuts-dialog.blp:224
+msgid "Keyboard Shortcuts"
+msgstr "Acorchis de clavièr"
+
+#: src/shortcuts-dialog.blp:234
+msgid "Open Source Snippets"
+msgstr ""
+
+#: src/shortcuts-dialog.blp:239
+#, fuzzy
+msgid "Delete Taken Screenshots"
+msgstr "Suprimir las capturas d'ecran presas"
+
+#: src/solid_selector.blp:5
+msgid "Solid Color Background"
+msgstr "Fons de color unida"
+
+#: src/tool-config.vala:85
+msgid "Rainbow pen"
+msgstr ""
+
+#: src/tool-config.vala:86
+msgid "Neon pen"
+msgstr ""
+
+#: src/tool-config.vala:87
+msgid "Pepper pen"
+msgstr ""
+
+#: src/tool-config.vala:88
+msgid "Heart pen"
+msgstr ""
+
+#: src/tool-config.vala:89
+msgid "Sparkle pen"
+msgstr ""
+
+#: src/tool-config.vala:90
+msgid "Party pen"
+msgstr ""
+
+#: src/tool-config.vala:91
+msgid "Normal pen"
+msgstr ""
+
+#: src/welcome_page.blp:48
 msgid "Enhance an Image"
 msgstr "Melhorar un imatge"
 
-#: data/ui/welcome_page.blp:26
+#: src/welcome_page.blp:49
 msgid "Drag and drop one here"
 msgstr "Lisatz e depausatz-ne un aicí"
 
-#: data/ui/welcome_page.blp:42
-msgid "_Take a Screenshot…"
+#: src/welcome_page.blp:67
+#, fuzzy
+msgid "Take a Screenshot…"
 msgstr "_Prendre una captura…"
 
-#: data/ui/welcome_page.blp:54
-msgid "_Open Image…"
+#: src/welcome_page.blp:80
+#, fuzzy
+msgid "Open Image…"
 msgstr "_Dobrir un imatge…"
+
+#: src/welcome_page.blp:102
+#, fuzzy
+msgid "Drop Image Here"
+msgstr "Pas cap d'imatge de cargat"
+
+#: src/window.vala:477
+msgid "Select Provider"
+msgstr ""
+
+#: src/window.vala:492
+msgid "Confirm Upload"
+msgstr ""
+
+#: src/window.vala:493
+#, fuzzy, c-format
+msgid "Are you sure you want to upload this image to %s?"
+msgstr "Volètz vertadièrament suprimir los fichièrs seguents ?"
+
+#: src/window.vala:495
+msgid "Upload"
+msgstr ""
+
+#~ msgid ""
+#~ "FlameGradia helps you quickly prepare your screenshots for sharing by "
+#~ "fixing common issues like transparency and awkward sizing. With simple "
+#~ "tools to add backgrounds, adjust aspect ratios, and annotate images, you "
+#~ "can enhance your screenshots to look professional and consistent across "
+#~ "social media, blogs, and other platforms on the internet."
+#~ msgstr ""
+#~ "FlameGradia vos ajuda a preparar rapidament vòstras capturas d'ecran per "
+#~ "las partejar en corregissent de problèmas comunas coma la transparéncia e "
+#~ "las dimensions malaisidas. Amb d'aisinas simplas per ajustar los fonzes, "
+#~ "modificar los racios d'aspecte e anotar los imatges, podètz melhorar "
+#~ "vòstras capturas per qu'ajan un aspècte professional e coerent sus las "
+#~ "rets socialas, los blògs e d'autras platafòrmas sus l’internet."
+
+#~ msgid "Adjust aspect ratios and padding to fit different platforms"
+#~ msgstr ""
+#~ "Ajustar los racios d’aparéncia e los marges per quadrar amb diferentas "
+#~ "platafòrmas"
+
+#~ msgid "Multiple ways to import and export screenshots"
+#~ msgstr "Mantuna manièra d’importar e exportar de capturas d’ecran"
+
+#~ msgid ""
+#~ "Want a keyboard shortcut on GNOME? Simply go to Settings → Keyboard → "
+#~ "View and Customize Shortcuts → Custom Shortcuts. Then create a shortcut "
+#~ "that runs <code>flatpak run be.alexandervanhee.gradia --"
+#~ "screenshot=INTERACTIVE</code>."
+#~ msgstr ""
+#~ "Volètz un acorchi cavièr sus GNOME ? Anatz simplament dins Paramètres → "
+#~ "Clavièr → Vista e Personalizar los acorchis → Acorchis personalizats. "
+#~ "Puèi creatz un acorchi que lança <code>flatpak run "
+#~ "be.alexandervanhee.gradia --screenshot=INTERACTIVE</code>."
+
+#~ msgid "Alexander Vanhee"
+#~ msgstr "Alexander Vanhee"
+
+#~ msgid "Edited screenshot"
+#~ msgstr "Captura d'ecran modificada"
+
+#~ msgid "Edited picture"
+#~ msgstr "Imatge modificat"
+
+#~ msgid "Startup view"
+#~ msgstr "Vista d'aviada"
+
+#~ msgid "Current drawing mode"
+#~ msgstr "Mòde de dessenh actual"
+
+#~ msgid "Pen color in rgba"
+#~ msgstr "Color de l’estilo en rgba"
+
+#~ msgid "Highlighter color in rgba"
+#~ msgstr "Color del suslinhador en rgba"
+
+#~ msgid "Fill color in rgba"
+#~ msgstr "Color d'emplenatge en rgba"
+
+#~ msgid "Pen size"
+#~ msgstr "Talha estilo"
+
+#~ msgid "Number radius size"
+#~ msgstr "Talha rai"
+
+#~ msgid "Selected font name"
+#~ msgstr "Nom de la polissa seleccionada"
+
+#~ msgid "Unknown"
+#~ msgstr "Desconegut"
+
+#~ msgid "Error"
+#~ msgstr "Error"
+
+#~ msgid "Delete Screenshots?"
+#~ msgstr "Suprimir las capturas d'ecran ?"
+
+#~ msgid "Enhanced Screenshot"
+#~ msgstr "Captura d'ecran modificada"
+
+#~ msgid "No processed image available"
+#~ msgstr "Cap d’imatge pas tractat a enregistrar"
+
+#~ msgid "Not a supported image format."
+#~ msgstr "Format d’imatge pas pres en carga."
+
+#~ msgid "No image found in clipboard"
+#~ msgstr "Cap d’imatge al quichapapièrs"
+
+#~ msgid "Clipboard does not contain an image."
+#~ msgstr "Lo quichapapièrs conten pas cap d’imatge."
+
+#~ msgid "Screenshot cancelled"
+#~ msgstr "Captura d’ecran anullada"
+
+#~ msgid "Failed to process screenshot"
+#~ msgstr "Fracàs del tractament de la captura d’ecran"
+
+#~ msgid "Circle"
+#~ msgstr "Cercle"
+
+#~ msgid "Start Color"
+#~ msgstr "Color de despart"
+
+#~ msgid "Color"
+#~ msgstr "Color"
+
+#~ msgid "Undo the last action"
+#~ msgstr "Anullar la darrièra accion"
+
+#~ msgid "Redo the last undone action"
+#~ msgstr "Restablir la darrièra accion anullada"
+
+#~ msgid "Highlighter Color"
+#~ msgstr "Color del suslinhador"
+
+#~ msgid "Font"
+#~ msgstr "Polissa"
+
+#~ msgid "Size"
+#~ msgstr "Talha"
+
+#~ msgid "No file loaded"
+#~ msgstr "Cap de fichièr pas cargat"
+
+#~ msgid "Enter text…"
+#~ msgstr "Picar de tèxte…"
 
 #~ msgid "Image files"
 #~ msgstr "Fichièrs imatge"
-
-#~ msgid "Stroke Color"
-#~ msgstr "Color del trach"
 
 #~ msgid ""
 #~ "On social media, it's often hard to control how your images appear to "
@@ -587,9 +1716,6 @@ msgstr "_Dobrir un imatge…"
 #~ msgid "Save Processed Image"
 #~ msgstr "Enregistrar l’imatge tractat"
 
-#~ msgid "Failed to save image"
-#~ msgstr "Impossible d'enregistrar l'imatge"
-
 #, python-format
 #~ msgid "%d second ago"
 #~ msgid_plural "%d seconds ago"
@@ -613,6 +1739,3 @@ msgstr "_Dobrir un imatge…"
 #~ msgid_plural "%d days ago"
 #~ msgstr[0] "fa %d jorn"
 #~ msgstr[1] "fa %d jorns"
-
-#~ msgid "No Image Loaded"
-#~ msgstr "Pas cap d'imatge de cargat"

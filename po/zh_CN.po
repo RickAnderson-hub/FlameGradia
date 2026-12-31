@@ -7,8 +7,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: gradia\n"
-"Report-Msgid-Bugs-To: https://github.com/AlexanderVanhee/Gradia/issues\n"
-"POT-Creation-Date: 2026-12-28 17:25+0000\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2027-01-01 10:51+1300\n"
 "PO-Revision-Date: 2026-12-29 11:05+0800\n"
 "Last-Translator: lumingzh <lumingzh@qq.com>\n"
 "Language-Team: Chinese (China) <i18n-zh@googlegroups.com>\n"
@@ -19,91 +19,82 @@ msgstr ""
 "X-Generator: Gtranslator 51.0\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: data/be.alexandervanhee.gradia.desktop.in.in:2
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:11
+#: data/io.github.rickanderson_hub.FlameGradia.desktop.in.in:2
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:11
 msgid "FlameGradia"
 msgstr "FlameGradia"
 
-#: data/be.alexandervanhee.gradia.desktop.in.in:3
+#: data/io.github.rickanderson_hub.FlameGradia.desktop.in.in:3
 msgid "Make your images ready for the world"
 msgstr "让您的图像走向世界"
 
-#: data/be.alexandervanhee.gradia.desktop.in.in:11
+#: data/io.github.rickanderson_hub.FlameGradia.desktop.in.in:11
 msgid "Image;Gradient;Background;Screenshot;Edit;"
 msgstr ""
 "Image;Gradient;Background;Screenshot;Edit;图像;图片;渐变;背景;截图;编"
 "辑;tupian;jianbian;beijing;jietu;bianji;"
 
-#: data/be.alexandervanhee.gradia.desktop.in.in:17
+#: data/io.github.rickanderson_hub.FlameGradia.desktop.in.in:17
 msgid "New Window"
 msgstr "新建窗口"
 
-#: data/be.alexandervanhee.gradia.desktop.in.in:22
+#: data/io.github.rickanderson_hub.FlameGradia.desktop.in.in:22
 msgid "Take Screenshot"
 msgstr "截图"
 
-#: data/be.alexandervanhee.gradia.desktop.in.in:27
+#: data/io.github.rickanderson_hub.FlameGradia.desktop.in.in:27
 msgid "Take Fullscreen Screenshot"
 msgstr "全屏截图"
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:12
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:12
 msgid "Annotate your screenshots"
 msgstr "批注您的截图"
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:15
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:15
 msgid ""
-"FlameGradia helps you get your screenshots ready for sharing, whether quickly "
-"with friends or colleagues, or professionally with the entire world."
+"FlameGradia helps you get your screenshots ready for sharing, whether "
+"quickly with friends or colleagues, or professionally with the entire world."
 msgstr ""
-"FlameGradia 使您的截图易于分享，无论是快速地跟好友或同事分享，还是专业地向全世界分"
-"享，FlameGradia 都能做到。"
+"FlameGradia 使您的截图易于分享，无论是快速地跟好友或同事分享，还是专业地向全"
+"世界分享，FlameGradia 都能做到。"
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:16
+# Machine-drafted, needs review by a native speaker.
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:16
+msgid ""
+"It started as a fork of Gradia and has a capture overlay modelled on "
+"Flameshot. It is not affiliated with either project."
+msgstr ""
+"它最初是 Gradia 的一个分支，并具有仿照 Flameshot 设计的截图界面。它与这两个项"
+"目均无隶属关系。"
+
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:17
 msgid "Key features:"
 msgstr "关键特性："
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:18
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:19
 msgid "Ten annotation modes, including text, arrow, and censor"
 msgstr "十种批注模式，包括文本、箭头和打码"
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:19
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:20
 msgid "Optional image and gradient backgrounds"
 msgstr "可选的图像和渐变背景"
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:20
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:21
 msgid "Image settings like shadow, padding, and auto-balance"
 msgstr "阴影、衬垫、自动平衡等图像设置"
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:21
-msgid "Quick upload flow to easily share images via services like Imgur"
-msgstr "快速的上传流程使得通过如 Imgur 等服务分享图像很容易"
+# Machine-drafted, needs review by a native speaker.
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:22
+msgid "Quick upload flow to easily share images via services like GoFile"
+msgstr "快速上传流程，通过 GoFile 等服务轻松分享图像"
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:22
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:23
 msgid "Convert code snippets into clean high-resolution images"
 msgstr "将代码片段转换成干净的高分辨率图像"
 
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:26
-msgid "Alexander Vanhee"
-msgstr "Alexander Vanhee"
-
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:327
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:331
-msgid "Edited screenshot"
-msgstr "已编辑截图"
-
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:335
-msgid "Startup view"
-msgstr "启动视图"
-
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:339
-msgid "UI element showcase"
-msgstr "界面元素展示"
-
-#: data/be.alexandervanhee.gradia.metainfo.xml.in.in:343
-#: src/image_generator_window.blp:5 src/source-image-generator.vala:113
-#: src/welcome_page.blp:42
-msgid "Source Snippets"
-msgstr "源码片段"
+#: data/io.github.rickanderson_hub.FlameGradia.metainfo.xml.in.in:27
+msgid "Rick Anderson"
+msgstr "Rick Anderson"
 
 #: src/app-constants.vala:26
 msgid "Red Flame"
@@ -185,19 +176,19 @@ msgstr "方形"
 msgid "_Aspect Ratio"
 msgstr "宽高比(_A)"
 
-#: src/background-aspect-ratio-selector.vala:94
+#: src/background-aspect-ratio-selector.vala:87
 msgid "Custom Resolution"
 msgstr "自定义分辨率"
 
-#: src/background-aspect-ratio-selector.vala:99
+#: src/background-aspect-ratio-selector.vala:92
 msgid "Width"
 msgstr "宽度"
 
-#: src/background-aspect-ratio-selector.vala:101
+#: src/background-aspect-ratio-selector.vala:94
 msgid "Height"
 msgstr "高度"
 
-#: src/background-aspect-ratio-selector.vala:104
+#: src/background-aspect-ratio-selector.vala:97
 msgid "Set"
 msgstr "设置"
 
@@ -217,6 +208,183 @@ msgstr "渐变(_G)"
 msgid "_Image"
 msgstr "图像(_I)"
 
+#: src/capture-buttons.vala:11 src/provider_detail_page.blp:56
+#: src/shortcuts-dialog.blp:58 src/tool-config.vala:44
+msgid "Select"
+msgstr "选择"
+
+#: src/capture-buttons.vala:12 src/shortcuts-dialog.blp:63
+#: src/tool-config.vala:39
+msgid "Pen"
+msgstr "钢笔"
+
+#: src/capture-buttons.vala:13 src/drawing_tools_group.blp:83
+#: src/shortcuts-dialog.blp:78
+msgid "Line"
+msgstr "线条"
+
+#: src/capture-buttons.vala:14 src/drawing_tools_group.blp:84
+#: src/shortcuts-dialog.blp:73 src/tool-config.vala:40
+msgid "Arrow"
+msgstr "箭头"
+
+#: src/capture-buttons.vala:15 src/shortcuts-dialog.blp:83
+#: src/tool-config.vala:41
+msgid "Rectangle"
+msgstr "矩形"
+
+#: src/capture-buttons.vala:16 src/shortcuts-dialog.blp:88
+#: src/tool-config.vala:42
+msgid "Oval"
+msgstr "椭圆"
+
+#: src/capture-buttons.vala:17 src/shortcuts-dialog.blp:93
+#: src/tool-config.vala:45
+msgid "Smart Highlighter"
+msgstr "智能荧光笔"
+
+#: src/capture-buttons.vala:18 src/shortcuts-dialog.blp:68
+#: src/tool-config.vala:43
+msgid "Text"
+msgstr "文本"
+
+#: src/capture-buttons.vala:19 src/shortcuts-dialog.blp:103
+#: src/tool-config.vala:48
+msgid "Number"
+msgstr "数字"
+
+#: src/capture-buttons.vala:20 src/shortcuts-dialog.blp:98
+#: src/tool-config.vala:46
+msgid "Censor"
+msgstr "打码"
+
+#: src/capture-buttons.vala:21 src/shortcuts-dialog.blp:108
+#: src/tool-config.vala:47
+msgid "Spotlight"
+msgstr "聚光灯"
+
+#: src/capture-buttons.vala:22 src/image_stack.blp:279
+#: src/shortcuts-dialog.blp:43
+msgid "Undo"
+msgstr "撤消"
+
+#: src/capture-buttons.vala:23 src/image_stack.blp:289
+#: src/shortcuts-dialog.blp:48
+msgid "Redo"
+msgstr "重做"
+
+#: src/capture-buttons.vala:25 src/image_stack.blp:124 src/ocr_dialog.blp:5
+#: src/ocr_dialog.blp:12 src/ocr_dialog.blp:18 src/preferences_window.blp:151
+msgid "Text Extraction"
+msgstr "文本提取"
+
+#: src/capture-buttons.vala:26 src/image_sidebar.blp:286
+#: src/shortcuts-dialog.blp:34
+msgid "Share Image"
+msgstr "分享图像"
+
+#: src/capture-buttons.vala:27 src/image_sidebar.blp:265
+msgid "Save File"
+msgstr "保存文件"
+
+#: src/capture-buttons.vala:28 src/image_sidebar.blp:276
+msgid "Copy to Clipboard"
+msgstr "复制到剪贴板"
+
+# Machine-drafted, needs review by a native speaker.
+#: src/capture-buttons.vala:29 src/shortcuts-dialog.blp:132
+msgid "Continue in the Editor"
+msgstr "在编辑器中继续"
+
+#: src/capture-buttons.vala:30 src/confirm_close_dialog.blp:11
+#: src/dialogs.vala:77 src/preferences-window.vala:119
+#: src/shortcuts-dialog.blp:122 src/window.vala:494
+msgid "Cancel"
+msgstr "取消"
+
+# Machine-drafted, needs review by a native speaker.
+#: src/capture-permission.vala:14 src/capture-permission.vala:26
+msgid "Allow Screenshots"
+msgstr "允许截图"
+
+# Machine-drafted, needs review by a native speaker.
+#: src/capture-permission.vala:20
+msgid "Continue"
+msgstr "继续"
+
+# Machine-drafted, needs review by a native speaker.
+#: src/capture-permission.vala:27
+msgid ""
+"FlameGradia needs your permission to capture the screen. You only have to "
+"allow this once."
+msgstr "FlameGradia 需要您的许可才能截取屏幕。您只需允许一次。"
+
+# Machine-drafted, needs review by a native speaker.
+#: src/capture-permission.vala:56
+msgid ""
+"The screenshot was not allowed. You can try again, or allow it for "
+"FlameGradia in the system settings."
+msgstr "截图未获允许。您可以重试，或在系统设置中为 FlameGradia 授予权限。"
+
+#: src/color-wheel.vala:14 src/quick-color-picker.vala:9 src/selectors.vala:19
+#: src/tool-layout.vala:17 src/tool-layout.vala:28 src/tool-layout.vala:77
+msgid "Red"
+msgstr "红色"
+
+#: src/color-wheel.vala:15 src/selectors.vala:20
+msgid "Orange"
+msgstr "橙色"
+
+#: src/color-wheel.vala:16 src/quick-color-picker.vala:12 src/selectors.vala:21
+#: src/tool-layout.vala:20 src/tool-layout.vala:31 src/tool-layout.vala:80
+msgid "Yellow"
+msgstr "黄色"
+
+#: src/color-wheel.vala:17 src/quick-color-picker.vala:10 src/selectors.vala:22
+#: src/tool-layout.vala:18 src/tool-layout.vala:29 src/tool-layout.vala:78
+msgid "Green"
+msgstr "绿色"
+
+# Machine-drafted, needs review by a native speaker.
+#: src/color-wheel.vala:18
+msgid "Cyan"
+msgstr "青色"
+
+#: src/color-wheel.vala:19 src/quick-color-picker.vala:11 src/selectors.vala:23
+#: src/tool-layout.vala:19 src/tool-layout.vala:30 src/tool-layout.vala:79
+msgid "Blue"
+msgstr "蓝色"
+
+#: src/color-wheel.vala:20 src/selectors.vala:24 src/tool-layout.vala:81
+msgid "Purple"
+msgstr "紫色"
+
+# Machine-drafted, needs review by a native speaker.
+#: src/color-wheel.vala:21
+msgid "Pink"
+msgstr "粉色"
+
+#: src/color-wheel.vala:22 src/quick-color-picker.vala:13 src/selectors.vala:30
+#: src/tool-layout.vala:21 src/tool-layout.vala:33
+msgid "Black"
+msgstr "黑色"
+
+#: src/color-wheel.vala:23 src/quick-color-picker.vala:14 src/selectors.vala:29
+#: src/tool-layout.vala:22 src/tool-layout.vala:32 src/tool-layout.vala:82
+msgid "White"
+msgstr "白色"
+
+#. A tooltip here would cover the colors around it
+#: src/color-wheel.vala:41 src/quick-color-picker.vala:141
+#: src/selectors.vala:44
+msgid "More Colors…"
+msgstr "更多颜色…"
+
+#: src/capture-session.vala:113 src/capture-window.vala:24
+#: src/image_sidebar.blp:24 src/shortcuts-dialog.blp:14
+msgid "Take a Screenshot"
+msgstr "截图"
+
 #: src/confirm_close_dialog.blp:5
 msgid "Close FlameGradia?"
 msgstr "关闭 FlameGradia？"
@@ -225,11 +393,8 @@ msgstr "关闭 FlameGradia？"
 msgid "Are you sure you want to exit? All unsaved changes will be lost."
 msgstr "您确定要退出吗？所有未保存更改将丢失。"
 
-#: src/confirm_close_dialog.blp:11 src/dialogs.vala:72 src/window.vala:452
-msgid "Cancel"
-msgstr "取消"
-
-#: src/confirm_close_dialog.blp:12 src/ocr_dialog.blp:103
+#: src/confirm_close_dialog.blp:12 src/ocr_dialog.blp:100
+#: src/ocr_dialog.blp:161 src/ocr-dialog.vala:209
 msgid "Copy"
 msgstr "复制"
 
@@ -241,6 +406,56 @@ msgstr "关闭"
 msgid "Don't Ask Again"
 msgstr "不再询问"
 
+# Machine-drafted, needs review by a native speaker.
+#: src/flame-capture-window.vala:68
+msgid ""
+"Drag to select an area\n"
+"Enter copies the whole screen, Esc cancels"
+msgstr ""
+"拖动以选择区域\n"
+"按 Enter 复制整个屏幕，按 Esc 取消"
+
+# Machine-drafted, needs review by a native speaker.
+#: src/flame-capture-window.vala:79
+msgid "Open Tool Settings"
+msgstr "打开工具设置"
+
+# Machine-drafted, needs review by a native speaker.
+#: src/flame-capture-window.vala:79
+msgid "Space"
+msgstr "空格"
+
+#: src/flame-capture-window.vala:427 src/image-exporters.vala:138
+#: src/image-exporters.vala:228
+msgid "Failed to copy image to clipboard"
+msgstr "复制图像到剪贴板失败"
+
+#: src/flame-capture-window.vala:437 src/loaded-image.vala:257
+msgid "Screenshot"
+msgstr "截图"
+
+#: src/flame-capture-window.vala:445 src/image-exporters.vala:104
+msgid "Unsupported image file extension"
+msgstr "不支持的图像文件扩展名"
+
+#: src/flame-capture-window.vala:448 src/image-exporters.vala:106
+msgid "Export Failed"
+msgstr "导出失败"
+
+#: src/flame-capture-window.vala:478 src/image-loaders.vala:67
+#: src/image_sidebar.blp:72
+msgid "Add Image"
+msgstr "添加图像"
+
+#: src/flame-capture-window.vala:481 src/image-loaders.vala:70
+msgid "Failed to add image"
+msgstr "添加图像失败"
+
+#: src/flame-capture-window.vala:509 src/image-loaders.vala:35
+#, c-format
+msgid "Failed to load image: %s"
+msgstr "载入图像失败：%s"
+
 #: src/custom_provider_page.blp:6
 msgid "Custom Provider"
 msgstr "自定义提供商"
@@ -249,7 +464,7 @@ msgstr "自定义提供商"
 msgid "Save"
 msgstr "保存"
 
-#: src/custom_provider_page.blp:37 src/provider_detail_page.blp:105
+#: src/custom_provider_page.blp:37 src/provider_detail_page.blp:103
 msgid "Upload Command"
 msgstr "上传命令"
 
@@ -259,53 +474,59 @@ msgid ""
 "path."
 msgstr "输入自定义命令来上传文件。使用 $1 作为文件路径的占位符。"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/dialogs.vala:20
-msgid "Make your images ready for all"
-msgstr "让您的图像世界共赏"
+msgid "A Flameshot-style capture overlay, built on Gradia"
+msgstr "Flameshot 风格的截图界面，基于 Gradia 构建"
 
-#: src/dialogs.vala:30
+#: src/dialogs.vala:31
 msgid "translator-credits"
 msgstr ""
 "G-Src <gsrc@fsfans.club>, 2025\n"
 "lumingzh <lumingzh@qq.com>, 2026"
 
-#: src/dialogs.vala:34
+# Machine-drafted, needs review by a native speaker.
+#: src/dialogs.vala:35
+msgid "Based on"
+msgstr "基于"
+
+#: src/dialogs.vala:39
 msgid "Code and Design Borrowed from"
 msgstr "代码和设计借自"
 
-#: src/dialogs.vala:41
+#: src/dialogs.vala:46
 msgid "Image Sources"
 msgstr "图像来源"
 
-#: src/dialogs.vala:51
+#: src/dialogs.vala:56
 msgid "No screenshots to delete"
 msgstr "没有可删除的截图"
 
-#: src/dialogs.vala:67
+#: src/dialogs.vala:72
 msgid "Trash Screenshot?"
 msgstr "将截图移至回收站？"
 
-#: src/dialogs.vala:67
+#: src/dialogs.vala:72
 msgid "Trash Screenshots?"
 msgstr "将截图移至回收站？"
 
-#: src/dialogs.vala:68
+#: src/dialogs.vala:73
 msgid "Are you sure you want to trash the following file?"
 msgstr "您确定要将以下文件移至回收站吗？"
 
-#: src/dialogs.vala:68
+#: src/dialogs.vala:73
 msgid "Are you sure you want to trash the following files?"
 msgstr "您确定要将以下文件移至回收站吗？"
 
-#: src/dialogs.vala:73
+#: src/dialogs.vala:78
 msgid "Trash"
 msgstr "删除"
 
-#: src/dialogs.vala:78
+#: src/dialogs.vala:83
 msgid "Screenshot moved to trash"
 msgstr "截图已移至回收站"
 
-#: src/dialogs.vala:78
+#: src/dialogs.vala:83
 msgid "Screenshots moved to trash"
 msgstr "截图已移至回收站"
 
@@ -316,15 +537,6 @@ msgstr "批注工具"
 #: src/drawing_tools_group.blp:67
 msgid "Fill"
 msgstr "填充"
-
-#: src/drawing_tools_group.blp:83
-msgid "Line"
-msgstr "线条"
-
-#: src/drawing_tools_group.blp:84 src/shortcuts-dialog.blp:73
-#: src/tool-config.vala:40
-msgid "Arrow"
-msgstr "箭头"
 
 #: src/drawing_tools_group.blp:85
 msgid "Double Arrow"
@@ -338,13 +550,18 @@ msgstr "填充颜色拾取器"
 msgid "Outline Color Picker"
 msgstr "轮廓颜色拾取器"
 
-#: src/gradia-daemon.c:77
+#: src/gradia-daemon.c:78
 msgid "Take an Interactive Screenshot"
 msgstr "交互式截图"
 
-#: src/gradia-daemon.c:79
+#: src/gradia-daemon.c:80
 msgid "Take a Full Screen Screenshot"
 msgstr "全屏截图"
+
+#: src/gradia-daemon.c:84
+#, fuzzy
+msgid "Annotate the Screen"
+msgstr "批注您的截图"
 
 #: src/gradient-editor.vala:259
 #, c-format
@@ -411,81 +628,74 @@ msgstr "您可添加至最多五步"
 msgid "Add Step"
 msgstr "添加步数"
 
-#: src/image-exporters.vala:68
+#: src/image-exporters.vala:74
 msgid "Edit"
 msgstr "编辑"
 
-#: src/image-exporters.vala:87
-msgid "Save Image As"
-msgstr "图像另存为"
-
-#: src/image-exporters.vala:109
+#: src/image-exporters.vala:100
 msgid "Image Saved"
 msgstr "图像已保存"
 
-#: src/image-exporters.vala:109
+#: src/image-exporters.vala:100
 msgid "Show in Files"
 msgstr "在文件管理器中显示"
 
-#: src/image-exporters.vala:113
-msgid "Unsupported image file extension"
-msgstr "不支持的图像文件扩展名"
+#: src/image-exporters.vala:114
+msgid "Save Image As"
+msgstr "图像另存为"
 
-#: src/image-exporters.vala:115
-msgid "Export Failed"
-msgstr "导出失败"
-
-#: src/image-exporters.vala:125 src/image-exporters.vala:225
+#: src/image-exporters.vala:135 src/image-exporters.vala:236
 msgid "Image Copied"
 msgstr "图像已复制"
 
-#: src/image-exporters.vala:128 src/image-exporters.vala:217
-msgid "Failed to copy image to clipboard"
-msgstr "复制图像到剪贴板失败"
-
-#: src/image-exporters.vala:171
+#: src/image-exporters.vala:181
 msgid "Uploading…"
 msgstr "正在上传…"
 
-#: src/image-exporters.vala:184
+#: src/image-exporters.vala:194
 msgid "Custom command failed: "
 msgstr "自定义命令失败："
 
-#: src/image-exporters.vala:188
+#: src/image-exporters.vala:198
 msgid "Warning: "
 msgstr "警告："
 
-#: src/image-exporters.vala:191
+#: src/image-exporters.vala:201
 msgid "No output from command"
 msgstr "命令无输出"
 
-#: src/image-exporters.vala:198
+#: src/image-exporters.vala:208
 msgid "Link generated successfully"
 msgstr "链接已成功生成"
 
-#: src/image-exporters.vala:198
+#: src/image-exporters.vala:208 src/ocr_dialog.blp:151 src/ocr-dialog.vala:211
 msgid "Open Link"
 msgstr "打开链接"
 
-#: src/image-exporters.vala:202
+#: src/image-exporters.vala:212
 msgid "Result copied to clipboard"
 msgstr "结果已复制到剪贴板"
 
-#: src/image-exporters.vala:205
+#: src/image-exporters.vala:215
 msgid "Failed to run custom export command"
 msgstr "运行自定义导出命令失败"
 
-#: src/image-exporters.vala:225
+#: src/image-exporters.vala:236
 msgid "You can now paste it from the clipboard."
 msgstr "您现在可以从剪贴板中粘贴了。"
 
-#: src/image-exporters.vala:255
+#: src/image-exporters.vala:267
 msgid "Close Operation Failed"
 msgstr "关闭操作失败"
 
-#: src/image-exporters.vala:255
+#: src/image-exporters.vala:267
 msgid "Failed to export image"
 msgstr "导出图像失败"
+
+#: src/image_generator_window.blp:5 src/source-image-generator.vala:113
+#: src/welcome_page.blp:42
+msgid "Source Snippets"
+msgstr "源码片段"
 
 #: src/image_generator_window.blp:35
 msgid "Language"
@@ -519,43 +729,26 @@ msgstr "在每行代码前添加行号"
 msgid "Export"
 msgstr "导出"
 
-#: src/image-loaders.vala:30
+#: src/image-loaders.vala:29
 msgid "Screenshot captured!"
 msgstr "已捕获截图！"
 
-#: src/image-loaders.vala:32
+#: src/image-loaders.vala:31
 msgid "Source snippet Generated!"
 msgstr "源码片段已生成！"
 
-#: src/image-loaders.vala:36
-#, c-format
-msgid "Failed to load image: %s"
-msgstr "载入图像失败：%s"
-
-#: src/image-loaders.vala:49
+#: src/image-loaders.vala:48
 msgid "Image Files"
 msgstr "图像文件"
 
-#: src/image-loaders.vala:59 src/image_sidebar.blp:17
+#: src/image-loaders.vala:58 src/image_sidebar.blp:17
 #: src/shortcuts-dialog.blp:9
 msgid "Open Image"
 msgstr "打开图像"
 
-#: src/image-loaders.vala:68 src/image_sidebar.blp:60
-msgid "Add Image"
-msgstr "添加图像"
-
-#: src/image-loaders.vala:71
-msgid "Failed to add image"
-msgstr "添加图像失败"
-
-#: src/image-loaders.vala:94
+#: src/image-loaders.vala:95
 msgid "Dropped Image"
 msgstr "拖放的图像"
-
-#: src/image-loaders.vala:146
-msgid "Screenshot cancelled"
-msgstr "截图已取消"
 
 #: src/image_selector.blp:5
 msgid "Image Background"
@@ -577,98 +770,88 @@ msgstr "选择一张图像"
 msgid "Supported Image Formats"
 msgstr "支持的图像格式"
 
-#: src/image_sidebar.blp:24 src/shortcuts-dialog.blp:14
-msgid "Take a Screenshot"
-msgstr "截图"
-
 #: src/image_sidebar.blp:31 src/welcome_page.blp:34
 msgid "Main Menu"
 msgstr "主菜单"
 
+# Machine-drafted, needs review by a native speaker.
 #: src/image_sidebar.blp:54
+msgid "Preview of the finished image"
+msgstr "最终图像预览"
+
+#: src/image_sidebar.blp:66
 msgid "Image Options"
 msgstr "图像选项"
 
-#: src/image_sidebar.blp:69
+#: src/image_sidebar.blp:81
 msgid "_Corner Radius"
 msgstr "圆角半径(_C)"
 
-#: src/image_sidebar.blp:107
+#: src/image_sidebar.blp:119
 msgid "_Shadow"
 msgstr "阴影(_S)"
 
-#: src/image_sidebar.blp:142
+#: src/image_sidebar.blp:154
 msgid "_Auto Balance"
 msgstr "自动平衡(_A)"
 
-#: src/image_sidebar.blp:149
+#: src/image_sidebar.blp:161
 msgid "Canvas Options"
 msgstr "画布选项"
 
-#: src/image_sidebar.blp:152
+#: src/image_sidebar.blp:164
 msgid "_Padding"
 msgstr "衬垫(_P)"
 
-#: src/image_sidebar.blp:196
+#: src/image_sidebar.blp:208
 msgid "Current File"
 msgstr "当前文件"
 
-#: src/image_sidebar.blp:199
+#: src/image_sidebar.blp:211
 msgid "Name"
 msgstr "名称"
 
-#: src/image_sidebar.blp:200 src/image_sidebar.blp:210
-#: src/image_sidebar.blp:233
+#: src/image_sidebar.blp:212 src/image_sidebar.blp:222
+#: src/image_sidebar.blp:245
 msgid "N/A"
 msgstr "不可用"
 
-#: src/image_sidebar.blp:208
+#: src/image_sidebar.blp:220
 msgid "_Location"
 msgstr "位置(_L)"
 
-#: src/image_sidebar.blp:223
+#: src/image_sidebar.blp:235
 msgid "Open Folder"
 msgstr "打开文件夹"
 
-#: src/image_sidebar.blp:232
+#: src/image_sidebar.blp:244
 msgid "Modified image size"
 msgstr "修改后的图像大小"
 
-#: src/image_sidebar.blp:253
-msgid "Save File"
-msgstr "保存文件"
-
-#: src/image_sidebar.blp:264
-msgid "Copy to Clipboard"
-msgstr "复制到剪贴板"
-
-#: src/image_sidebar.blp:274 src/shortcuts-dialog.blp:34
-msgid "Share Image"
-msgstr "分享图像"
-
-#: src/image_sidebar.blp:317
+#: src/image_sidebar.blp:329
 msgid "_Source Snippets"
 msgstr "源码片段(_S)"
 
-#: src/image_sidebar.blp:322
+#: src/image_sidebar.blp:334
 msgid "_Delete Taken Screenshot(s)"
 msgstr "删除截图(_D)"
 
-#: src/image_sidebar.blp:329 src/welcome_page.blp:115
+#: src/image_sidebar.blp:341 src/welcome_page.blp:115
 msgid "_Preferences"
 msgstr "首选项(_P)"
 
-#: src/image_sidebar.blp:334 src/welcome_page.blp:120
+#: src/image_sidebar.blp:346 src/welcome_page.blp:120
 msgid "_Keyboard Shortcuts"
 msgstr "键盘快捷键(_K)"
 
-#: src/image_sidebar.blp:339 src/welcome_page.blp:125
-msgid "D_onate to Gradia"
-msgstr "向 Gradia 捐助(_O)"
-
-#: src/image_sidebar.blp:344 src/welcome_page.blp:130
+#: src/image_sidebar.blp:351 src/welcome_page.blp:125
 msgid "_About FlameGradia"
 msgstr "关于 FlameGradia(_A)"
+
+# Machine-drafted, needs review by a native speaker.
+#: src/image-stack.vala:60
+msgid "Scan Text and QR Codes"
+msgstr "扫描文本和二维码"
 
 #: src/image_stack.blp:24
 msgid "Back"
@@ -681,11 +864,6 @@ msgstr "打开侧边栏"
 #: src/image_stack.blp:108
 msgid "Crop Image"
 msgstr "剪裁图像"
-
-#: src/image_stack.blp:124 src/ocr_dialog.blp:5 src/ocr_dialog.blp:15
-#: src/preferences_window.blp:132
-msgid "Text Extraction"
-msgstr "文本提取"
 
 #: src/image_stack.blp:140 src/shortcuts-dialog.blp:53
 msgid "Erase Selected"
@@ -703,47 +881,41 @@ msgstr "确定"
 msgid "Confirm Crop Selection"
 msgstr "确定剪裁选区"
 
-#: src/image_stack.blp:229 src/shortcuts-dialog.blp:136
+#: src/image_stack.blp:229 src/shortcuts-dialog.blp:190
 msgid "Reset Zoom"
 msgstr "重置缩放"
 
-#: src/image_stack.blp:253 src/shortcuts-dialog.blp:131
+#: src/image_stack.blp:253 src/shortcuts-dialog.blp:185
 msgid "Zoom Out"
 msgstr "缩小"
 
-#: src/image_stack.blp:263 src/shortcuts-dialog.blp:126
+#: src/image_stack.blp:263 src/shortcuts-dialog.blp:180
 msgid "Zoom In"
 msgstr "放大"
-
-#: src/image_stack.blp:279 src/shortcuts-dialog.blp:43
-msgid "Undo"
-msgstr "撤消"
-
-#: src/image_stack.blp:289 src/shortcuts-dialog.blp:48
-msgid "Redo"
-msgstr "重做"
 
 #: src/image_stack.blp:299
 msgid "Clear All"
 msgstr "全部清除"
 
-#: src/loaded-image.vala:229
+#: src/loaded-image.vala:241
 msgid "Clipboard Image"
 msgstr "剪贴板图像"
 
-#: src/loaded-image.vala:231 src/loaded-image.vala:245
-msgid "Screenshot"
-msgstr "截图"
-
-#: src/loaded-image.vala:233
-msgid "Generated Image"
-msgstr "生成的图像"
-
 #: src/loaded-image.vala:243
+#, fuzzy
+msgid "Screenshot From %Y-%m-%d %H-%M-%S"
+msgstr "来自 %Y-%m-%d %H-%M-%S 的已编辑截图"
+
+#: src/loaded-image.vala:245
+#, fuzzy
+msgid "Snippet From %Y-%m-%d %H-%M-%S"
+msgstr "来自 %Y-%m-%d %H-%M-%S 的源码片段"
+
+#: src/loaded-image.vala:255
 msgid "From clipboard"
 msgstr "来自剪贴板"
 
-#: src/loaded-image.vala:247
+#: src/loaded-image.vala:259
 msgid "Source"
 msgstr "源码"
 
@@ -769,49 +941,63 @@ msgid ""
 "eight points."
 msgstr "点击添加网点，拖拽移动网点，按 Delete 移除网点。最多八个网点。"
 
-#: src/ocr_dialog.blp:16
+#: src/ocr_dialog.blp:19
 msgid "Crop image to adjust OCR area"
 msgstr "剪裁图像以调整 OCR 区域"
 
-#: src/ocr_dialog.blp:22
+#: src/ocr_dialog.blp:24
 msgid "Select Language"
 msgstr "选择语言"
 
-#: src/ocr_dialog.blp:57
+#: src/ocr_dialog.blp:54
 msgid "No Text Found"
 msgstr "未找到文本"
 
-#: src/ocr_dialog.blp:58
+#: src/ocr_dialog.blp:55
 msgid "Please make a new selection"
 msgstr "请创建新的选区"
 
-#: src/ocr_dialog.blp:67
+#: src/ocr_dialog.blp:64
 msgid "Text Extraction Failed"
 msgstr "文本提取失败"
 
-#: src/ocr-dialog.vala:63
+#: src/ocr_dialog.blp:116
+msgid "Scan QR"
+msgstr ""
+
+#: src/ocr_dialog.blp:135 src/ocr-dialog.vala:194
+msgid "QR Code"
+msgid_plural "QR Codes"
+msgstr[0] ""
+
+#: src/ocr-dialog.vala:40
+msgid "OCR Language Models"
+msgstr "OCR 语言模型"
+
+#: src/ocr-dialog.vala:72
 msgid "Delete Model"
 msgstr "删除模型"
 
-#: src/ocr-dialog.vala:63
+#: src/ocr-dialog.vala:72
 msgid "Download Model"
 msgstr "下载模型"
 
-#: src/ocr-dialog.vala:72
+#: src/ocr-dialog.vala:81
 #, c-format
 msgid "Downloaded '%s' Successfully"
 msgstr "“%s”已成功下载"
 
-#: src/ocr-dialog.vala:75
+#: src/ocr-dialog.vala:84
 #, c-format
 msgid "Failed to Download '%s'"
 msgstr "下载“%s”失败"
 
-#: src/ocr-dialog.vala:87
-msgid "OCR Language Models"
-msgstr "OCR 语言模型"
+#: src/ocr-dialog.vala:149
+#, fuzzy
+msgid "No Text or QR Codes Found"
+msgstr "未找到文本"
 
-#: src/ocr-dialog.vala:171
+#: src/ocr-dialog.vala:249
 msgid "Copied!"
 msgstr "已复制！"
 
@@ -839,134 +1025,182 @@ msgstr "未找到结果"
 msgid "Try a different search term"
 msgstr "尝试不同的搜索关键字"
 
-#: src/preferences_window.blp:7 src/shortcuts-dialog.blp:175
+#: src/preferences_window.blp:7 src/shortcuts-dialog.blp:229
 msgid "Preferences"
 msgstr "首选项"
 
-#: src/preferences_window.blp:11 src/shortcuts-dialog.blp:162
+#: src/preferences_window.blp:11 src/shortcuts-dialog.blp:216
 msgid "General"
 msgstr "常规"
 
 #: src/preferences_window.blp:14
+#, fuzzy
+msgid "Global Shortcuts"
+msgstr "键盘快捷键"
+
+#: src/preferences_window.blp:15
+#, fuzzy
+msgid "Set the key combinations in system settings, under “Apps”"
+msgstr "在系统设置中设定按键组合"
+
+# Machine-drafted, needs review by a native speaker.
+#: src/preferences_window.blp:18
+msgid "_Print Screen Key"
+msgstr "Print Screen 键(_P)"
+
+# Machine-drafted, needs review by a native speaker.
+#: src/preferences_window.blp:19
+msgid "Open the capture overlay with Print Screen"
+msgstr "使用 Print Screen 键打开截图界面"
+
+#: src/preferences_window.blp:24
+#, fuzzy
+msgid "Screens_hot"
+msgstr "截图"
+
+# Machine-drafted, needs review by a native speaker.
+#: src/preferences_window.blp:25
+msgid "Open the capture overlay with a global shortcut"
+msgstr "使用全局快捷键打开截图界面"
+
+#: src/preferences_window.blp:32
+msgid "Overla_y"
+msgstr ""
+
+#: src/preferences_window.blp:33
+msgid "Select and annotate an area directly on the screen"
+msgstr ""
+
+#: src/preferences_window.blp:39
 msgid "Screenshots"
 msgstr "截图"
 
-#: src/preferences_window.blp:17
-msgid "_Global Screenshot Shortcut"
-msgstr "截图全局快捷键(_G)"
-
-#: src/preferences_window.blp:18
-msgid "Set the key combination in system settings"
-msgstr "在系统设置中设定按键组合"
-
-#: src/preferences_window.blp:23
+#: src/preferences_window.blp:42
 msgid "_Recent Directory"
 msgstr "最近目录(_R)"
 
-#: src/preferences_window.blp:25
+#: src/preferences_window.blp:44
 msgid "Used for home screen"
 msgstr "用于主页面"
 
-#: src/preferences_window.blp:48
+#: src/preferences_window.blp:67
 msgid "_Save Format"
 msgstr "保存格式(_S)"
 
-#: src/preferences_window.blp:50
+#: src/preferences_window.blp:69
 msgid "Default format for saved screenshots"
 msgstr "保存截图的默认格式"
 
-#: src/preferences_window.blp:55
+#: src/preferences_window.blp:74
 msgid "Closing"
 msgstr "关闭"
 
-#: src/preferences_window.blp:58
+#: src/preferences_window.blp:77
 msgid "_When Exiting"
 msgstr "退出时(_W)"
 
-#: src/preferences_window.blp:63
+#: src/preferences_window.blp:82
 msgid "Ask for Confirmation"
 msgstr "请求确认"
 
-#: src/preferences_window.blp:64
+#: src/preferences_window.blp:83 src/shortcuts-dialog.blp:117
 msgid "Copy and Close"
 msgstr "复制并关闭"
 
-#: src/preferences_window.blp:65
+#: src/preferences_window.blp:84
 msgid "Close Instantly"
 msgstr "立即关闭"
 
-#: src/preferences_window.blp:71
+#: src/preferences_window.blp:90
 msgid "Close _After Copying"
 msgstr "复制后关闭(_A)"
 
-#: src/preferences_window.blp:73
+#: src/preferences_window.blp:92
 msgid "Close the window once the image is copied"
 msgstr "图像复制后关闭窗口"
 
-#: src/preferences_window.blp:77
+#: src/preferences_window.blp:96
 msgid "_Overwrite Last Screenshot on Close"
 msgstr "关闭时覆盖最后的截图(_O)"
 
-#: src/preferences_window.blp:79
+#: src/preferences_window.blp:98
 msgid "Replace it with the annotated version"
 msgstr "用已批注版本替换"
 
-#: src/preferences_window.blp:80
+#: src/preferences_window.blp:99
 msgid "Replace last screenshot file with annotated version on close"
 msgstr "关闭时用已批注版本替换最后的截图文件"
 
-#: src/preferences_window.blp:85
+#: src/preferences_window.blp:104
 msgid "_Trash Screenshots on Close"
 msgstr "关闭时将截图移至回收站(_T)"
 
-#: src/preferences_window.blp:87
+#: src/preferences_window.blp:106
 msgid "Automatically move screenshots taken from within the app to trash"
 msgstr "自动将应用内捕获的截图移至回收站"
 
-#: src/preferences_window.blp:88
+#: src/preferences_window.blp:107
 msgid "Trash screenshots on app close"
 msgstr "应用关闭时将截图移至回收站"
 
-#: src/preferences_window.blp:94
+#: src/preferences_window.blp:113
 msgid "Image Upload Providers"
 msgstr "图像上传提供商"
 
-#: src/preferences_window.blp:95
+#: src/preferences_window.blp:114
 msgid "Connect to your favorite upload providers, or create a link yourself"
 msgstr "连接到您最爱的上传提供商，或自行创建链接"
 
-#: src/preferences_window.blp:98
+#: src/preferences_window.blp:117
 msgid "_Provider"
 msgstr "提供商(_P)"
 
-#: src/preferences_window.blp:109 src/preferences-window.vala:59
+#: src/preferences_window.blp:128 src/preferences-window.vala:88
 msgid "None Selected"
 msgstr "未选择"
 
-#: src/preferences_window.blp:123
+#: src/preferences_window.blp:142
 msgid "_Confirm on Upload"
 msgstr "上传时确认(_C)"
 
-#: src/preferences_window.blp:125 src/preferences_window.blp:126
+#: src/preferences_window.blp:144 src/preferences_window.blp:145
 msgid "Ask for confirmation before running the upload command"
 msgstr "运行上传命令前请求确认"
 
-#: src/preferences_window.blp:136
+#: src/preferences_window.blp:155
 msgid "_Language Models"
 msgstr "语言模型(_L)"
 
-#: src/preferences_window.blp:138
+#: src/preferences_window.blp:157
 msgid "Download Models to improve per-language accuracy"
 msgstr "下载模型来提高各语言的准确性"
 
-#: src/preferences-window.vala:98
+# Machine-drafted, needs review by a native speaker.
+#: src/preferences-window.vala:114
+msgid "Replace Print Screen Shortcut?"
+msgstr "替换 Print Screen 快捷键？"
+
+# Machine-drafted, needs review by a native speaker.
+#: src/preferences-window.vala:115
+#, c-format
+msgid ""
+"Print Screen is currently used by “%s”. Turning this switch off again brings "
+"that back."
+msgstr "Print Screen 键目前由“%s”使用。再次关闭此开关即可恢复。"
+
+# Machine-drafted, needs review by a native speaker.
+#: src/preferences-window.vala:120
+msgid "Replace"
+msgstr "替换"
+
+#: src/preferences-window.vala:157
 msgid "Take screenshots with a keyboard shortcut"
 msgstr "用键盘快捷键截图"
 
-#: src/provider_detail_page.blp:56 src/shortcuts-dialog.blp:58
-#: src/tool-config.vala:44
-msgid "Select"
-msgstr "选择"
+# Machine-drafted, needs review by a native speaker.
+#: src/print-shortcut.vala:37
+msgid "GNOME’s screenshot tool"
+msgstr "GNOME 截图工具"
 
 #: src/provider_detail_page.blp:63
 msgid "About"
@@ -976,11 +1210,11 @@ msgstr "关于"
 msgid "Homepage"
 msgstr "主页"
 
-#: src/provider_detail_page.blp:83
+#: src/provider_detail_page.blp:82
 msgid "Terms of Service"
 msgstr "服务条款"
 
-#: src/provider_detail_page.blp:101
+#: src/provider_detail_page.blp:99
 msgid "Features"
 msgstr "特性"
 
@@ -988,65 +1222,60 @@ msgstr "特性"
 msgid "Choose a Provider"
 msgstr "选择提供商"
 
-#: src/provider_list_page.blp:12
-msgid "Loading"
-msgstr "正在加载"
-
-#: src/provider_list_page.blp:26
-msgid "Providers"
-msgstr "提供商"
-
-#: src/provider_list_page.blp:38
-msgid "Failed to Load Providers"
-msgstr "加载提供商失败"
-
-#: src/provider_list_page.blp:46
+#: src/provider_list_page.blp:14
 msgid ""
 "Select a third party image upload provider. These have their own terms and "
 "conditions."
 msgstr "选择第三方图像上传提供商。它们有各自不同的条款。"
 
-#: src/provider-pages.vala:89
+# Machine-drafted, needs review by a native speaker.
+#: src/provider-pages.vala:16
+msgid "Free file sharing without an account"
+msgstr "无需账号的免费文件分享"
+
+# Machine-drafted, needs review by a native speaker.
+#: src/provider-pages.vala:17
+msgid ""
+"GoFile is a file sharing service. Anyone with the link can see an uploaded "
+"image."
+msgstr "GoFile 是一项文件分享服务。任何拥有链接的人都可以看到上传的图像。"
+
+# Machine-drafted, needs review by a native speaker.
+#: src/provider-pages.vala:22
+msgid "No registration or account required"
+msgstr "无需注册或账号"
+
+# Machine-drafted, needs review by a native speaker.
+#: src/provider-pages.vala:23
+msgid "Supports large files"
+msgstr "支持大文件"
+
+# Machine-drafted, needs review by a native speaker.
+#: src/provider-pages.vala:26
+msgid "Files are kept for a limited time"
+msgstr "文件仅保留有限时间"
+
+# Machine-drafted, needs review by a native speaker.
+#: src/provider-pages.vala:27
+msgid "The number of uploads is limited"
+msgstr "上传次数有限"
+
+# Machine-drafted, needs review by a native speaker.
+#: src/provider-pages.vala:28
+msgid "May not be available in some countries"
+msgstr "在某些国家/地区可能无法使用"
+
+#: src/provider-pages.vala:71
 msgid "_Custom Provider"
 msgstr "自定义提供商(_C)"
 
-#: src/provider-pages.vala:90
+#: src/provider-pages.vala:72
 msgid "Create your own custom upload command"
 msgstr "创建您的自定义上传命令"
 
-#: src/provider-pages.vala:197
+#: src/provider-pages.vala:159
 msgid "Custom"
 msgstr "自定义"
-
-#: src/quick-color-picker.vala:9 src/selectors.vala:19 src/tool-layout.vala:17
-#: src/tool-layout.vala:28 src/tool-layout.vala:77
-msgid "Red"
-msgstr "红色"
-
-#: src/quick-color-picker.vala:10 src/selectors.vala:22 src/tool-layout.vala:18
-#: src/tool-layout.vala:29 src/tool-layout.vala:78
-msgid "Green"
-msgstr "绿色"
-
-#: src/quick-color-picker.vala:11 src/selectors.vala:23 src/tool-layout.vala:19
-#: src/tool-layout.vala:30 src/tool-layout.vala:79
-msgid "Blue"
-msgstr "蓝色"
-
-#: src/quick-color-picker.vala:12 src/selectors.vala:21 src/tool-layout.vala:20
-#: src/tool-layout.vala:31 src/tool-layout.vala:80
-msgid "Yellow"
-msgstr "黄色"
-
-#: src/quick-color-picker.vala:13 src/selectors.vala:30 src/tool-layout.vala:21
-#: src/tool-layout.vala:33
-msgid "Black"
-msgstr "黑色"
-
-#: src/quick-color-picker.vala:14 src/selectors.vala:29 src/tool-layout.vala:22
-#: src/tool-layout.vala:32 src/tool-layout.vala:82
-msgid "White"
-msgstr "白色"
 
 #: src/quick-color-picker.vala:17 src/selectors.vala:32 src/tool-layout.vala:34
 msgid "Transparent"
@@ -1055,10 +1284,6 @@ msgstr "透明"
 #: src/quick-color-picker.vala:22
 msgid "Choose Color"
 msgstr "选择颜色"
-
-#: src/quick-color-picker.vala:142 src/selectors.vala:44
-msgid "More Colors…"
-msgstr "更多颜色…"
 
 #: src/recent_picker.blp:27
 msgid "Screenshot Folder Not Found"
@@ -1071,14 +1296,6 @@ msgstr "请在首选项菜单中设置"
 #: src/recent_picker.blp:40
 msgid "Open Preferences"
 msgstr "打开首选项"
-
-#: src/selectors.vala:20
-msgid "Orange"
-msgstr "橙色"
-
-#: src/selectors.vala:24 src/tool-layout.vala:81
-msgid "Purple"
-msgstr "紫色"
 
 #: src/selectors.vala:25
 msgid "Pastel Pink"
@@ -1120,83 +1337,86 @@ msgstr "从剪贴板粘贴"
 msgid "Annotations"
 msgstr "批注"
 
-#: src/shortcuts-dialog.blp:63 src/tool-config.vala:39
-msgid "Pen"
-msgstr "钢笔"
+# Machine-drafted, needs review by a native speaker.
+#: src/shortcuts-dialog.blp:114
+msgid "Screen Capture"
+msgstr "屏幕截图"
 
-#: src/shortcuts-dialog.blp:68 src/tool-config.vala:43
-msgid "Text"
-msgstr "文本"
+# Machine-drafted, needs review by a native speaker.
+#: src/shortcuts-dialog.blp:127
+msgid "Toggle Tool Settings"
+msgstr "切换工具设置"
 
-#: src/shortcuts-dialog.blp:78 src/tool-config.vala:41
-msgid "Rectangle"
-msgstr "矩形"
+# Machine-drafted, needs review by a native speaker.
+#: src/shortcuts-dialog.blp:137
+msgid "Select Whole Screen"
+msgstr "选择整个屏幕"
 
-#: src/shortcuts-dialog.blp:83 src/tool-config.vala:42
-msgid "Oval"
-msgstr "椭圆"
+# Machine-drafted, needs review by a native speaker.
+#: src/shortcuts-dialog.blp:142
+msgid "Clear Selection"
+msgstr "清除选区"
 
-#: src/shortcuts-dialog.blp:88 src/tool-config.vala:45
-msgid "Smart Highlighter"
-msgstr "智能荧光笔"
+# Machine-drafted, needs review by a native speaker.
+#: src/shortcuts-dialog.blp:147
+msgid "Move Selection"
+msgstr "移动选区"
 
-#: src/shortcuts-dialog.blp:93 src/tool-config.vala:46
-msgid "Censor"
-msgstr "打码"
+# Machine-drafted, needs review by a native speaker.
+#: src/shortcuts-dialog.blp:152
+msgid "Resize Selection"
+msgstr "调整选区大小"
 
-#: src/shortcuts-dialog.blp:98 src/tool-config.vala:48
-msgid "Number"
-msgstr "数字"
+# Machine-drafted, needs review by a native speaker.
+#: src/shortcuts-dialog.blp:157
+msgid "Resize Selection Symmetrically"
+msgstr "对称调整选区大小"
 
-#: src/shortcuts-dialog.blp:103 src/tool-config.vala:47
-msgid "Spotlight"
-msgstr "聚光灯"
-
-#: src/shortcuts-dialog.blp:109
+#: src/shortcuts-dialog.blp:163
 msgid "Cropping"
 msgstr "剪裁"
 
-#: src/shortcuts-dialog.blp:112
+#: src/shortcuts-dialog.blp:166
 msgid "Toggle Crop Mode"
 msgstr "切换剪裁模式"
 
-#: src/shortcuts-dialog.blp:117
+#: src/shortcuts-dialog.blp:171
 msgid "Reset Crop"
 msgstr "重置剪裁"
 
-#: src/shortcuts-dialog.blp:123
+#: src/shortcuts-dialog.blp:177
 msgid "Zooming"
 msgstr "缩放"
 
-#: src/shortcuts-dialog.blp:141
+#: src/shortcuts-dialog.blp:195
 msgid "Pan Left"
 msgstr "向左平移"
 
-#: src/shortcuts-dialog.blp:146
+#: src/shortcuts-dialog.blp:200
 msgid "Pan Right"
 msgstr "向右平移"
 
-#: src/shortcuts-dialog.blp:151
+#: src/shortcuts-dialog.blp:205
 msgid "Pan Up"
 msgstr "向上平移"
 
-#: src/shortcuts-dialog.blp:156
+#: src/shortcuts-dialog.blp:210
 msgid "Pan Down"
 msgstr "向下平移"
 
-#: src/shortcuts-dialog.blp:165
+#: src/shortcuts-dialog.blp:219
 msgid "Toggle Sidebar"
 msgstr "切换侧边栏"
 
-#: src/shortcuts-dialog.blp:170
+#: src/shortcuts-dialog.blp:224
 msgid "Keyboard Shortcuts"
 msgstr "键盘快捷键"
 
-#: src/shortcuts-dialog.blp:180
+#: src/shortcuts-dialog.blp:234
 msgid "Open Source Snippets"
 msgstr "打开源码片段"
 
-#: src/shortcuts-dialog.blp:185
+#: src/shortcuts-dialog.blp:239
 msgid "Delete Taken Screenshots"
 msgstr "删除截图"
 
@@ -1252,22 +1472,58 @@ msgstr "打开图像…"
 msgid "Drop Image Here"
 msgstr "拖放图像到这里"
 
-#: src/window.vala:435
+#: src/window.vala:477
 msgid "Select Provider"
 msgstr "选择提供商"
 
-#: src/window.vala:450
+#: src/window.vala:492
 msgid "Confirm Upload"
 msgstr "确认上传"
 
-#: src/window.vala:451
+#: src/window.vala:493
 #, c-format
 msgid "Are you sure you want to upload this image to %s?"
 msgstr "您确定要将此图像上传至 %s 吗？"
 
-#: src/window.vala:453
+#: src/window.vala:495
 msgid "Upload"
 msgstr "上传"
+
+#~ msgid "Alexander Vanhee"
+#~ msgstr "Alexander Vanhee"
+
+#~ msgid "Edited screenshot"
+#~ msgstr "已编辑截图"
+
+#~ msgid "Startup view"
+#~ msgstr "启动视图"
+
+#~ msgid "UI element showcase"
+#~ msgstr "界面元素展示"
+
+#~ msgid "Make your images ready for all"
+#~ msgstr "让您的图像世界共赏"
+
+#~ msgid "Screenshot cancelled"
+#~ msgstr "截图已取消"
+
+#~ msgid "D_onate to Gradia"
+#~ msgstr "向 Gradia 捐助(_O)"
+
+#~ msgid "Generated Image"
+#~ msgstr "生成的图像"
+
+#~ msgid "_Global Screenshot Shortcut"
+#~ msgstr "截图全局快捷键(_G)"
+
+#~ msgid "Loading"
+#~ msgstr "正在加载"
+
+#~ msgid "Providers"
+#~ msgstr "提供商"
+
+#~ msgid "Failed to Load Providers"
+#~ msgstr "加载提供商失败"
 
 #~ msgid "Border"
 #~ msgstr "边框"
@@ -1286,9 +1542,6 @@ msgstr "上传"
 
 #~ msgid "Crop…"
 #~ msgstr "裁剪..."
-
-#~ msgid "Reset Crop Selection"
-#~ msgstr "重置裁剪选择"
 
 #~ msgid "Error"
 #~ msgstr "错误"
@@ -1409,9 +1662,6 @@ msgstr "上传"
 #~ msgid "More Colors..."
 #~ msgstr "更多颜色..."
 
-#~ msgid "Source Snippet From %Y-%m-%d %H-%M-%S"
-#~ msgstr "来自 %Y-%m-%d %H-%M-%S 的源码片段"
-
 #~ msgid "Enhanced Screenshot"
 #~ msgstr "增强后的截图"
 
@@ -1426,9 +1676,6 @@ msgstr "上传"
 
 #~ msgid "Failed to take screenshot"
 #~ msgstr "截图失败"
-
-#~ msgid "Edited Screenshot From %Y-%m-%d %H-%M-%S"
-#~ msgstr "来自 %Y-%m-%d %H-%M-%S 的已编辑截图"
 
 #~ msgid "Failed to process screenshot"
 #~ msgstr "处理截图失败"
@@ -1517,9 +1764,6 @@ msgstr "上传"
 #~ msgid "Test"
 #~ msgstr "测试"
 
-#~ msgid "Save Settings"
-#~ msgstr "保存设置"
-
 #~ msgid "Ask for confirmation before closing the app"
 #~ msgstr "退出应用前请求确认"
 
@@ -1578,9 +1822,6 @@ msgstr "上传"
 
 #~ msgid "Options"
 #~ msgstr "图片选项"
-
-#~ msgid "Recent Screenshots"
-#~ msgstr "最近截图"
 
 #~ msgid "Compress image"
 #~ msgstr "压缩图片"
