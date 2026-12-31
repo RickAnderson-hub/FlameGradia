@@ -304,6 +304,18 @@ namespace Gd.Tests {
         editor.close ();
     }
 
+    private void test_corners () {
+        // An odd width puts the last pixels in blocks that the graphics card only fills partly
+        foreach (var width in new int[] { 400, 401 }) {
+            var editor = new Editor (plain (width, 300, BLUE));
+            var texture = editor.render ();
+            foreach (var x in new int[] { 0, width - 1 })
+                foreach (var y in new int[] { 0, 299 })
+                    assert_true (similar (pixel (texture, x, y), BLUE, 0));
+            editor.close ();
+        }
+    }
+
     private void test_large_images () {
         // Two screens wide, in a size that goes to the graphics card in parts
         var editor = new Editor (texture_of (3000, 1500, (x, y) => y < 750 ? RED : BLUE));
@@ -349,6 +361,7 @@ namespace Gd.Tests {
         add ("/gui/export/opening-files", test_opening_files);
         add ("/gui/export/dropping-files", test_dropping_files);
         add ("/gui/export/opening-links", test_opening_links);
+        add ("/gui/export/corners", test_corners);
         add ("/gui/export/large-images", test_large_images);
         add ("/gui/export/encoding", test_encoding);
     }

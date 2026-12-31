@@ -64,6 +64,7 @@
 					<li>Closed Preferences windows stayed in memory and could ask for permission again.</li>
 					<li>Text recognition did not find the languages installed on Arch Linux when the app was installed for one user.</li>
 					<li>The preview could stay blank with the OpenGL renderer.</li>
+					<li>The bottom right corner of a saved picture could be slightly see-through.</li>
 				</ul>
 			</description>
 		</release>
