@@ -276,6 +276,9 @@ public class Gd.FlameCaptureWindow : CaptureWindow {
                 open_panel ();
             return Gdk.EVENT_STOP;
         case Gdk.Key.Delete:
+            // Colors in the gradient editor of the panel can be deleted too
+            if (focus_widget is GradientStop)
+                return Gdk.EVENT_PROPAGATE;
             drawing.remove_selected_action ();
             return Gdk.EVENT_STOP;
         case Gdk.Key.F5:

@@ -194,7 +194,7 @@ public class Gd.MainWindow : Adw.ApplicationWindow {
         create_action ("screenshot", () => import_manager.take_screenshot (), { "<Primary>a" });
         create_action ("open-path", (p) => import_manager.open (File.new_for_path (p.get_string ())), null, true, "s");
 
-        create_action ("del-selected", () => drawing_overlay.remove_selected_action (), { "Delete" }, true, null, true);
+        create_action ("del-selected", () => delete_selected (), { "Delete" }, true, null, true);
         create_action ("cut-selection", () => drawing_overlay.cut_selection (), { "<Primary>x" }, true, null, true);
         create_action ("copy-selection", () => {
             if (!drawing_overlay.copy_selection () && ((SimpleAction) lookup_action ("copy")).get_enabled ())
@@ -260,6 +260,15 @@ public class Gd.MainWindow : Adw.ApplicationWindow {
     private void setup_accelerator_handling () {
         notify["focus-widget"].connect (update_entry_accels);
         drawing_overlay.notify["text-editing"].connect (update_entry_accels);
+    }
+
+    // The key reaches the window first, also when it is meant for a color in the gradient editor
+    private void delete_selected () {
+        var stop = get_focus () as GradientStop;
+        if (stop != null)
+            stop.activate_action ("stop.remove", null);
+        else
+            drawing_overlay.remove_selected_action ();
     }
 
     private void update_entry_accels () {
