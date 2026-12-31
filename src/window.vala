@@ -272,6 +272,9 @@ public class Gd.MainWindow : Adw.ApplicationWindow {
     }
 
     private void update_entry_accels () {
+        // The focus still changes while the window is being destroyed
+        if (application == null)
+            return;
         var widget = get_focus ();
         var editable = widget is Gtk.Editable && ((Gtk.Editable) widget).editable || widget is Gtk.TextView
                        || drawing_overlay.text_editing;
