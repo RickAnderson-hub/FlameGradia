@@ -107,6 +107,8 @@ public class Gd.FlameCaptureWindow : CaptureWindow {
         drawing.notify["options"].connect (on_tool_changed);
         drawing.set_drawing_mode (DrawingMode.SELECT);
         on_tool_changed ();
+        // Changes made while busy are not in the preview yet
+        session.notify["busy"].connect (schedule_preview);
     }
 
     private delegate void Callback ();
@@ -249,6 +251,8 @@ public class Gd.FlameCaptureWindow : CaptureWindow {
             return session.selected.on_key (key, code, state);
         if (texture == null || session.busy)
             return key == Gdk.Key.Escape && texture == null && cancel_early ();
+        if (visible_dialog != null)
+            return Gdk.EVENT_PROPAGATE;
         if (drawing.text_editing)
             return key == Gdk.Key.Tab || key == Gdk.Key.ISO_Left_Tab;
         if (wheel.visible || focus_widget is Gtk.Editable || focus_widget is Gtk.TextView)
@@ -450,8 +454,18 @@ public class Gd.FlameCaptureWindow : CaptureWindow {
             fail (_("Export Failed"), e);
             return;
         }
-        CaptureSession.delete_file (session.file);
+        if (!is_session_file (file))
+            CaptureSession.delete_file (session.file);
         session.dismiss ();
+    }
+
+    // Saving over the original screenshot is allowed. In a sandbox the same file can have two paths.
+    private bool is_session_file (File file) {
+        if (file.equal (session.file))
+            return true;
+        var path = file.get_path ();
+        return path != null
+            && LoadedImage.resolve_host_path (path) == LoadedImage.resolve_host_path (session.file.get_path ());
     }
 
     private async void extract_text () {
@@ -473,6 +487,16 @@ public class Gd.FlameCaptureWindow : CaptureWindow {
                 fail (_("Failed to add image"), e);
         }
         session.busy = false;
+    }
+
+    private static async void first_frame (Gtk.Window window) {
+        var clock = window.get_surface ().get_frame_clock ();
+        ulong handler = 0;
+        handler = clock.after_paint.connect (() => {
+            clock.disconnect (handler);
+            Idle.add (first_frame.callback);
+        });
+        yield;
     }
 
     // Uploading needs the dialogs and messages of the editor, so it also continues there
@@ -498,8 +522,10 @@ public class Gd.FlameCaptureWindow : CaptureWindow {
         session.origin = null;
         var editor = origin != null && origin.image == null ? origin : new MainWindow ((App) application);
         editor.open_capture (image, annotations, -x / scale, -y / scale);
-        if (origin != null)
-            origin.opacity = 1;
+        origin?.reveal ();
+        // The window that is drawn last ends up on top
+        if (origin != null && origin != editor)
+            yield first_frame (origin);
         editor.present ();
         session.dismiss ();
         if (share)

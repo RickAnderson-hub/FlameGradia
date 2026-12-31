@@ -41,6 +41,12 @@ public class Gd.CaptureFrame : Object {
     }
 
     public async Gdk.Texture render (Gdk.Texture content, int max_size = 0) throws Error {
+        // The background image is read on a thread, and the frame would be left empty until then
+        var selector = this.selector;
+        while (selector.current_mode == "image" && selector.image.loading) {
+            Timeout.add (10, render.callback);
+            yield;
+        }
         // The preview and the export share the scene, so they take turns
         while (busy) {
             Timeout.add (10, render.callback);

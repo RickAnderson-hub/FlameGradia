@@ -232,7 +232,7 @@ public class Gd.GradientBackground : Background {
 public class Gd.ImageBackground : Background {
     public string? file_path { get; private set; }
     public Gdk.Texture? texture { get; private set; }
-    private bool loading;
+    public bool loading { get; private set; }
 
     public static string saved_image_path () {
         return Path.build_filename (Environment.get_user_cache_dir (), "flamegradia", "last_image.png");

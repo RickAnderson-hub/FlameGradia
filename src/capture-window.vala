@@ -482,6 +482,8 @@ public class Gd.CaptureWindow : Adw.ApplicationWindow {
         if (!mapped || session.screenshot == null || texture != null || get_surface () == null)
             return;
         texture = session.picture_of (monitor);
+        area.pixel_width = texture.width;
+        area.pixel_height = texture.height;
         picture.paintable = texture;
         fullscreen_on_monitor (monitor);
     }
@@ -636,7 +638,8 @@ public class Gd.CaptureWindow : Adw.ApplicationWindow {
         var fade = fade_in (screen);
         Idle.add (fade_out.callback);
         yield;
-        fade.done.connect (() => fade_out.callback ());
+        // Without animations this is emitted inside play (), before the function has paused
+        fade.done.connect (() => Idle.add (fade_out.callback));
         fade.play ();
         yield;
     }

@@ -16,6 +16,9 @@ public class Gd.CropOverlay : Gtk.Widget {
     public bool freehand { get; set; default = false; }
     public bool handles_only { get; set; default = false; }
     public bool dragging { get; private set; default = false; }
+    // The size of the image in pixels. When it is set, the area can be as small as one of them.
+    public int pixel_width { get; set; default = 0; }
+    public int pixel_height { get; set; default = 0; }
 
     public signal void changed ();
 
@@ -147,12 +150,18 @@ public class Gd.CropOverlay : Gtk.Widget {
 
     private void clamp () {
         var img = image ();
-        w = w.clamp (img.get_width () > 0 ? double.min (1, MIN_SIZE / img.get_width ()) : 1, 1);
-        h = h.clamp (img.get_height () > 0 ? double.min (1, MIN_SIZE / img.get_height ()) : 1, 1);
+        w = w.clamp (min_fraction (img.get_width (), pixel_width), 1);
+        h = h.clamp (min_fraction (img.get_height (), pixel_height), 1);
         x = x.clamp (0, 1 - w);
         y = y.clamp (0, 1 - h);
         queue_draw ();
         changed ();
+    }
+
+    private static double min_fraction (double size, int pixels) {
+        if (pixels > 0)
+            return 1.0 / pixels;
+        return size > 0 ? double.min (1, MIN_SIZE / size) : 1;
     }
 
     public void begin_drawing (Gtk.GestureDrag gesture, double px, double py) {
@@ -188,6 +197,15 @@ public class Gd.CropOverlay : Gtk.Widget {
             x = sx + dx;
             y = sy + dy;
             clamp ();
+            return;
+        }
+        if (freehand) {
+            // The other edges stay where they are, so dragging one past its opposite flips the area
+            var left = (grabbed & LEFT) != 0 ? (sx + dx).clamp (0, 1) : sx;
+            var right = (grabbed & RIGHT) != 0 ? (sx + sw + dx).clamp (0, 1) : sx + sw;
+            var top = (grabbed & TOP) != 0 ? (sy + dy).clamp (0, 1) : sy;
+            var bottom = (grabbed & BOTTOM) != 0 ? (sy + sh + dy).clamp (0, 1) : sy + sh;
+            set_crop_rectangle (double.min (left, right), double.min (top, bottom), (right - left).abs (), (bottom - top).abs ());
             return;
         }
         var width = sw + ((grabbed & RIGHT) != 0 ? dx : (grabbed & LEFT) != 0 ? -dx : 0);

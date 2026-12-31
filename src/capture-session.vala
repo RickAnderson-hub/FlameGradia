@@ -148,8 +148,11 @@ public class Gd.CaptureSession : Object {
             return screenshot;
         var sx = (double) screenshot.width / bounds.width;
         var sy = (double) screenshot.height / bounds.height;
-        return ImageIO.crop (screenshot, (int) Math.round ((g.x - bounds.x) * sx), (int) Math.round ((g.y - bounds.y) * sy),
-                             (int) Math.round (g.width * sx), (int) Math.round (g.height * sy));
+        // Rounding can put the end of a monitor just outside the screenshot
+        var x = ((int) Math.round ((g.x - bounds.x) * sx)).clamp (0, screenshot.width - 1);
+        var y = ((int) Math.round ((g.y - bounds.y) * sy)).clamp (0, screenshot.height - 1);
+        return ImageIO.crop (screenshot, x, y, ((int) Math.round (g.width * sx)).clamp (1, screenshot.width - x),
+                             ((int) Math.round (g.height * sy)).clamp (1, screenshot.height - y));
     }
 
     public void select (CaptureWindow window) {
