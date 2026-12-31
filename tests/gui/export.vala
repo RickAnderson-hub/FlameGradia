@@ -301,14 +301,6 @@ namespace Gd.Tests {
         editor.window.import_manager.open (File.new_for_uri ("http://localhost:%d/missing.png".printf (port)));
         assert_true (editor.says ("HTTP 404"));
         expect_warning ("HTTP 404");
-
-        // An icon that cannot be loaded is replaced
-        var picture = new Gtk.Picture ();
-        Http.load_icon.begin (picture, "http://localhost:%d/picture.png".printf (port), 32);
-        assert_true (wait_until (() => picture.paintable is Gdk.Texture));
-        Http.load_icon.begin (picture, "http://localhost:%d/missing.png".printf (port), 32);
-        assert_true (wait_until (() => picture.paintable is Gtk.IconPaintable));
-        expect_warning ("HTTP error status 404");
         editor.close ();
     }
 

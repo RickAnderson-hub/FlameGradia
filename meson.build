@@ -18,8 +18,6 @@ HELP_URL = 'https://github.com/RickAnderson-hub/FlameGradia#readme'
 
 # Constants
 PROJECT_RDNN_NAME = 'io.github.rickanderson_hub.FlameGradia'
-# The Gradia release this is based on, whose list of upload providers is used
-GRADIA_VERSION = '1.14.0'
 # Resource paths stay the same as in Gradia, so that its changes can still be merged
 ROOT_PATH = '/be/alexandervanhee/gradia'
 PKGDATA_DIR = join_paths(get_option('prefix'), get_option('datadir'), meson.project_name())
@@ -66,7 +64,6 @@ conf.set('OCR_DATADIR', get_option('prefix') / get_option('datadir'))
 conf.set('GETTEXT_PACKAGE', meson.project_name())
 
 # Install project information
-conf.set('GRADIA_VERSION', GRADIA_VERSION)
 conf.set('PROJECT_URL', PROJECT_URL)
 conf.set('VCS_URL', VCS_URL)
 conf.set('BUGTRACKER_URL', BUGTRACKER_URL)

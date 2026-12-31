@@ -153,8 +153,6 @@ not test.
   `PKGBUILD` and `.SRCINFO` in `build-aux/arch`, and `build-aux/snap/snapcraft.yaml`.
 - The `PKGBUILD` checksum covers the release tag, so it can only be updated after tagging. Regenerate
   `.SRCINFO` with `makepkg --printsrcinfo > .SRCINFO` whenever `PKGBUILD` changes.
-- `GRADIA_VERSION` in `meson.build` is the Gradia release that this project started from, and selects the list of
-  upload providers on Gradia's site. Do not change it along with the app version.
 - **Published GitHub releases are immutable.** Create a draft, attach and check every file, then publish.
 
 ## Ask first

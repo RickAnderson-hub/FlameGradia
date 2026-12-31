@@ -19,7 +19,7 @@
       <li>Ten annotation modes, including text, arrow, and censor</li>
       <li>Optional image and gradient backgrounds</li>
       <li>Image settings like shadow, padding, and auto-balance</li>
-      <li>Quick upload flow to easily share images via services like Imgur</li>
+      <li>Quick upload flow to easily share images via services like GoFile</li>
 		  <li>Convert code snippets into clean high-resolution images</li>
 		</ul>
 	</description>
@@ -53,6 +53,8 @@
 					<li>Ovals and rectangles are hollow by default, and are selected by their outline.</li>
 					<li>Closing only asks for confirmation when there are annotations.</li>
 					<li>Screenshots and code snippets get names with the date and time.</li>
+					<li>GoFile is now the only built-in upload provider. If you already chose Imgur, it stays set up.</li>
+					<li>The links for donating to Gradia are gone.</li>
 				</ul>
 				<p>Fixed:</p>
 				<ul>

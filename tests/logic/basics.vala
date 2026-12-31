@@ -229,6 +229,42 @@ namespace Gd.Tests {
             assert_cmpint (spot.y, CompareOperator.EQ, 750);
     }
 
+    // Runs the command with a curl that repeats GoFile's documented reply instead of uploading
+    private string gofile_link (string reply) throws Error {
+        var folder = DirUtils.make_tmp ("curl-XXXXXX");
+        var curl = Path.build_filename (folder, "curl");
+        var sent = Path.build_filename (folder, "sent");
+        FileUtils.set_contents (curl, "#!/bin/sh\nprintf '%s\\n' \"$@\" > '" + sent + "'\ncat <<'END'\n" + reply + "\nEND\n");
+        FileUtils.chmod (curl, 0755);
+        var launcher = new SubprocessLauncher (SubprocessFlags.STDOUT_PIPE);
+        launcher.setenv ("PATH", folder + ":" + Environment.get_variable ("PATH"), true);
+        string output, arguments;
+        launcher.spawn ("bash", "-c", UploadProvider.gofile ().command, "flamegradia", "/tmp/my image.png")
+            .communicate_utf8 (null, null, out output, null);
+        FileUtils.get_contents (sent, out arguments);
+        assert_true ("file=@/tmp/my image.png\n" in arguments);
+        assert_true ("https://upload.gofile.io/uploadfile\n" in arguments);
+        FileUtils.remove (curl);
+        FileUtils.remove (sent);
+        DirUtils.remove (folder);
+        return output.strip ();
+    }
+
+    private void test_gofile_command () {
+        try {
+            var link = "https://gofile.io/d/x7k2p9Qm";
+            assert_cmpstr (gofile_link ("""{ "status": "ok", "data": {
+                "name": "a.png",
+                "downloadPage": "https://gofile.io/d/x7k2p9Qm",
+                "code": "Qp9w8eR7" } }"""), CompareOperator.EQ, link);
+            assert_cmpstr (gofile_link ("""{"data":{"code":"x","downloadPage":"https://gofile.io/d/x7k2p9Qm","size":2},"status":"ok"}"""),
+                           CompareOperator.EQ, link);
+            assert_cmpstr (gofile_link ("error-file"), CompareOperator.EQ, "");
+        } catch (Error e) {
+            error ("Could not run the upload command: %s", e.message);
+        }
+    }
+
     private void add_basic_tests () {
         add ("/logic/geometry", test_geometry);
         add ("/logic/affine", test_affine);
@@ -239,6 +275,7 @@ namespace Gd.Tests {
         add ("/logic/command-line-modes", test_command_line_modes);
         add ("/logic/alignment/snap", test_alignment_snap);
         add ("/logic/alignment/lines", test_alignment_lines);
+        add ("/logic/gofile-command", test_gofile_command);
         add ("/logic/stroke-smoothing", test_stroke_smoothing);
         add ("/logic/capture-buttons/places", test_button_places);
         add ("/logic/capture-buttons/sides", test_button_sides);
