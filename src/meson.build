@@ -157,19 +157,22 @@ foreach vapi : ['epoxy', 'epoxy-egl', 'gbm', 'gd-vk', 'malloc']
   gradia_deps += meson.get_compiler('vala').find_library(vapi, dirs: meson.current_source_dir() / 'vapi')
 endforeach
 
-executable('flamegradia',
-  gradia_sources + [config_vala, settings_vala, gradia_resources, gradia_src_resources,
-   gnome.compile_resources('shaders-resources', 'shaders.gresource.xml')],
+# The tests are built from the same parts
+gradia_generated = [config_vala, settings_vala, gradia_resources, gradia_src_resources,
+  gnome.compile_resources('shaders-resources', 'shaders.gresource.xml')]
+gradia_vala_args = [
+  '--gresources=' + meson.project_source_root() / 'data' / 'gradia.gresource.xml.in',
+  '--gresources=' + meson.current_source_dir() / 'gradia.gresource.xml',
+  '--gresourcesdir=' + meson.project_build_root() / 'data',
+  '--gresourcesdir=' + meson.current_build_dir(),
+  '--target-glib=2.80',
+  '--pkg=posix',
+  '--vapidir=' + meson.current_source_dir() / 'vapi',
+]
+
+flamegradia = executable('flamegradia', gradia_sources + gradia_generated,
   dependencies: gradia_deps,
-  vala_args: [
-    '--gresources=' + meson.project_source_root() / 'data' / 'gradia.gresource.xml.in',
-    '--gresources=' + meson.current_source_dir() / 'gradia.gresource.xml',
-    '--gresourcesdir=' + meson.project_build_root() / 'data',
-    '--gresourcesdir=' + meson.current_build_dir(),
-    '--target-glib=2.80',
-    '--pkg=posix',
-    '--vapidir=' + meson.current_source_dir() / 'vapi',
-  ],
+  vala_args: gradia_vala_args,
   install: true,
 )
 
