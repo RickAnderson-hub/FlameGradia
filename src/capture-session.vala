@@ -32,7 +32,6 @@ public class Gd.CaptureSession : Object {
     public Gdk.Texture? screenshot { get; private set; }
     public Gtk.Window anchor { get; private set; }
     public CaptureWindow? selected { get; private set; }
-    public ToolOptionsManager tool_manager { get; default = new ToolOptionsManager (); }
     public bool busy { get; set; default = false; }
     // Hidden while the screenshot is taken, and shown again afterwards
     public MainWindow? origin { get; set; }

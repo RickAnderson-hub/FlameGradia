@@ -65,7 +65,6 @@ public class Gd.FlameCaptureWindow : CaptureWindow {
     }
 
     protected override void build_toolbar () {
-        bars.visible = false;
         hint_revealer.child = new Gtk.Label (_("Drag to select an area\nEnter copies the whole screen, Esc cancels")) {
             justify = Gtk.Justification.CENTER, css_classes = { "capture-hint", "title-2" }
         };
@@ -187,14 +186,6 @@ public class Gd.FlameCaptureWindow : CaptureWindow {
     private void on_tool_changed () {
         buttons.set_active_tool (drawing.options);
         area.handles_only = drawing.options.mode != DrawingMode.SELECT;
-    }
-
-    protected override void show_style (ToolLayout? layout) {
-    }
-
-    // The sidebar handles the wheel
-    protected override bool on_scroll (double dx, double dy) {
-        return Gdk.EVENT_PROPAGATE;
     }
 
     protected override void show_bars (bool shown) {

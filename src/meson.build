@@ -16,7 +16,6 @@ gradia_sources = files(
   'flame-capture-window.vala',
   'color-wheel.vala',
   'capture-session.vala',
-  'capture-style-controls.vala',
   'capture-window.vala',
   'colors.vala',
   'composition.vala',
