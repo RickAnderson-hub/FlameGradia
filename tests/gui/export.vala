@@ -157,6 +157,14 @@ namespace Gd.Tests {
         assert_cmpint (clipboard_image ().width, CompareOperator.EQ, 400);
     }
 
+    // Without annotations there is nothing to lose
+    private void test_closing_unchanged () {
+        var editor = new Editor (plain (400, 300));
+        editor.window.show_close_confirmation = true;
+        assert_cmpstr (Settings.get_default ().exit_method, CompareOperator.EQ, "confirm");
+        assert_true (closes (editor.window));
+    }
+
     private MainWindow with_screenshot (string name, out string path) {
         // Without a keyboard no window gets the focus
         Input.get_default ();
@@ -343,6 +351,7 @@ namespace Gd.Tests {
         add ("/gui/export/copying", test_copying);
         add ("/gui/export/uploading", test_uploading);
         add ("/gui/export/closing-asks", test_closing_asks);
+        add ("/gui/export/closing-asks-unchanged", test_closing_unchanged);
         add ("/gui/export/closing-overwrites", test_closing_overwrites);
         add ("/gui/export/trashing", test_trashing_screenshots);
         add ("/gui/export/opening-files", test_opening_files);

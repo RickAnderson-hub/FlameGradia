@@ -359,6 +359,27 @@ namespace Gd.Tests {
         editor.close ();
     }
 
+    private void test_drawing_a_crop_area () {
+        var editor = new Editor (plain (800, 600));
+        var crop = editor.window.image_bin.crop_overlay;
+        editor.run ("crop");
+        // Outside of the area a new one starts, also towards the top left
+        editor.drag (790, 590, 300, 300);
+        double x, y, w, h;
+        crop.get_crop_rectangle (out x, out y, out w, out h);
+        assert_cmpfloat_with_epsilon (x * 800, 300, 3);
+        assert_cmpfloat_with_epsilon (y * 600, 300, 3);
+        assert_cmpfloat_with_epsilon (w * 800, 490, 3);
+
+        // It keeps the chosen shape
+        editor.run ("aspect-ratio-crop", new Variant.double (1));
+        editor.drag (60, 300, 240, 340);
+        crop.get_crop_rectangle (out x, out y, out w, out h);
+        assert_cmpfloat_with_epsilon (x * 800, 60, 3);
+        assert_cmpfloat_with_epsilon (w * 800, h * 600, 3);
+        editor.close ();
+    }
+
     private void test_zooming () {
         var editor = new Editor (plain (800, 600));
         var view = editor.window.image_bin.zoomable_widget;
@@ -531,6 +552,7 @@ namespace Gd.Tests {
         add ("/gui/editor/pasting", test_pasting_images);
         add ("/gui/editor/pasting-early", test_pasting_early);
         add ("/gui/editor/cropping", test_cropping);
+        add ("/gui/editor/drawing-a-crop-area", test_drawing_a_crop_area);
         add ("/gui/editor/zooming", test_zooming);
         add ("/gui/editor/tool-controls", test_tool_controls);
         add ("/gui/editor/pen-styles", test_pen_style_key);

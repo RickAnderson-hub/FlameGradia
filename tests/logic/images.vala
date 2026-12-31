@@ -87,6 +87,61 @@ namespace Gd.Tests {
             assert_true (strcmp (ocr.models[i - 1].name, ocr.models[i].name) <= 0);
     }
 
+    // Says https://example.com
+    private const string[] QR_CODE = {
+        "#######.#..##.#...#######",
+        "#.....#..##.....#.#.....#",
+        "#.###.#...#.###.#.#.###.#",
+        "#.###.#.....##..#.#.###.#",
+        "#.###.#..#.#.##.#.#.###.#",
+        "#.....#...#.#.#.#.#.....#",
+        "#######.#.#.#.#.#.#######",
+        "........#.##.#.##........",
+        "##.##.#..###.#..#.#.....#",
+        "#...#..###..######.#####.",
+        "#..#.##...##.#.###.###..#",
+        ".##.#....#####...###.####",
+        "###..#####.###.##.##....#",
+        "#.#..........####...#..#.",
+        "##.#.##....###.##.#.#####",
+        "#.###..#...#.....###.##.#",
+        "#.#.#.##..#...#.#####.##.",
+        "........#.#####.#...#.##.",
+        "#######....#....#.#.#...#",
+        "#.....#..##.#.###...#..#.",
+        "#.###.#.##..#########...#",
+        "#.###.#.#.#...#.###....##",
+        "#.###.#..#..#.##.#..#####",
+        "#.....#.###...##...##.###",
+        "#######.#.#..##.#.#..#..#"
+    };
+
+    // With the empty border that a code needs around it
+    private Gdk.Texture picture_of_code () {
+        return texture_of (330, 330, (x, y) => {
+            int column = x / 10 - 4, row = y / 10 - 4;
+            return column >= 0 && row >= 0 && column < 25 && row < 25 && QR_CODE[row][column] == '#' ? BLACK : WHITE;
+        });
+    }
+
+    private string[] scan (Gdk.Texture image) {
+        string[]? found = null;
+        QrScan.run.begin (image, (obj, res) => found = QrScan.run.end (res));
+        assert_true (wait_until (() => found != null));
+        return found;
+    }
+
+    private void test_qr_codes () {
+        if (!QrScan.AVAILABLE) {
+            Test.skip ("Built without zxing-cpp");
+            return;
+        }
+        var codes = scan (picture_of_code ());
+        assert_cmpint (codes.length, CompareOperator.EQ, 1);
+        assert_cmpstr (codes[0], CompareOperator.EQ, "https://example.com");
+        assert_cmpint (scan (plain (330, 330)).length, CompareOperator.EQ, 0);
+    }
+
     private void add_image_tests () {
         add ("/logic/image/padding", test_padding_analysis);
         add ("/logic/image/content", test_content_analysis);
@@ -95,5 +150,6 @@ namespace Gd.Tests {
         add ("/logic/text-line/find", test_text_line);
         add ("/logic/text-line/details", test_text_line_details);
         add ("/logic/ocr-models", test_ocr_models);
+        add ("/logic/qr-codes", test_qr_codes);
     }
 }

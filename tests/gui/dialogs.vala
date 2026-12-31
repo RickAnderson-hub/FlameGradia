@@ -199,6 +199,25 @@ namespace Gd.Tests {
         editor.close ();
     }
 
+    private void test_qr_code () {
+        if (!QrScan.AVAILABLE || !OCR.is_available ()) {
+            Test.skip ("Built without zxing-cpp, or Tesseract is not installed");
+            return;
+        }
+        var editor = new Editor (picture_of_code ());
+        editor.run ("ocr");
+        var dialog = dialog_of (editor.window);
+        var button = (Gtk.Button) need (dialog, typeof (Gtk.Button), (w) => w.get_buildable_id () == "qr_button");
+        assert_true (button.visible);
+        button.clicked ();
+        settle (400);
+        Portal.calls ();
+        ((Gtk.Button) need (dialog, typeof (Gtk.Button), (w) => w.get_buildable_id () == "open_code_button")).clicked ();
+        assert_true (wait_until (() => "https://example.com" in Portal.calls ()));
+        close_dialog (dialog);
+        editor.close ();
+    }
+
     private void test_text_models () {
         var ocr = OCR.get_default ();
         // Not a real model, so reading with it fails
@@ -353,6 +372,7 @@ namespace Gd.Tests {
         add ("/gui/dialogs/providers", test_upload_providers);
         add ("/gui/dialogs/provider-details", test_provider_details);
         add ("/gui/dialogs/text-extraction", test_text_extraction);
+        add ("/gui/dialogs/qr-code", test_qr_code);
         add ("/gui/dialogs/text-models", test_text_models);
         add ("/gui/dialogs/source-snippets", test_source_snippets);
         add ("/gui/dialogs/welcome-page", test_welcome_page);
