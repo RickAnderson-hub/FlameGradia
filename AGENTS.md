@@ -91,8 +91,12 @@ Do not run the `flamegradia-update-po` target as part of a feature: it rewrites 
 
 `meson test` checks the metadata and runs the tests in `tests/`:
 
-- **`Logic`** (`tests/logic/`) needs no display. It is the only one that runs in CI.
-- **The `desktop` suite** (`tests/gui/`, and `tests/programs.py` for the finished app and daemon) uses real
+- **`Logic`** (`tests/logic/`) needs no display. Only this and `Resources` run in CI.
+- **`Resources`** (`tests/resources.py`) compares the icons and paths in the code with the bundled files. It needs
+  no display either.
+- **`Journeys`** (`tests/e2e.py`) are end-to-end tests: whole tasks in the finished app, such as selecting, drawing
+  and saving. They only look at what comes out, so add one for each new way to get a picture in or out.
+- **The `desktop` suite** (`Journeys`, `tests/gui/`, and `tests/programs.py` for the options and the daemon) uses real
   pointer and keyboard input in a headless Mutter with its own bus, home folder and fake portal.
   `tests/run-headless.py` sets that up. It is skipped where Mutter or PyGObject is missing.
 
@@ -107,8 +111,8 @@ GSETTINGS_SCHEMA_DIR=build/tests python3 tests/run-headless.py --monitor 1280x80
 
 Naming a group with `-p` does not include the groups inside it, so give each one: `-p /gui/editor -p /gui/export`.
 
-`meson test` skips the test in which the daemon starts the app, because that needs an installed build. After
-`meson install -C build`, run it with:
+`meson test` skips the tests in which the daemon starts the app, because that needs an installed build. After
+`meson install -C build`, run them with this, and again with `tests/e2e.py` and `Shortcut` at the end:
 
 ```bash
 XDG_DATA_DIRS="$PWD/_devenv/share:/usr/share" python3 tests/run-headless.py --monitor 1280x800 -- \

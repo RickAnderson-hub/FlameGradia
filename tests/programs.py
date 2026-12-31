@@ -1,34 +1,14 @@
 #!/usr/bin/env python3
 """Runs the finished programs with their command line options. Needs the session of run-headless.py."""
 
-import argparse
-import os
 import shutil
 import subprocess
-import sys
 import time
 import unittest
-from pathlib import Path
 
-import gi
+from gi.repository import Gio, GLib
 
-gi.require_version('Gio', '2.0')
-from gi.repository import Gio, GLib  # noqa: E402
-
-HOME = Path.home()
-SHOTS = HOME / 'Pictures/Screenshots'
-PORTAL = ('org.freedesktop.portal.Desktop', '/org/freedesktop/portal/desktop', 'org.flamegradia.Test')
-options = None
-
-
-def bus():
-    return Gio.bus_get_sync(Gio.BusType.SESSION)
-
-
-def portal(method, *args):
-    parameters = GLib.Variant('(' + 's' * len(args) + ')', args) if args else None
-    result = bus().call_sync(*PORTAL, method, parameters, None, Gio.DBusCallFlags.NONE, 5000, None)
-    return result.unpack()
+from desktop import ENVIRONMENT, HOME, SHOTS, AppTest, bus, main, options, png, portal, wait_for, write_settings
 
 
 def running(name):
@@ -43,79 +23,7 @@ def owner(name):
     return result.unpack()[0]
 
 
-def wait_for(condition, timeout=10):
-    end = time.monotonic() + timeout
-    while time.monotonic() < end:
-        if condition():
-            return True
-        time.sleep(0.05)
-    return False
-
-
-def write_settings(*lines):
-    path = HOME / '.config/glib-2.0/settings/keyfile'
-    path.parent.mkdir(parents=True, exist_ok=True)
-    group = options.id.replace('.Devel', '-devel').replace('.', '/')
-    path.write_text('\n'.join([f'[{group}]', *lines, '']))
-
-
-def png(width, height):
-    """A plain image, made without needing another library."""
-    import struct
-    import zlib
-
-    def chunk(kind, data):
-        return struct.pack('>I', len(data)) + kind + data + struct.pack('>I', zlib.crc32(kind + data))
-    rows = (b'\0' + b'\x40\x80\xc0' * width) * height
-    return (b'\x89PNG\r\n\x1a\n' + chunk(b'IHDR', struct.pack('>IIBBBBB', width, height, 8, 2, 0, 0, 0))
-            + chunk(b'IDAT', zlib.compress(rows)) + chunk(b'IEND', b''))
-
-
-class Programs(unittest.TestCase):
-    def setUp(self):
-        (HOME / 'screen.png').write_bytes(png(1280, 800))
-        shutil.rmtree(SHOTS, ignore_errors=True)
-        SHOTS.mkdir(parents=True)
-        portal('Set', 'screenshot', 'ok')
-        portal('Calls')
-        self.started = []
-        # Otherwise closing a window asks first
-        write_settings("exit-method='none'")
-
-    def tearDown(self):
-        for process in self.started:
-            if process.poll() is None:
-                process.terminate()
-            process.communicate()
-
-    def start(self, *args, stdin=subprocess.DEVNULL):
-        process = subprocess.Popen([options.app, *args], stdin=stdin, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
-                                   env={**os.environ, 'GSETTINGS_BACKEND': 'keyfile'})
-        self.started.append(process)
-        return process
-
-    def windows(self):
-        """How many windows the app has, asked through its D-Bus objects."""
-        path = '/' + options.id.replace('.', '/').replace('-', '_') + '/window'
-        try:
-            xml = bus().call_sync(options.id, path, 'org.freedesktop.DBus.Introspectable', 'Introspect', None, None,
-                                  Gio.DBusCallFlags.NONE, 5000, None).unpack()[0]
-        except GLib.Error:
-            return 0
-        return len(Gio.DBusNodeInfo.new_for_xml(xml).nodes)
-
-    def action(self, name, window=None):
-        path = '/' + options.id.replace('.', '/').replace('-', '_') + (f'/window/{window}' if window else '')
-        bus().call_sync(options.id, path, 'org.gtk.Actions', 'Activate', GLib.Variant('(sava{sv})', (name, [], {})),
-                        None, Gio.DBusCallFlags.NONE, 5000, None)
-
-    def close(self, process, window=1):
-        self.action('quit', window)
-        out, err = process.communicate(timeout=15)
-        self.assertEqual(process.returncode, 0, err.decode())
-        self.assertNotIn(b'CRITICAL', err)
-        return err.decode()
-
+class Programs(AppTest):
     def test_help(self):
         out, _ = self.start('--help').communicate(timeout=15)
         self.assertIn(b'--screenshot[=MODE]', out)
@@ -196,7 +104,7 @@ class Daemon(unittest.TestCase):
     def start(self, *args):
         self.name = options.id + '.Daemon'
         process = subprocess.Popen([options.daemon, *args], stdin=subprocess.DEVNULL,
-                                   env={**os.environ, 'GSETTINGS_BACKEND': 'keyfile'})
+                                   env=ENVIRONMENT)
         self.addCleanup(self.stop, process)
         self.assertTrue(wait_for(lambda: running(self.name)))
         time.sleep(0.3)
@@ -264,10 +172,4 @@ class Daemon(unittest.TestCase):
 
 
 if __name__ == '__main__':
-    parser = argparse.ArgumentParser()
-    parser.add_argument('app')
-    parser.add_argument('daemon')
-    parser.add_argument('id')
-    parser.add_argument('--installed', action='store_true')
-    options, rest = parser.parse_known_args()
-    unittest.main(argv=sys.argv[:1] + rest)
+    main()

@@ -87,3 +87,18 @@ test('Programs', test_python,
   timeout: 200,
   suite: 'desktop',
 )
+
+# Whole tasks in the finished app, from the first key to the saved or copied picture
+journeys = {
+  'Journeys': [one_monitor, ['Overlay', 'Editor', 'Shortcut']],
+  'Journeys on two monitors': [one_monitor + one_monitor, ['SecondMonitor']],
+}
+foreach name, options : journeys
+  test(name, test_python,
+    args: [headless, options[0], '--', test_python, files('e2e.py'), flamegradia, flamegradia_daemon, APPLICATION_ID, options[1]],
+    depends: test_schemas,
+    env: {'GSETTINGS_SCHEMA_DIR': meson.current_build_dir()},
+    timeout: 200,
+    suite: 'desktop',
+  )
+endforeach
