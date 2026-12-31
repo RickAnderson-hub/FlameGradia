@@ -168,6 +168,215 @@ namespace Gd.Tests {
     public bool exists (string path) {
         return FileUtils.test (path, FileTest.EXISTS);
     }
+
+    // Widgets
+
+    public Gtk.Widget? find (Gtk.Widget root, Type type, WidgetFilter? filter = null) {
+        if (root.get_type ().is_a (type) && (filter == null || filter (root)))
+            return root;
+        for (var child = root.get_first_child (); child != null; child = child.get_next_sibling ()) {
+            var found = find (child, type, filter);
+            if (found != null)
+                return found;
+        }
+        return null;
+    }
+
+    public Gtk.Widget need (Gtk.Widget root, Type type, WidgetFilter? filter = null) {
+        var found = find (root, type, filter);
+        if (found == null)
+            error ("No matching %s", type.name ());
+        return found;
+    }
+
+    public Gtk.Button button_named (Gtk.Widget root, string text) {
+        return (Gtk.Button) need (root, typeof (Gtk.Button), (w) => {
+            var button = (Gtk.Button) w;
+            return button.label == text || button.icon_name == text || button.tooltip_text == text;
+        });
+    }
+
+    public void click_button (Gtk.Widget root, string text) {
+        button_named (root, text).clicked ();
+        settle ();
+    }
+
+    public void answer_alert (Gtk.Window window, string response) {
+        Adw.AlertDialog? dialog = null;
+        wait_until (() => (dialog = (window as Adw.ApplicationWindow)?.visible_dialog as Adw.AlertDialog) != null);
+        assert_nonnull (dialog);
+        if (dialog != null) {
+            dialog.response (response);
+            dialog.force_close ();
+        }
+        settle ();
+    }
+
+    // Chooses what the fake portal answers next
+    namespace Portal {
+        private Variant? call (string method, Variant? args) {
+            try {
+                return Bus.get_sync (BusType.SESSION).call_sync ("org.freedesktop.portal.Desktop", "/org/freedesktop/portal/desktop",
+                                                                 "org.flamegradia.Test", method, args, null, DBusCallFlags.NONE, 5000);
+            } catch (Error e) {
+                error ("The fake portal does not answer: %s", e.message);
+            }
+        }
+
+        public void set (string key, string value) {
+            call ("Set", new Variant ("(ss)", key, value));
+        }
+
+        // Everything that was asked since the last time
+        public string calls () {
+            return string.joinv ("\n", call ("Calls", null).get_child_value (0).get_strv ());
+        }
+
+        public void activate (string shortcut) {
+            call ("Activate", new Variant ("(s)", shortcut));
+        }
+    }
+
+    // Moves the pointer and presses keys through the compositor, so that widgets get real events
+    public class Input {
+        private const string NAME = "org.gnome.Mutter.RemoteDesktop";
+        private const uint STEP = 25;
+        private static Input? instance;
+
+        private DBusConnection bus;
+        private string session;
+        private double x;
+        private double y;
+
+        public static Input get_default () {
+            if (instance == null)
+                instance = new Input ();
+            return instance;
+        }
+
+        private Input () {
+            try {
+                bus = Bus.get_sync (BusType.SESSION);
+                bus.call_sync (NAME, "/org/gnome/Mutter/RemoteDesktop", NAME, "CreateSession", null, null, DBusCallFlags.NONE, 5000)
+                    .get ("(o)", out session);
+            } catch (Error e) {
+                error ("Could not control the compositor: %s", e.message);
+            }
+            send ("Start", null);
+            send ("NotifyPointerMotionRelative", new Variant ("(dd)", -100000.0, -100000.0));
+            // The compositor only has a keyboard to focus after its first key
+            tap (Gdk.Key.Shift_L);
+        }
+
+        private void send (string method, Variant? args) {
+            try {
+                bus.call_sync (NAME, session, NAME + ".Session", method, args, null, DBusCallFlags.NONE, 5000);
+            } catch (Error e) {
+                error ("%s failed: %s", method, e.message);
+            }
+        }
+
+        public void move (double to_x, double to_y) {
+            send ("NotifyPointerMotionRelative", new Variant ("(dd)", to_x - x, to_y - y));
+            x = to_x;
+            y = to_y;
+            settle (STEP);
+        }
+
+        // Mutter zooms a new window in, and until that is done the pointer is not where the window thinks it is
+        public void wait_for_window (Gtk.Window window) {
+            // Not the middle, because that stays in place while the window grows
+            var motion = new Gtk.EventControllerMotion () { propagation_phase = Gtk.PropagationPhase.CAPTURE };
+            double seen_x = -1, seen_y = -1;
+            motion.motion.connect ((at_x, at_y) => {
+                seen_x = at_x;
+                seen_y = at_y;
+            });
+            ((Gtk.Widget) window).add_controller (motion);
+            var step = 0;
+            assert_true (wait_until (() => {
+                step = 1 - step;
+                move (100 + step, 100);
+                return (seen_x - x).abs () < 0.05 && (seen_y - y).abs () < 0.05;
+            }));
+            ((Gtk.Widget) window).remove_controller (motion);
+        }
+
+        public void press (int button = 0x110) {
+            send ("NotifyPointerButton", new Variant ("(ib)", button, true));
+            settle (STEP);
+        }
+
+        public void release (int button = 0x110) {
+            send ("NotifyPointerButton", new Variant ("(ib)", button, false));
+            settle (STEP);
+        }
+
+        public void click (double at_x, double at_y, int button = 0x110) {
+            move (at_x, at_y);
+            press (button);
+            release (button);
+        }
+
+        public void drag (double x0, double y0, double x1, double y1, int button = 0x110) {
+            move (x0, y0);
+            press (button);
+            for (var i = 1; i <= 4; i++)
+                move (x0 + (x1 - x0) * i / 4, y0 + (y1 - y0) * i / 4);
+            // Snapping to other pictures only happens while the pointer is slow
+            settle (STEP);
+            release (button);
+        }
+
+        public void scroll (int steps, bool horizontal = false) {
+            send ("NotifyPointerAxisDiscrete", new Variant ("(ui)", horizontal ? 1 : 0, steps));
+            settle (STEP);
+        }
+
+        public void hold (uint key) {
+            send ("NotifyKeyboardKeysym", new Variant ("(ub)", key, true));
+            settle (STEP);
+        }
+
+        public void let_go (uint key) {
+            send ("NotifyKeyboardKeysym", new Variant ("(ub)", key, false));
+            settle (STEP);
+        }
+
+        public void tap (uint key, uint modifier = 0) {
+            if (modifier != 0)
+                hold (modifier);
+            hold (key);
+            let_go (key);
+            if (modifier != 0)
+                let_go (modifier);
+        }
+
+        public void type (string text) {
+            for (var i = 0; i < text.length; i++)
+                tap (text[i]);
+        }
+
+        // Only for windows that fill the first monitor
+        public static Graphene.Point place_of (Gtk.Widget widget, double fx = 0.5, double fy = 0.5) {
+            Graphene.Point p;
+            var inside = Graphene.Point () { x = (float) (widget.get_width () * fx), y = (float) (widget.get_height () * fy) };
+            if (!widget.compute_point ((Gtk.Widget) widget.get_native (), inside, out p))
+                error ("The widget is not on the screen");
+            return p;
+        }
+
+        public void click_widget (Gtk.Widget widget, double fx = 0.5, double fy = 0.5, int button = 0x110) {
+            var p = place_of (widget, fx, fy);
+            click (p.x, p.y, button);
+        }
+
+        public void drag_widget (Gtk.Widget widget, double fx0, double fy0, double fx1, double fy1, int button = 0x110) {
+            var from = place_of (widget, fx0, fy0);
+            var to = place_of (widget, fx1, fy1);
+            drag (from.x, from.y, to.x, to.y, button);
+        }
+    }
 }
 
 int main (string[] args) {
@@ -179,5 +388,10 @@ int main (string[] args) {
     Environment.set_prgname ("flamegradia");
 
     Gd.Tests.add_logic_tests ();
+    // The other tests need a display
+    if (Environment.get_variable ("WAYLAND_DISPLAY") != null && Gtk.init_check ()) {
+        Adw.init ();
+        Gd.Tests.add_gui_tests ();
+    }
     return Test.run ();
 }

@@ -7,6 +7,13 @@ test_sources = files(
   'logic/images.vala',
   'logic/print-shortcut.vala',
   'logic/tools.vala',
+  'gui/background.vala',
+  'gui/cancel.vala',
+  'gui/capture.vala',
+  'gui/dialogs.vala',
+  'gui/editor.vala',
+  'gui/export.vala',
+  'gui/gui.vala',
 )
 # main.vala has its own main (), so it is tested by running the program itself
 foreach source : gradia_sources
@@ -47,3 +54,26 @@ test('Logic', flamegradia_tests,
   },
   protocol: 'tap',
 )
+
+# The others run in a desktop of their own, and are skipped where Mutter or PyGObject is missing
+headless = files('run-headless.py')
+test_python = import('python').find_installation('python3')
+one_monitor = ['--monitor', '1280x800']
+# GTest does not look inside nested groups, so each one is named
+editor_groups = ['-p', '/gui/editor', '-p', '/gui/export', '-p', '/gui/background', '-p', '/gui/dialogs']
+desktop_tests = {
+  'Editor': [one_monitor, editor_groups],
+  'Overlay': [one_monitor, ['-p', '/capture']],
+  'Overlay on two monitors': [one_monitor + one_monitor, ['-p', '/capture']],
+  'Overlay at twice the scale': [['--monitor', '2560x1600', '--scale', '2'], ['-p', '/capture']],
+  'Cancelled file dialogs': [one_monitor + ['--own-dialogs'], ['-p', '/cancel']],
+}
+foreach name, options : desktop_tests
+  test(name, test_python,
+    args: [headless, options[0], '--', flamegradia_tests, options[1]],
+    depends: test_schemas,
+    env: {'GSETTINGS_SCHEMA_DIR': meson.current_build_dir()},
+    timeout: 300,
+    suite: 'desktop',
+  )
+endforeach
