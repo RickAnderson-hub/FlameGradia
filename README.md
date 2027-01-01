@@ -94,6 +94,14 @@ To use another key, add a custom shortcut in GNOME's keyboard settings that runs
 - **Flatpak:** `flatpak run io.github.rickanderson_hub.FlameGradia --screenshot`
 - **Built from source:** `/home/YOUR_NAME/.local/bin/flamegradia --screenshot`
 
+GNOME ignores shortcuts that you add yourself while one of its menus is open, such as the calendar. The **Print Screen Key** switch takes care of this. For your own shortcut, run this before you choose the key, with the number of your shortcut in place of `custom0`:
+
+```sh
+gsettings set org.gnome.settings-daemon.plugins.media-keys.custom-keybinding:/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom0/ enable-in-lockscreen true
+```
+
+If the shortcut already has a key, remove the key and then choose it again. GNOME then also runs the command on the lock screen, where FlameGradia does nothing. Do not use this with the Flatpak, which cannot tell that the screen is locked.
+
 The first time, GNOME needs your permission: click **Continue**, then **Allow**. You only do this once.
 
 ## Keys

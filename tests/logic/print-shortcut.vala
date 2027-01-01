@@ -10,7 +10,7 @@ namespace Gd.Tests {
         public Desktop () {
             shell.reset ("show-screenshot-ui");
             media_keys.reset ("custom-keybindings");
-            foreach (var key in new string[] { "name", "command", "binding" })
+            foreach (var key in new string[] { "name", "command", "binding", "enable-in-lockscreen" })
                 entry (OTHER).reset (key);
         }
 
@@ -25,6 +25,10 @@ namespace Gd.Tests {
             entry (OTHER).set_string ("binding", binding);
         }
 
+        public bool works_in_menus (string path) {
+            return entry (path).get_boolean ("enable-in-lockscreen");
+        }
+
         public bool shell_has_print () {
             return "Print" in shell.get_strv ("show-screenshot-ui");
         }
@@ -33,6 +37,18 @@ namespace Gd.Tests {
     private void enable (PrintShortcut shortcut) {
         var done = false;
         shortcut.enable.begin (() => done = true);
+        assert_true (wait_until (() => done));
+    }
+
+    private void disable (PrintShortcut shortcut) {
+        var done = false;
+        shortcut.disable.begin (() => done = true);
+        assert_true (wait_until (() => done));
+    }
+
+    private void upgrade () {
+        var done = false;
+        PrintShortcut.upgrade.begin (() => done = true);
         assert_true (wait_until (() => done));
     }
 
@@ -51,16 +67,18 @@ namespace Gd.Tests {
         var paths = desktop.media_keys.get_strv ("custom-keybindings");
         assert_cmpint (paths.length, CompareOperator.EQ, 1);
         assert_true (desktop.entry (paths[0]).get_string ("command").has_suffix ("flamegradia --screenshot"));
+        assert_true (desktop.works_in_menus (paths[0]));
 
         // Turning it on twice must not add a second shortcut
         enable (shortcut);
         assert_cmpint (desktop.media_keys.get_strv ("custom-keybindings").length, CompareOperator.EQ, 1);
 
-        shortcut.disable ();
+        disable (shortcut);
         assert_false (shortcut.active);
         assert_cmpstr (string.joinv (",", desktop.shell.get_strv ("show-screenshot-ui")), CompareOperator.EQ, "Print,<Super>p");
         assert_cmpint (desktop.media_keys.get_strv ("custom-keybindings").length, CompareOperator.EQ, 0);
         assert_cmpstr (desktop.entry (paths[0]).get_string ("command"), CompareOperator.EQ, "");
+        assert_false (desktop.works_in_menus (paths[0]));
         assert_cmpstr (Settings.get_default ().print_shortcut_path, CompareOperator.EQ, "");
     }
 
@@ -77,10 +95,14 @@ namespace Gd.Tests {
         enable (shortcut);
         assert_true (shortcut.active);
         assert_cmpstr (desktop.entry (OTHER).get_string ("name"), CompareOperator.EQ, "FlameGradia");
+        assert_true (desktop.works_in_menus (OTHER));
+        assert_cmpstr (desktop.entry (OTHER).get_string ("binding"), CompareOperator.EQ, "Print");
 
-        shortcut.disable ();
+        disable (shortcut);
         assert_cmpstr (desktop.entry (OTHER).get_string ("name"), CompareOperator.EQ, "Flameshot");
         assert_cmpstr (desktop.entry (OTHER).get_string ("command"), CompareOperator.EQ, "flameshot gui");
+        assert_false (desktop.works_in_menus (OTHER));
+        assert_cmpstr (desktop.entry (OTHER).get_string ("binding"), CompareOperator.EQ, "Print");
         assert_cmpint (desktop.media_keys.get_strv ("custom-keybindings").length, CompareOperator.EQ, 1);
         // Flameshot has the key again, so GNOME does not get it as well
         assert_false (desktop.shell_has_print ());
@@ -95,7 +117,7 @@ namespace Gd.Tests {
         enable (shortcut);
         assert_cmpint (desktop.media_keys.get_strv ("custom-keybindings").length, CompareOperator.EQ, 2);
         assert_cmpstr (desktop.entry (OTHER).get_string ("name"), CompareOperator.EQ, "Terminal");
-        shortcut.disable ();
+        disable (shortcut);
         assert_cmpstr (string.joinv (",", desktop.media_keys.get_strv ("custom-keybindings")), CompareOperator.EQ, OTHER);
         // Nothing else uses the key, so it goes back to GNOME
         assert_true (desktop.shell_has_print ());
@@ -112,6 +134,48 @@ namespace Gd.Tests {
         // Opening an image is not the overlay
         desktop.entry (OTHER).set_string ("command", "flamegradia image.png");
         assert_false (new PrintShortcut ().active);
+    }
+
+    private void test_shortcut_keeps_lockscreen_choice () {
+        var desktop = new Desktop ();
+        desktop.shell.set_strv ("show-screenshot-ui", {});
+        desktop.add_other ("Flameshot");
+        desktop.entry (OTHER).set_boolean ("enable-in-lockscreen", true);
+        var shortcut = new PrintShortcut ();
+        enable (shortcut);
+        disable (shortcut);
+        assert_true (desktop.works_in_menus (OTHER));
+    }
+
+    private void test_shortcut_upgrade () {
+        Environment.set_variable ("XDG_CURRENT_DESKTOP", "GNOME", true);
+        if (!PrintShortcut.available ()) {
+            Test.skip ("Not possible in a sandbox");
+            return;
+        }
+        var desktop = new Desktop ();
+        var settings = Settings.get_default ();
+        desktop.shell.set_strv ("show-screenshot-ui", {});
+        desktop.add_other ("FlameGradia");
+        desktop.entry (OTHER).set_string ("command", "flamegradia --screenshot");
+
+        // One that the user made is left alone
+        settings.print_shortcut_path = "";
+        upgrade ();
+        assert_false (desktop.works_in_menus (OTHER));
+
+        settings.print_shortcut_path = OTHER;
+        upgrade ();
+        assert_true (desktop.works_in_menus (OTHER));
+        assert_cmpstr (desktop.entry (OTHER).get_string ("binding"), CompareOperator.EQ, "Print");
+
+        // The user has given the shortcut to something else since
+        desktop.entry (OTHER).set_string ("command", "flameshot gui");
+        desktop.entry (OTHER).set_boolean ("enable-in-lockscreen", false);
+        upgrade ();
+        assert_false (desktop.works_in_menus (OTHER));
+        foreach (var key in new string[] { "print-shortcut-path", "print-shortcut-in-menus" })
+            settings.gsettings.reset (key);
     }
 
     private void test_shortcut_available () {
@@ -135,6 +199,8 @@ namespace Gd.Tests {
         add ("/logic/print-shortcut/other-program", test_shortcut_from_other_program);
         add ("/logic/print-shortcut/keeps-others", test_shortcut_keeps_others);
         add ("/logic/print-shortcut/broken-command", test_shortcut_broken_command);
+        add ("/logic/print-shortcut/keeps-lockscreen-choice", test_shortcut_keeps_lockscreen_choice);
+        add ("/logic/print-shortcut/upgrade", test_shortcut_upgrade);
         add ("/logic/print-shortcut/available", test_shortcut_available);
     }
 }
