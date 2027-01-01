@@ -67,5 +67,8 @@
     <file preprocess="xml-stripblanks">icons/scalable/actions/gradia-redo-symbolic.svg</file>
     <file preprocess="xml-stripblanks">icons/scalable/actions/gradia-rotate-right-symbolic.svg</file>
     <file preprocess="xml-stripblanks">icons/scalable/actions/gradia-close-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/document-send-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/folder-open-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/sidebar-show-symbolic.svg</file>
   </gresource>
 </gresources>
