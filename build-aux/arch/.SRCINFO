@@ -41,6 +41,6 @@ pkgbase = flamegradia
 	optdepends = xdg-desktop-portal-gnome: take screenshots on GNOME
 	options = !debug
 	source = git+https://github.com/RickAnderson-hub/FlameGradia.git#tag=v0.3.1
-	sha256sums = SKIP
+	sha256sums = cad40b279a197f78f405fa7a394f63cf3c80477634785b1536ad37743a9cf942
 
 pkgname = flamegradia
