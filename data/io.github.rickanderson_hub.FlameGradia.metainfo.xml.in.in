@@ -36,6 +36,15 @@
 		<color type="primary" scheme_preference="dark">#119458</color>
 	</branding>
 	<releases>
+		<release version="0.3.1" date="2027-01-01">
+			<description translate="no">
+				<p>Fixed:</p>
+				<ul>
+					<li>The Print Screen key did nothing while a GNOME menu was open, such as the calendar.</li>
+					<li>A screenshot shortcut that GNOME also runs on the lock screen took a picture there.</li>
+				</ul>
+			</description>
+		</release>
 		<release version="0.3.0" date="2027-01-01">
 			<description translate="no">
 				<p>FlameGradia is now developed on its own instead of following Gradia. This release still includes Gradia's changes up to 31 December 2026.</p>
