@@ -21,7 +21,7 @@ optdepends=(
 )
 options=('!debug')
 source=("git+$url.git#tag=v$pkgver")
-sha256sums=('SKIP')
+sha256sums=('cad40b279a197f78f405fa7a394f63cf3c80477634785b1536ad37743a9cf942')
 
 build() {
   arch-meson FlameGradia build
