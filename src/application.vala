@@ -106,6 +106,7 @@ public class Gd.App : Adw.Application {
         add_action (full_screenshot_action);
 
         update_daemon.begin ();
+        PrintShortcut.upgrade.begin ();
     }
 
     // Opens the overlay, or else the whole screen in the editor

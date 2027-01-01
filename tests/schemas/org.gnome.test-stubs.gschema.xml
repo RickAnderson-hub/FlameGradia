@@ -8,6 +8,7 @@
     <key name="name" type="s"><default>''</default></key>
     <key name="command" type="s"><default>''</default></key>
     <key name="binding" type="s"><default>''</default></key>
+    <key name="enable-in-lockscreen" type="b"><default>false</default></key>
   </schema>
   <schema id="org.gnome.shell.keybindings" path="/org/gnome/shell/keybindings/">
     <key name="show-screenshot-ui" type="as"><default>['Print']</default></key>

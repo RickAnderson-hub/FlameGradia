@@ -131,6 +131,10 @@
       <default>[]</default>
       <summary>Keys of GNOME’s screenshot tool before Print Screen was taken from it</summary>
     </key>
+    <key name="print-shortcut-in-menus" type="b">
+      <default>false</default>
+      <summary>Whether that shortcut was changed to also work while a menu of GNOME is open</summary>
+    </key>
     <key name="run-in-background" type="b">
       <default>false</default>
       <summary>Whether the global screenshot shortcuts are enabled</summary>

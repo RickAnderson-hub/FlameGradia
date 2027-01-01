@@ -7,6 +7,8 @@ public class Gd.PrintShortcut : Object {
     private const string FOLDER = "/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/";
     private const string SHELL = "org.gnome.shell.keybindings";
     private const string SHELL_KEY = "show-screenshot-ui";
+    // Despite its name, GNOME also needs this for the key to work while one of its menus is open
+    private const string IN_MENUS = "enable-in-lockscreen";
     private const uint RELEASE_DELAY = 300;
 
     private GLib.Settings media_keys = new GLib.Settings (MEDIA_KEYS);
@@ -42,6 +44,16 @@ public class Gd.PrintShortcut : Object {
         return name != "" ? name : entry (path).get_string ("command");
     }
 
+    // Shortcuts made by older versions did nothing while a menu of GNOME was open
+    public static async void upgrade () {
+        var path = Settings.get_default ().print_shortcut_path;
+        if (path == "" || !available ())
+            return;
+        var shortcut = entry (path);
+        if (is_ours (shortcut) && shortcut.get_string ("binding") == KEY)
+            yield allow_in_menus (shortcut);
+    }
+
     public async void enable () {
         if (active)
             return;
@@ -57,8 +69,10 @@ public class Gd.PrintShortcut : Object {
         }
 
         var path = find_entry ();
-        if (path != null && is_ours (entry (path)))
+        if (path != null && is_ours (entry (path))) {
+            yield allow_in_menus (entry (path));
             return;
+        }
         var created = path == null;
         path = path ?? free_path ();
         var shortcut = entry (path);
@@ -70,6 +84,7 @@ public class Gd.PrintShortcut : Object {
         var program = Path.build_filename (Config.BINDIR, "flamegradia");
         // GNOME Settings shows the command, so it is only quoted when it has to be
         shortcut.set_string ("command", (" " in program ? Shell.quote (program) : program) + " --screenshot");
+        yield allow_in_menus (shortcut);
         if (created) {
             shortcut.set_string ("binding", KEY);
             var paths = media_keys.get_strv ("custom-keybindings");
@@ -79,7 +94,7 @@ public class Gd.PrintShortcut : Object {
         GLib.Settings.sync ();
     }
 
-    public void disable () {
+    public async void disable () {
         var path = find_entry ();
         if (path != null && is_ours (entry (path))) {
             var shortcut = entry (path);
@@ -87,9 +102,11 @@ public class Gd.PrintShortcut : Object {
             if (path == settings.print_shortcut_path && previous.length == 2) {
                 shortcut.set_string ("name", previous[0]);
                 shortcut.set_string ("command", previous[1]);
+                if (settings.print_shortcut_in_menus)
+                    yield set_in_menus (shortcut, false);
             } else {
                 media_keys.set_strv ("custom-keybindings", without (media_keys.get_strv ("custom-keybindings"), path));
-                foreach (var key in new string[] { "name", "command", "binding" })
+                foreach (var key in new string[] { "name", "command", "binding", IN_MENUS })
                     shortcut.reset (key);
             }
         }
@@ -100,9 +117,35 @@ public class Gd.PrintShortcut : Object {
             else if (find_entry () == null)
                 shell.reset (SHELL_KEY);
         }
-        foreach (var key in new string[] { "print-shortcut-path", "print-shortcut-previous", "print-shortcut-shell-keys" })
+        foreach (var key in new string[] { "print-shortcut-path", "print-shortcut-previous", "print-shortcut-shell-keys",
+                                             "print-shortcut-in-menus" })
             settings.gsettings.reset (key);
         GLib.Settings.sync ();
+    }
+
+    private static async void allow_in_menus (GLib.Settings shortcut) {
+        if (shortcut.get_boolean (IN_MENUS))
+            return;
+        Settings.get_default ().print_shortcut_in_menus = true;
+        yield set_in_menus (shortcut, true);
+    }
+
+    private static async void set_in_menus (GLib.Settings shortcut, bool allowed) {
+        shortcut.set_boolean (IN_MENUS, allowed);
+        var binding = shortcut.get_string ("binding");
+        if (binding == "")
+            return;
+        // GNOME only looks at this again when the key changes, and misses a change that is undone at once.
+        // The app must not end in between, because the key would be gone.
+        var app = GLib.Application.get_default ();
+        app?.hold ();
+        shortcut.set_string ("binding", "");
+        GLib.Settings.sync ();
+        Timeout.add (RELEASE_DELAY, set_in_menus.callback);
+        yield;
+        shortcut.set_string ("binding", binding);
+        GLib.Settings.sync ();
+        app?.release ();
     }
 
     private string? find_entry () {

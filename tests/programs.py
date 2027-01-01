@@ -87,6 +87,29 @@ class Programs(AppTest):
             shutil.rmtree(SHOTS)
             SHOTS.mkdir()
 
+    def test_locked_screen(self):
+        xml = """<node><interface name="org.gnome.ScreenSaver">
+          <method name="GetActive"><arg type="b" direction="out"/></method></interface></node>"""
+        asked = []
+
+        def on_call(connection, sender, path, interface, method, parameters, invocation):
+            asked.append(method)
+            invocation.return_value(GLib.Variant('(b)', (True,)))
+
+        shield = 'org.gnome.Shell.ScreenShield'
+        registration = bus().register_object('/org/gnome/ScreenSaver', Gio.DBusNodeInfo.new_for_xml(xml).interfaces[0],
+                                             on_call, None, None)
+        name = Gio.bus_own_name_on_connection(bus(), shield, Gio.BusNameOwnerFlags.NONE, None, None)
+        try:
+            self.assertTrue(wait_for(lambda: running(shield)))
+            for argument in ('--screenshot', '--screenshot=FULL'):
+                self.finish(self.start(argument))
+            self.assertEqual(asked, ['GetActive'] * 2)
+            self.assertFalse([call for call in portal('Calls')[0] if call.startswith('Screenshot')])
+        finally:
+            Gio.bus_unown_name(name)
+            bus().unregister_object(registration)
+
     def test_pinned_image(self):
         (HOME / 'pin.png').write_bytes(png(200, 100))
         process = self.start('--pin', str(HOME / 'pin.png'))

@@ -98,7 +98,7 @@ public class Gd.PreferencesWindow : Adw.PreferencesDialog {
     private async void change_print_shortcut (bool enabled) {
         print_switch.sensitive = false;
         if (!enabled)
-            print_shortcut.disable ();
+            yield print_shortcut.disable ();
         else if (yield confirm_print_shortcut ())
             yield print_shortcut.enable ();
         SignalHandler.block (print_switch, print_handler);

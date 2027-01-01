@@ -52,6 +52,20 @@ DBusConnection? register_with_portal () {
     return bus;
 }
 
+// The shortcut also works on the lock screen, where the overlay would wait behind it until the user is back
+bool screen_locked () {
+    try {
+        var reply = Bus.get_sync (BusType.SESSION).call_sync (
+            "org.gnome.Shell.ScreenShield", "/org/gnome/ScreenSaver", "org.gnome.ScreenSaver", "GetActive",
+            null, new VariantType ("(b)"), DBusCallFlags.NO_AUTO_START, 1000);
+        return reply.get_child_value (0).get_boolean ();
+    } catch (Error e) {
+        // Other desktops do not have this
+        info ("Could not ask whether the screen is locked: %s", e.message);
+        return false;
+    }
+}
+
 int main (string[] args) {
     // Keeps glibc from raising the threshold, so freed image buffers go back to the system
     Malloc.set_option (Malloc.MMAP_THRESHOLD, 1024 * 1024);
@@ -76,6 +90,9 @@ int main (string[] args) {
             }
         }
     }
+
+    if (mode != null && screen_locked ())
+        return 0;
 
     if (mode == "FULL") {
         var bus = register_with_portal ();
