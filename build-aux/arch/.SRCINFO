@@ -1,6 +1,6 @@
 pkgbase = flamegradia
 	pkgdesc = Screenshot tool for GNOME with a Flameshot-style capture overlay, based on Gradia
-	pkgver = 0.3.0
+	pkgver = 0.3.1
 	pkgrel = 1
 	url = https://github.com/RickAnderson-hub/FlameGradia
 	arch = x86_64
@@ -40,7 +40,7 @@ pkgbase = flamegradia
 	optdepends = tesseract: extract text from screenshots
 	optdepends = xdg-desktop-portal-gnome: take screenshots on GNOME
 	options = !debug
-	source = git+https://github.com/RickAnderson-hub/FlameGradia.git#tag=v0.3.0
-	sha256sums = 7852d00c69b302e2abc57c972ac514bf4b1cfd7bf7efc73c96f104f1df3c0e10
+	source = git+https://github.com/RickAnderson-hub/FlameGradia.git#tag=v0.3.1
+	sha256sums = SKIP
 
 pkgname = flamegradia
