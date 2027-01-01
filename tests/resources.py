@@ -14,9 +14,9 @@ PROJECT = Path(sys.argv.pop(1)).resolve()
 
 # These come with GTK, libadwaita or the icon theme
 SYSTEM_ICONS = set('''
-    adw-external-link dialog-error display-brightness document-open document-save document-send
-    edit-copy folder-download folder-open go-next go-previous image-missing list-add object-select open-menu pan-down
-    sidebar-show system-search text-x-generic user-trash view-grid zoom-original
+    adw-external-link dialog-error display-brightness document-open document-save
+    edit-copy folder-download go-next go-previous image-missing list-add object-select open-menu pan-down
+    system-search text-x-generic user-trash view-grid zoom-original
 '''.split())
 
 
